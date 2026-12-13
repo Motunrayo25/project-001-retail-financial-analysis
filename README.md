@@ -76,6 +76,31 @@ The analysis addresses eight key business questions:
 | [06_Business_Report](06_Business_Report/) | Final business report |
 | [07_Images](07_Images/) | Dashboard screenshots |
 
+## Power BI Dashboard Preview
+
+The Power BI dashboard consists of seven pages designed to provide insights into retail financial performance, profitability, expenses and business operations.
+
+### 1. Executive Overview
+![Executive Overview](07_Images/01_Executive_Overview.png)
+
+### 2. Revenue Performance
+![Revenue Performance](07_Images/02_Revenue_Performance.png)
+
+### 3. Profitability Analysis
+![Profitability Analysis](07_Images/03_Profitability_Analysis.png)
+
+### 4. Expense Analysis
+![Expense Analysis](07_Images/04_Expense_Analysis.png)
+
+### 5. Store Performance
+![Store Performance](07_Images/05_Store_Performance.png)
+
+### 6. Budget vs Actual
+![Budget vs Actual](07_Images/06_Budget_vs_Actual.png)
+
+### 7. Business Insights & Recommendations
+![Business Insights](07_Images/07_Business_Insights.png)
+
 ## Project Status
 
 **Completed:** Data cleaning, Excel analysis, SQL analysis, Power BI dashboard and business report.
