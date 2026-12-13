@@ -1,2 +1,75 @@
-# project-001-retail-financial-analysis
-An end-to-end retail financial performance and profitability analysis using Excel, MySQL and Power BI.
+# Project 001: Retail Financial Performance & Profitability Analysis
+
+## Project Overview
+
+This project is an end-to-end retail business analytics project focused on evaluating the company's financial performance and profitability.
+
+The analysis examines sales revenue, cost of goods sold, product returns, operating expenses, store performance, sales channels and budget versus actual performance.
+
+The objective is to understand whether increased revenue is translating into improved profitability and identify areas where management can improve business performance.
+
+## Business Problem
+
+Higher sales do not always mean higher profitability.
+
+Management needs to understand the relationship between revenue, product costs, returns and operating expenses to make informed business decisions.
+
+This project uses data analysis to investigate these areas and provide actionable business insights.
+
+## Business Questions
+
+The analysis addresses eight key business questions:
+
+1. Is revenue growing month over month?
+2. Is profit growing at the same rate as revenue?
+3. Which products generate the highest and lowest profit?
+4. Which stores are profitable and which are underperforming?
+5. How much revenue is lost through discounts and product returns?
+6. Which sales channels generate the highest profit margins?
+7. What are the major cost drivers?
+8. What recommendations can management implement to improve profitability?
+
+## Tools & Technologies
+
+- Microsoft Excel – Data cleaning, financial calculations and analysis
+- MySQL – Data querying and business analysis
+- Power BI – Interactive dashboards and data visualisation
+
+## Project Workflow
+
+1. Data Quality Assessment
+2. Data Cleaning and Preparation
+3. Excel Financial Analysis
+4. MySQL Business Analysis
+5. Power BI Dashboard Development
+6. Business Insights and Recommendations
+7. Business Report Preparation
+
+## Key Areas of Analysis
+
+- Revenue Performance
+- Product Profitability
+- Store Performance
+- Sales Channel Performance
+- Discounts and Product Returns
+- Operating Expenses
+- Budget versus Actual Performance
+
+## Project Deliverables
+
+- Cleaned datasets
+- Excel analysis workbook
+- MySQL analysis scripts
+- Power BI dashboard
+- Business report
+- Management recommendations
+
+## Project Status
+
+**Completed:** Data cleaning, Excel analysis, SQL analysis, Power BI dashboard and business report.
+
+**Portfolio documentation:** In progress
+
+## Conclusion
+
+The project demonstrates how Excel, SQL and Power BI can be used together to analyse retail financial performance, identify profitability drivers and communicate business insights that support management decision-making.
