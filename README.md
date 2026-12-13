@@ -64,6 +64,12 @@ The analysis addresses eight key business questions:
 - Business report
 - Management recommendations
   
+## Project Status
+
+**Completed:** Data cleaning, Excel analysis, SQL analysis, Power BI dashboard and business report.
+
+**Portfolio documentation:** In progress
+
 ## Repository Structure
 
 | Folder | Description |
@@ -101,11 +107,17 @@ The Power BI dashboard consists of seven pages designed to provide insights into
 ### 7. Business Insights & Recommendations
 ![Business Insights](07_Images/07_Business_Insights.png)
 
-## Project Status
+## Access Project Files
 
-**Completed:** Data cleaning, Excel analysis, SQL analysis, Power BI dashboard and business report.
+The following files provide access to the key deliverables produced during this project.
 
-**Portfolio documentation:** In progress
+| Deliverable | File |
+|---|---|
+| Data Quality Report | [View Excel Report](02_Data_Cleaning/Retail%20Data%20Quality%20Report.xlsx) |
+| Excel Financial Analysis | [View Excel Workbook](03_Excel_Analysis/Retail%20Financial%20Analysis.xlsx) |
+| SQL Analysis | [View SQL Queries](04_SQL_Analysis/Retail_Financial_Performance.sql) |
+| Power BI Dashboard | [View Power BI Folder](05_Power_BI/) |
+| Business Report | [View PDF Report](06_Business_Report/Project_001_Retail_Financial_Performance_Report.pdf) |
 
 ## Conclusion
 
