@@ -1,5 +1,7 @@
-# Data
+# Original Datasets
 
-This folder contains the datasets used in Project 001.
+This folder contains the original datasets used for Project 001: Retail Financial Performance & Profitability Analysis.
 
-Datasets will only be shared where permission has been obtained and confidential information has been removed.
+The datasets provide the raw business information used for data quality assessment, cleaning, financial analysis, SQL querying and Power BI reporting.
+
+**Note:** These datasets are synthetic and were created for learning and portfolio demonstration purposes. They do not represent actual company or customer records.
