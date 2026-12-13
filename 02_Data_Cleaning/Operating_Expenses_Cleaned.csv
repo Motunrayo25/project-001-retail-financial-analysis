@@ -1,0 +1,2001 @@
+Expense_ID,Expense_Date,Store_ID,Expense_Category,Expense_Description,Department,Budgeted_Amount,Actual_Expense,Payment_Status,Budget_Variance,Store_Assignment
+1,8/10/2025,,Logistics,Warehousing,Human Resources,10838.03,11166.95,Paid,-328.92,Unallocated
+2,30/6/2025,4,Occupancy,Rent,Finance,21292.8,19684.93,Paid,1607.87,Store Assigned
+3,4/6/2025,3,People,Recruitment,Marketing,36773.58,37739.01,Paid,-965.43,Store Assigned
+4,26/9/2025,7,People,Staff Training,Finance,39310.55,36411.14,Paid,2899.41,Store Assigned
+5,1/7/2025,,Utilities,Water,Finance,48666.32,61251.02,Paid,-12584.7,Unallocated
+6,10/5/2025,15,Occupancy,Service Charge,IT,12610.76,11739.71,Pending,871.05,Store Assigned
+7,18/7/2025,15,Occupancy,Rent,Administration,19788.89,19639.9,Paid,148.99,Store Assigned
+8,16/8/2025,2,Marketing,Digital Advertising,Operations,15621.02,17969.75,Pending,-2348.73,Store Assigned
+9,11/2/2025,14,People,Salaries,Marketing,22677.16,23760.78,Paid,-1083.62,Store Assigned
+10,24/11/2025,15,Logistics,Fuel,Finance,36202.26,42844.52,Paid,-6642.26,Store Assigned
+11,24/1/2025,2,Logistics,Delivery,Finance,21461.67,25623.63,Paid,-4161.96,Store Assigned
+12,31/10/2025,10,Logistics,Delivery,Marketing,22128.35,27363.67,Paid,-5235.32,Store Assigned
+13,4/11/2025,7,Utilities,Water,Human Resources,27462.89,20000.26,Paid,7462.63,Store Assigned
+14,22/2/2025,15,Logistics,Warehousing,Administration,14621.13,16304.55,Paid,-1683.42,Store Assigned
+15,22/3/2025,1,Marketing,Print Advertising,Administration,14895.49,7797.84,Paid,7097.65,Store Assigned
+16,11/2/2025,10,Logistics,Delivery,Finance,16852.09,13665.12,Pending,3186.97,Store Assigned
+17,19/1/2025,8,Utilities,Electricity,Operations,10215.59,9752.19,Paid,463.4,Store Assigned
+18,20/3/2025,12,Marketing,Print Advertising,IT,13427.81,12571.52,Paid,856.29,Store Assigned
+19,28/2/2025,6,Occupancy,Property Maintenance,Human Resources,87428.64,83681.3,Overdue,3747.34,Store Assigned
+20,10/3/2025,7,Occupancy,Rent,IT,16813.32,19584.68,Paid,-2771.36,Store Assigned
+21,14/1/2025,12,Logistics,Warehousing,IT,12023.74,11717.58,Paid,306.16,Store Assigned
+22,26/3/2025,7,Unknown,Salaries,IT,97900.48,97230.95,Paid,669.53,Store Assigned
+23,5/2/2025,12,Occupancy,Rent,Operations,18049.41,22115.92,Paid,-4066.51,Store Assigned
+24,4/1/2025,6,Marketing,Digital Advertising,Administration,163683.9,175133.79,Pending,-11449.89,Store Assigned
+25,21/10/2025,11,People,Staff Training,Operations,21836.5,18741.75,Pending,3094.75,Store Assigned
+26,16/11/2025,3,Marketing,Digital Advertising,IT,17188.47,17584.57,Paid,-396.1,Store Assigned
+27,17/9/2025,,Marketing,Digital Advertising,IT,56735.84,60745.58,Paid,-4009.74,Unallocated
+28,4/10/2025,9,Occupancy,Service Charge,Administration,21879.87,20982.16,Pending,897.71,Store Assigned
+29,21/8/2025,5,Marketing,Print Advertising,IT,41055.45,46180.36,Paid,-5124.91,Store Assigned
+30,7/3/2025,8,Utilities,Water,Finance,31246.09,33182,Paid,-1935.91,Store Assigned
+31,22/7/2025,13,Administration,Professional Fees,Human Resources,12194.24,14894.27,Pending,-2700.03,Store Assigned
+32,2/4/2025,11,People,Staff Training,Marketing,29730.93,37262.86,Paid,-7531.93,Store Assigned
+33,18/8/2025,2,People,Recruitment,Administration,66620.51,54075.84,Paid,12544.67,Store Assigned
+34,30/10/2025,7,Utilities,Water,Human Resources,39393.34,31462.78,Paid,7930.56,Store Assigned
+35,15/6/2025,9,Occupancy,Rent,Marketing,22307.29,29359.06,Paid,-7051.77,Store Assigned
+36,5/7/2025,,Marketing,Print Advertising,Operations,84619.01,100231.03,Paid,-15612.02,Unallocated
+37,20/7/2025,3,Occupancy,Property Maintenance,Finance,113807.23,154056.16,Paid,-40248.93,Store Assigned
+38,2/7/2025,,Marketing,Promotions,Finance,7285.53,8530.44,Paid,-1244.91,Unallocated
+39,8/3/2025,2,Utilities,Electricity,Finance,18399.19,19680.6,Paid,-1281.41,Store Assigned
+40,13/4/2025,11,Utilities,Water,Finance,9794.79,9808.38,Paid,-13.59,Store Assigned
+41,24/2/2025,15,Logistics,Warehousing,Administration,7575.8,8011.23,Paid,-435.43,Store Assigned
+42,10/11/2025,2,Utilities,Internet,Administration,50502.16,54514.72,Paid,-4012.56,Store Assigned
+43,23/1/2025,10,Marketing,Digital Advertising,Administration,44228.71,49129,Paid,-4900.29,Store Assigned
+44,27/12/2025,5,Marketing,Promotions,Administration,18774.64,17515.82,Paid,1258.82,Store Assigned
+45,6/12/2025,14,Occupancy,Rent,Human Resources,38189.6,49113.39,Paid,-10923.79,Store Assigned
+46,25/4/2025,3,Occupancy,Rent,Administration,4626.88,3776.05,Paid,850.83,Store Assigned
+47,22/9/2025,9,Marketing,Digital Advertising,Human Resources,20711.59,24917.43,Pending,-4205.84,Store Assigned
+48,4/4/2025,2,Utilities,Internet,Finance,21017.09,21610.9,Paid,-593.81,Store Assigned
+49,21/2/2025,11,Administration,Software Subscriptions,Finance,5429.31,5702.39,Paid,-273.08,Store Assigned
+50,16/12/2025,14,Administration,Professional Fees,Human Resources,159770.56,151246.02,Paid,8524.54,Store Assigned
+51,21/3/2025,10,Marketing,Promotions,Human Resources,38095.89,39062.74,Paid,-966.85,Store Assigned
+52,8/12/2025,12,Occupancy,Rent,Administration,5142.85,4405.86,Paid,736.99,Store Assigned
+53,8/2/2025,8,Logistics,Fuel,Operations,39512.27,45697.33,Paid,-6185.06,Store Assigned
+54,18/11/2025,9,Occupancy,Service Charge,Finance,22178.55,18274.73,Paid,3903.82,Store Assigned
+55,26/1/2025,,Administration,Software Subscriptions,Finance,20979.67,21806.7,Paid,-827.03,Unallocated
+56,1/4/2025,6,Administration,Software Subscriptions,IT,61631.37,71222.81,Paid,-9591.44,Store Assigned
+57,15/7/2025,8,Administration,Software Subscriptions,IT,51898.4,51070.87,Paid,827.53,Store Assigned
+58,19/3/2025,7,Occupancy,Rent,Operations,7600.64,9288.09,Paid,-1687.45,Store Assigned
+59,8/7/2025,10,Administration,Office Supplies,IT,22677.45,25841.18,Paid,-3163.73,Store Assigned
+60,20/9/2025,10,Occupancy,Service Charge,IT,22940.2,22586.75,Paid,353.45,Store Assigned
+61,14/10/2025,15,Marketing,Digital Advertising,Marketing,15194.85,15620.58,Paid,-425.73,Store Assigned
+62,18/4/2025,10,People,Salaries,Human Resources,49998.54,41908.57,Paid,8089.97,Store Assigned
+63,17/7/2025,11,Utilities,Electricity,Human Resources,36377.06,40472.13,Paid,-4095.07,Store Assigned
+64,29/12/2025,1,People,Recruitment,Finance,37903.98,37251.35,Paid,652.63,Store Assigned
+65,3/7/2025,6,Administration,Office Supplies,Human Resources,94098.15,125759.92,Paid,-31661.77,Store Assigned
+66,14/9/2025,9,Marketing,Promotions,IT,9333.14,9542.12,Paid,-208.98,Store Assigned
+67,24/6/2025,5,Administration,Office Supplies,Finance,35119.39,41548.06,Overdue,-6428.67,Store Assigned
+68,11/7/2025,4,People,Salaries,Marketing,46910.81,49197.07,Paid,-2286.26,Store Assigned
+69,25/11/2025,15,Occupancy,Rent,Administration,37871.99,56527.46,Pending,-18655.47,Store Assigned
+70,14/8/2025,6,Utilities,Water,Administration,18307.14,19983.47,Paid,-1676.33,Store Assigned
+71,22/8/2025,3,Administration,Office Supplies,Human Resources,9088.61,9700.45,Paid,-611.84,Store Assigned
+72,19/9/2025,8,People,Recruitment,Operations,44215.21,40708.77,Overdue,3506.44,Store Assigned
+73,23/4/2025,5,Logistics,Delivery,Marketing,28304.54,28742.62,Paid,-438.08,Store Assigned
+74,11/11/2025,11,People,Salaries,Marketing,14726.24,11421.55,Paid,3304.69,Store Assigned
+75,12/1/2025,14,Utilities,Water,Finance,12387.68,16623.01,Paid,-4235.33,Store Assigned
+76,10/12/2025,,People,Salaries,Administration,33451.14,40740.41,Paid,-7289.27,Unallocated
+77,3/11/2025,10,People,Staff Training,Human Resources,92577.51,85261.9,Paid,7315.61,Store Assigned
+78,11/6/2025,,Utilities,Electricity,Human Resources,26862.63,22195.88,Paid,4666.75,Unallocated
+79,28/2/2025,,Utilities,Internet,IT,35117.83,48060.36,Paid,-12942.53,Unallocated
+80,3/7/2025,5,Logistics,Warehousing,IT,7420.2,7647.06,Paid,-226.86,Store Assigned
+81,8/1/2025,6,Utilities,Electricity,Operations,16231.16,20092.2,Paid,-3861.04,Store Assigned
+82,31/7/2025,,Utilities,Electricity,IT,49158.53,47550.61,Paid,1607.92,Unallocated
+83,15/12/2025,10,Utilities,Electricity,Operations,107760.87,109905.13,Paid,-2144.26,Store Assigned
+84,5/12/2025,11,Marketing,Promotions,Human Resources,6270.96,7845.55,Paid,-1574.59,Store Assigned
+85,18/4/2025,10,Administration,Software Subscriptions,Marketing,1855.98,1824.81,Paid,31.17,Store Assigned
+86,26/6/2025,2,Marketing,Print Advertising,Operations,28481.25,25473.54,Paid,3007.71,Store Assigned
+87,22/3/2025,14,Logistics,Warehousing,Finance,6691.33,7070.44,Paid,-379.11,Store Assigned
+88,2/10/2025,,Utilities,Electricity,Administration,15076.66,14176.32,Paid,900.34,Unallocated
+89,28/9/2025,4,Logistics,Delivery,IT,21617.22,27153.14,Paid,-5535.92,Store Assigned
+90,16/10/2025,10,Marketing,Print Advertising,Administration,158883.22,141977.78,Paid,16905.44,Store Assigned
+91,13/2/2025,1,Administration,Professional Fees,Administration,28277.34,29477.59,Paid,-1200.25,Store Assigned
+92,1/6/2025,2,People,Staff Training,Marketing,25069.39,25604.87,Paid,-535.48,Store Assigned
+93,12/11/2025,12,Occupancy,Property Maintenance,Human Resources,78341.83,94256.61,Paid,-15914.78,Store Assigned
+94,19/2/2025,11,Marketing,Promotions,Administration,38790.73,53380.34,Overdue,-14589.61,Store Assigned
+95,22/5/2025,2,Occupancy,Property Maintenance,Human Resources,16317.28,15672.62,Paid,644.66,Store Assigned
+96,13/7/2025,6,Marketing,Promotions,Administration,15447.76,16770.89,Pending,-1323.13,Store Assigned
+97,29/1/2025,4,Logistics,Fuel,Marketing,29567.42,36863.87,Paid,-7296.45,Store Assigned
+98,17/2/2025,4,Administration,Software Subscriptions,IT,41759.64,40868.1,Paid,891.54,Store Assigned
+99,14/6/2025,3,People,Salaries,Marketing,8484.54,9890.04,Paid,-1405.5,Store Assigned
+100,20/7/2025,5,Administration,Software Subscriptions,Administration,132525.06,127531.08,Paid,4993.98,Store Assigned
+101,11/11/2025,6,Administration,Office Supplies,IT,16261.63,13765.41,Paid,2496.22,Store Assigned
+102,13/3/2025,2,Marketing,Promotions,Marketing,45013.51,49130.8,Paid,-4117.29,Store Assigned
+103,17/1/2025,15,Marketing,Digital Advertising,Human Resources,43828.89,49960.53,Pending,-6131.64,Store Assigned
+104,11/7/2025,6,Utilities,Electricity,Marketing,9518.63,11280.9,Paid,-1762.27,Store Assigned
+105,30/8/2025,,Marketing,Print Advertising,Administration,14784.59,13572.77,Paid,1211.82,Unallocated
+106,20/11/2025,12,Utilities,Water,Marketing,6633.3,5898.59,Paid,734.71,Store Assigned
+107,3/9/2025,9,Logistics,Warehousing,Finance,36175.85,26541.55,Paid,9634.3,Store Assigned
+108,5/9/2025,9,Marketing,Promotions,Administration,9514.07,9474,Paid,40.07,Store Assigned
+109,20/11/2025,8,People,Recruitment,Operations,89410.27,68414.56,Paid,20995.71,Store Assigned
+110,21/12/2025,13,Utilities,Internet,Administration,11613.71,9823.17,Paid,1790.54,Store Assigned
+111,21/5/2025,10,Administration,Professional Fees,Human Resources,30927.83,31689.46,Pending,-761.63,Store Assigned
+112,13/4/2025,15,Occupancy,Rent,Administration,9385.05,9142.77,Paid,242.28,Store Assigned
+113,21/9/2025,14,Utilities,Electricity,Finance,24174.31,29721.47,Paid,-5547.16,Store Assigned
+114,21/7/2025,10,People,Salaries,Operations,35164.66,34819.52,Pending,345.14,Store Assigned
+115,17/7/2025,3,People,Staff Training,IT,25341.62,18416.82,Paid,6924.8,Store Assigned
+116,26/6/2025,1,Occupancy,Service Charge,Marketing,32997.35,37259.33,Paid,-4261.98,Store Assigned
+117,20/6/2025,,Administration,Professional Fees,Finance,19039.86,19039.39,Paid,0.47,Unallocated
+118,3/2/2025,,Administration,Professional Fees,Marketing,18675.26,15815.48,Paid,2859.78,Unallocated
+119,26/9/2025,14,Logistics,Fuel,Finance,25035.2,27403.27,Pending,-2368.07,Store Assigned
+120,14/3/2025,3,People,Recruitment,Administration,14690.71,15042.15,Paid,-351.44,Store Assigned
+121,7/7/2025,,Occupancy,Rent,Marketing,9096.64,8214.17,Paid,882.47,Unallocated
+122,15/9/2025,8,People,Salaries,Administration,57254.92,66296.76,Paid,-9041.84,Store Assigned
+123,2/8/2025,9,Marketing,Promotions,Operations,17922.26,17836.11,Paid,86.15,Store Assigned
+124,31/12/2025,9,Marketing,Digital Advertising,Operations,14897.83,20040.93,Paid,-5143.1,Store Assigned
+125,11/7/2025,9,Logistics,Delivery,Marketing,36530.16,42221.35,Paid,-5691.19,Store Assigned
+126,8/11/2025,,Administration,Professional Fees,IT,31826.61,31821.57,Paid,5.04,Unallocated
+127,23/6/2025,12,Marketing,Promotions,Marketing,31019.96,32203.63,Overdue,-1183.67,Store Assigned
+128,14/9/2025,,Marketing,Print Advertising,IT,61172.06,69273.06,Paid,-8101,Unallocated
+129,27/8/2025,8,Logistics,Warehousing,Marketing,169845.45,168560.62,Paid,1284.83,Store Assigned
+130,27/8/2025,10,People,Recruitment,Marketing,19559.09,21032.56,Paid,-1473.47,Store Assigned
+131,24/10/2025,8,Logistics,Fuel,Finance,44832.4,51646.19,Paid,-6813.79,Store Assigned
+132,2/2/2025,7,Administration,Software Subscriptions,IT,12072.45,11390.62,Overdue,681.83,Store Assigned
+133,20/2/2025,14,Logistics,Warehousing,Finance,11705.4,11685.32,Paid,20.08,Store Assigned
+134,27/7/2025,8,Utilities,Water,Operations,33678.37,37136.2,Paid,-3457.83,Store Assigned
+135,6/6/2025,1,Administration,Software Subscriptions,Finance,71542.23,70437.96,Overdue,1104.27,Store Assigned
+136,4/12/2025,13,Utilities,Water,Human Resources,12876.88,13765.14,Overdue,-888.26,Store Assigned
+137,5/12/2025,8,Marketing,Digital Advertising,Finance,63911.64,65032.13,Paid,-1120.49,Store Assigned
+138,7/4/2025,13,People,Salaries,Marketing,6373.34,7954.25,Paid,-1580.91,Store Assigned
+139,18/12/2025,,Administration,Office Supplies,Administration,6704.23,9755.53,Paid,-3051.3,Unallocated
+140,14/4/2025,6,People,Salaries,Marketing,11373.06,10951.53,Pending,421.53,Store Assigned
+141,15/12/2025,14,Logistics,Fuel,IT,20499.63,17748.68,Paid,2750.95,Store Assigned
+142,2/6/2025,1,Logistics,Fuel,Operations,32804.58,30990.05,Paid,1814.53,Store Assigned
+143,2/9/2025,13,People,Staff Training,Marketing,58964.61,61283.72,Paid,-2319.11,Store Assigned
+144,18/3/2025,9,Marketing,Print Advertising,Operations,13188.88,17538.85,Paid,-4349.97,Store Assigned
+145,4/10/2025,2,Marketing,Promotions,Marketing,11043.46,12318.15,Paid,-1274.69,Store Assigned
+146,6/2/2025,8,Occupancy,Service Charge,Human Resources,4399.96,4892.57,Paid,-492.61,Store Assigned
+147,1/1/2025,12,Logistics,Fuel,IT,27984.31,31990.01,Paid,-4005.7,Store Assigned
+148,15/10/2025,4,Administration,Professional Fees,IT,10140.1,10718.26,Pending,-578.16,Store Assigned
+149,2/2/2025,9,Marketing,Digital Advertising,Marketing,23857.43,18443.37,Paid,5414.06,Store Assigned
+150,8/4/2025,,People,Staff Training,Marketing,30133.45,42454.6,Paid,-12321.15,Unallocated
+151,9/5/2025,5,Logistics,Delivery,Marketing,22380.67,18734.89,Paid,3645.78,Store Assigned
+152,19/10/2025,13,Utilities,Internet,Administration,54403.9,61297.33,Paid,-6893.43,Store Assigned
+153,7/10/2025,10,Logistics,Warehousing,Finance,28334.7,32438.69,Paid,-4103.99,Store Assigned
+154,13/6/2025,4,Logistics,Delivery,IT,39006.75,31458.72,Paid,7548.03,Store Assigned
+155,4/6/2025,4,Marketing,Digital Advertising,Marketing,28781.48,27822.26,Paid,959.22,Store Assigned
+156,1/8/2025,2,Marketing,Print Advertising,Administration,17236.2,20603.31,Paid,-3367.11,Store Assigned
+157,18/1/2025,14,Occupancy,Rent,Administration,36043.6,41319.21,Paid,-5275.61,Store Assigned
+158,30/5/2025,9,Logistics,Delivery,Marketing,17862.48,20106.51,Overdue,-2244.03,Store Assigned
+159,18/11/2025,3,People,Salaries,Human Resources,62568.65,62759.18,Paid,-190.53,Store Assigned
+160,31/12/2025,6,Logistics,Fuel,Finance,10795.62,10365.12,Pending,430.5,Store Assigned
+161,29/12/2025,15,Logistics,Fuel,Human Resources,33348.33,36402.86,Pending,-3054.53,Store Assigned
+162,16/7/2025,7,Logistics,Fuel,Marketing,11516.56,13431.71,Pending,-1915.15,Store Assigned
+163,26/7/2025,4,Utilities,Electricity,Marketing,11735.08,13416.23,Paid,-1681.15,Store Assigned
+164,25/10/2025,,Occupancy,Property Maintenance,IT,35888.26,31984.93,Paid,3903.33,Unallocated
+165,30/3/2025,4,Occupancy,Service Charge,Finance,32920.03,24123.76,Paid,8796.27,Store Assigned
+166,19/3/2025,12,Administration,Office Supplies,Administration,29955.23,34382.84,Paid,-4427.61,Store Assigned
+167,27/1/2025,12,Occupancy,Rent,Finance,64864.69,64727.25,Paid,137.44,Store Assigned
+168,31/3/2025,14,People,Salaries,IT,22486.58,23503.14,Paid,-1016.56,Store Assigned
+169,2/6/2025,,People,Salaries,Finance,11734.84,14947.09,Paid,-3212.25,Unallocated
+170,11/11/2025,15,Logistics,Warehousing,Operations,25973.57,26963.39,Paid,-989.82,Store Assigned
+171,16/5/2025,13,Marketing,Digital Advertising,Marketing,168737.71,171711.58,Overdue,-2973.87,Store Assigned
+172,17/5/2025,1,Administration,Software Subscriptions,Human Resources,13110.65,13354.68,Paid,-244.03,Store Assigned
+173,6/8/2025,14,People,Recruitment,IT,5272.21,6048.14,Paid,-775.93,Store Assigned
+174,2/2/2025,13,Administration,Professional Fees,Operations,46677.93,53793.99,Paid,-7116.06,Store Assigned
+175,12/1/2025,4,People,Staff Training,Operations,11289.34,10590.16,Paid,699.18,Store Assigned
+176,5/7/2025,11,Marketing,Digital Advertising,Human Resources,9245.92,11136,Paid,-1890.08,Store Assigned
+177,18/12/2025,4,Marketing,Print Advertising,Marketing,4513.12,4495.7,Paid,17.42,Store Assigned
+178,1/8/2025,10,Logistics,Warehousing,Finance,36924.5,46065.94,Pending,-9141.44,Store Assigned
+179,18/12/2025,9,Occupancy,Property Maintenance,Administration,29896.95,34173.02,Pending,-4276.07,Store Assigned
+180,23/3/2025,5,Administration,Office Supplies,Operations,30533.51,131430.33,Paid,-100896.82,Store Assigned
+181,14/10/2025,15,Administration,Software Subscriptions,Administration,19719.57,17543.64,Paid,2175.93,Store Assigned
+182,31/10/2025,3,Marketing,Digital Advertising,IT,53708.85,62502.76,Paid,-8793.91,Store Assigned
+183,14/12/2025,7,Occupancy,Service Charge,IT,6571.63,5569.47,Paid,1002.16,Store Assigned
+184,13/1/2025,9,Logistics,Warehousing,Human Resources,71642.72,70963.28,Paid,679.44,Store Assigned
+185,10/6/2025,11,Occupancy,Property Maintenance,Administration,14197.36,15474.41,Paid,-1277.05,Store Assigned
+186,16/3/2025,15,Utilities,Electricity,Marketing,23025.22,22367.91,Paid,657.31,Store Assigned
+187,24/8/2025,13,Logistics,Delivery,Marketing,7891.77,7225.67,Paid,666.1,Store Assigned
+188,18/11/2025,3,Utilities,Internet,Marketing,41950.33,42564.02,Paid,-613.69,Store Assigned
+189,8/11/2025,12,Administration,Office Supplies,Marketing,21560.91,21426.51,Paid,134.4,Store Assigned
+190,9/3/2025,,People,Recruitment,IT,15483.88,17285.04,Pending,-1801.16,Unallocated
+191,9/4/2025,4,Administration,Software Subscriptions,IT,75689.02,90838.53,Pending,-15149.51,Store Assigned
+192,5/7/2025,15,Marketing,Promotions,Marketing,17804.07,21840.17,Paid,-4036.1,Store Assigned
+193,8/8/2025,10,Logistics,Warehousing,IT,35633.42,43965.83,Paid,-8332.41,Store Assigned
+194,29/9/2025,5,Utilities,Water,Finance,23230.79,23661.23,Paid,-430.44,Store Assigned
+195,2/6/2025,,Occupancy,Service Charge,Marketing,21721.62,25289.23,Paid,-3567.61,Unallocated
+196,19/1/2025,1,People,Staff Training,IT,28930.79,22593.24,Paid,6337.55,Store Assigned
+197,25/2/2025,8,Marketing,Print Advertising,Marketing,29383.37,28424.53,Paid,958.84,Store Assigned
+198,3/3/2025,12,Utilities,Electricity,Marketing,5679.16,5377.75,Paid,301.41,Store Assigned
+199,25/8/2025,8,Utilities,Electricity,Marketing,19287.95,22444.28,Paid,-3156.33,Store Assigned
+200,24/2/2025,11,People,Staff Training,Human Resources,6227.82,5965.3,Paid,262.52,Store Assigned
+201,8/6/2025,,Utilities,Water,IT,40272.09,39030.13,Paid,1241.96,Unallocated
+202,15/12/2025,9,Administration,Software Subscriptions,IT,25507.82,27423.19,Paid,-1915.37,Store Assigned
+203,26/12/2025,,Occupancy,Property Maintenance,Finance,23763.51,23718.75,Paid,44.76,Unallocated
+204,12/9/2025,5,Occupancy,Rent,Administration,27870.75,29512.34,Paid,-1641.59,Store Assigned
+205,12/4/2025,,Logistics,Fuel,IT,20140.51,18874.58,Paid,1265.93,Unallocated
+206,30/3/2025,7,People,Recruitment,Marketing,69740.16,63902.24,Overdue,5837.92,Store Assigned
+207,5/3/2025,10,Administration,Professional Fees,Marketing,7127.86,5798.55,Paid,1329.31,Store Assigned
+208,3/10/2025,,Logistics,Delivery,Operations,13058.38,14766.63,Paid,-1708.25,Unallocated
+209,24/6/2025,4,Utilities,Electricity,Marketing,19932.12,22814.26,Paid,-2882.14,Store Assigned
+210,29/7/2025,2,Administration,Office Supplies,Human Resources,5905.76,7998.41,Overdue,-2092.65,Store Assigned
+211,19/4/2025,11,Administration,Professional Fees,Human Resources,13297.67,18277.6,Paid,-4979.93,Store Assigned
+212,28/7/2025,2,Logistics,Warehousing,IT,5975.01,7896.54,Paid,-1921.53,Store Assigned
+213,13/3/2025,10,Utilities,Water,Administration,5429.21,4685.81,Paid,743.4,Store Assigned
+214,12/5/2025,13,Marketing,Promotions,Human Resources,32985.5,26761.43,Paid,6224.07,Store Assigned
+215,9/4/2025,6,Administration,Software Subscriptions,Human Resources,42511.73,40903.37,Paid,1608.36,Store Assigned
+216,10/5/2025,1,Utilities,Water,Finance,75413.11,72094.02,Paid,3319.09,Store Assigned
+217,5/8/2025,2,Occupancy,Property Maintenance,Finance,22693.65,22656.55,Paid,37.1,Store Assigned
+218,11/2/2025,13,Utilities,Electricity,Administration,29016.03,35411.14,Paid,-6395.11,Store Assigned
+219,14/4/2025,5,Marketing,Print Advertising,Finance,11764.4,11622.82,Paid,141.58,Store Assigned
+220,16/1/2025,,People,Salaries,Administration,49950.42,46034.13,Paid,3916.29,Unallocated
+221,18/2/2025,,Logistics,Fuel,Administration,9958.5,10253.53,Paid,-295.03,Unallocated
+222,29/8/2025,13,Marketing,Print Advertising,IT,19021.61,19539.58,Paid,-517.97,Store Assigned
+223,1/7/2025,1,Utilities,Electricity,Finance,7709.06,7913.1,Paid,-204.04,Store Assigned
+224,6/5/2025,1,Utilities,Electricity,Human Resources,158383.41,146683.88,Paid,11699.53,Store Assigned
+225,11/3/2025,13,People,Staff Training,Operations,42083.3,48177.5,Paid,-6094.2,Store Assigned
+226,6/9/2025,,Administration,Professional Fees,Finance,45741.81,43651.35,Paid,2090.46,Unallocated
+227,4/2/2025,10,Utilities,Electricity,Operations,96403.21,106988.77,Paid,-10585.56,Store Assigned
+228,25/12/2025,10,Marketing,Promotions,Administration,20510.34,25826.64,Paid,-5316.3,Store Assigned
+229,28/6/2025,,People,Recruitment,Marketing,41610.6,38521.17,Pending,3089.43,Unallocated
+230,2/1/2025,,Occupancy,Rent,IT,81796.67,75829.93,Paid,5966.74,Unallocated
+231,23/10/2025,,Utilities,Water,Marketing,67519.32,63403.74,Paid,4115.58,Unallocated
+232,27/5/2025,7,Logistics,Fuel,Finance,78785.26,93433.55,Paid,-14648.29,Store Assigned
+233,16/9/2025,4,Occupancy,Service Charge,Marketing,18904.89,16849.87,Paid,2055.02,Store Assigned
+234,31/7/2025,11,Occupancy,Rent,Marketing,13992.4,10703.32,Pending,3289.08,Store Assigned
+235,25/10/2025,13,Logistics,Delivery,IT,4953.34,3896.84,Paid,1056.5,Store Assigned
+236,21/1/2025,10,Administration,Professional Fees,Operations,49863.3,53314.49,Paid,-3451.19,Store Assigned
+237,24/6/2025,15,People,Salaries,IT,20239.55,22570.76,Paid,-2331.21,Store Assigned
+238,24/12/2025,11,Utilities,Electricity,Finance,20892.28,19146,Paid,1746.28,Store Assigned
+239,23/7/2025,13,Occupancy,Property Maintenance,Marketing,8193.15,7767.8,Overdue,425.35,Store Assigned
+240,30/1/2025,1,Marketing,Print Advertising,IT,76803.05,72384.93,Paid,4418.12,Store Assigned
+241,14/3/2025,1,People,Recruitment,Marketing,34085.4,28246.09,Paid,5839.31,Store Assigned
+242,9/9/2025,10,Logistics,Fuel,Human Resources,17219.07,19079.23,Paid,-1860.16,Store Assigned
+243,19/6/2025,9,Marketing,Promotions,Human Resources,196278.34,182413.4,Paid,13864.94,Store Assigned
+244,29/4/2025,8,Marketing,Print Advertising,Operations,20383.86,21371.21,Pending,-987.35,Store Assigned
+245,30/7/2025,,Marketing,Print Advertising,Operations,12823.94,12455.63,Paid,368.31,Unallocated
+246,15/4/2025,14,People,Recruitment,Finance,21851.81,27107.51,Paid,-5255.7,Store Assigned
+247,7/4/2025,6,Utilities,Internet,Operations,46700.83,48907.72,Paid,-2206.89,Store Assigned
+248,10/10/2025,1,People,Salaries,Finance,136961.19,138852.12,Paid,-1890.93,Store Assigned
+249,25/12/2025,9,Marketing,Digital Advertising,Finance,7963.14,8562.6,Paid,-599.46,Store Assigned
+250,23/6/2025,6,Occupancy,Service Charge,Marketing,49439.26,56964.16,Paid,-7524.9,Store Assigned
+251,23/12/2025,12,Administration,Professional Fees,Marketing,5779.2,7457.12,Paid,-1677.92,Store Assigned
+252,15/8/2025,11,Utilities,Electricity,Finance,30838.29,32798.25,Paid,-1959.96,Store Assigned
+253,21/4/2025,,Utilities,Internet,Human Resources,10110.28,11568.46,Paid,-1458.18,Unallocated
+254,15/4/2025,,Administration,Software Subscriptions,Operations,10285.27,9632.55,Paid,652.72,Unallocated
+255,31/8/2025,,Administration,Office Supplies,Human Resources,10309.48,13281.43,Paid,-2971.95,Unallocated
+256,15/8/2025,11,Administration,Professional Fees,Administration,147536.08,149616.33,Paid,-2080.25,Store Assigned
+257,12/9/2025,,People,Staff Training,Operations,22123.81,21497.31,Paid,626.5,Unallocated
+258,24/8/2025,6,Marketing,Digital Advertising,Administration,50653.76,50803.47,Paid,-149.71,Store Assigned
+259,2/4/2025,5,People,Staff Training,Finance,6301.56,7351.84,Pending,-1050.28,Store Assigned
+260,10/3/2025,8,Occupancy,Rent,Finance,17291.65,15532.46,Paid,1759.19,Store Assigned
+261,14/3/2025,1,Utilities,Internet,Administration,31357.65,39417.73,Paid,-8060.08,Store Assigned
+262,23/5/2025,4,Marketing,Promotions,Marketing,12311.91,10902.64,Paid,1409.27,Store Assigned
+263,18/7/2025,2,Occupancy,Service Charge,Administration,43741.34,55869.63,Paid,-12128.29,Store Assigned
+264,18/9/2025,13,Utilities,Internet,Marketing,6128.24,3650.75,Paid,2477.49,Store Assigned
+265,13/9/2025,12,Utilities,Internet,IT,4032.62,4822.48,Paid,-789.86,Store Assigned
+266,14/4/2025,4,Logistics,Unknown,Operations,5286.69,6404.03,Paid,-1117.34,Store Assigned
+267,6/2/2025,13,Marketing,Digital Advertising,Marketing,21282.37,34112.3,Paid,-12829.93,Store Assigned
+268,7/12/2025,13,Administration,Software Subscriptions,IT,8576.4,8075.9,Pending,500.5,Store Assigned
+269,13/7/2025,3,Utilities,Electricity,Operations,72409.32,83450.15,Paid,-11040.83,Store Assigned
+270,7/5/2025,,People,Recruitment,IT,27010.46,38011.19,Paid,-11000.73,Unallocated
+271,10/3/2025,,Marketing,Digital Advertising,Administration,118203.8,118036.51,Paid,167.29,Unallocated
+272,24/2/2025,,Utilities,Internet,Operations,22199.79,26253.01,Paid,-4053.22,Unallocated
+273,11/7/2025,8,People,Staff Training,IT,23681.64,25129.05,Paid,-1447.41,Store Assigned
+274,9/10/2025,4,Administration,Software Subscriptions,Human Resources,65203.83,73727.52,Paid,-8523.69,Store Assigned
+275,2/8/2025,5,People,Recruitment,Marketing,7207.7,10506.09,Paid,-3298.39,Store Assigned
+276,20/11/2025,15,Administration,Software Subscriptions,Operations,14674.39,21906.89,Pending,-7232.5,Store Assigned
+277,3/5/2025,9,Logistics,Fuel,Marketing,102350.77,103368.08,Paid,-1017.31,Store Assigned
+278,1/9/2025,13,Utilities,Water,Administration,9370.63,10169.53,Paid,-798.9,Store Assigned
+279,1/12/2025,14,Occupancy,Rent,Human Resources,42750.65,49496.22,Paid,-6745.57,Store Assigned
+280,5/9/2025,,Logistics,Warehousing,Marketing,38090.89,26000.5,Paid,12090.39,Unallocated
+281,12/3/2025,10,Utilities,Internet,Marketing,55941.32,63308.45,Paid,-7367.13,Store Assigned
+282,16/1/2025,4,Marketing,Digital Advertising,Marketing,21802.92,23489.77,Paid,-1686.85,Store Assigned
+283,1/1/2025,10,Occupancy,Service Charge,Human Resources,33843.14,44047.53,Paid,-10204.39,Store Assigned
+284,5/4/2025,5,Utilities,Electricity,Marketing,54742.56,69554.55,Paid,-14811.99,Store Assigned
+285,19/10/2025,13,Marketing,Digital Advertising,Administration,18223.97,14348.2,Pending,3875.77,Store Assigned
+286,14/12/2025,9,Marketing,Promotions,Marketing,22176.32,30837.03,Paid,-8660.71,Store Assigned
+287,17/6/2025,3,Occupancy,Rent,IT,43246.18,38784.66,Paid,4461.52,Store Assigned
+288,30/6/2025,5,Utilities,Internet,Marketing,44579.73,33676.31,Paid,10903.42,Store Assigned
+289,7/1/2025,15,Administration,Software Subscriptions,Operations,19012.2,27863.49,Paid,-8851.29,Store Assigned
+290,29/1/2025,,People,Staff Training,IT,19813.59,25172.59,Paid,-5359,Unallocated
+291,27/4/2025,13,People,Staff Training,Marketing,30029.66,25536.6,Paid,4493.06,Store Assigned
+292,3/1/2025,14,Administration,Software Subscriptions,Operations,10609.81,12415.09,Paid,-1805.28,Store Assigned
+293,16/6/2025,11,Occupancy,Property Maintenance,IT,28486.85,120770.055,Paid,-92283.205,Store Assigned
+294,17/3/2025,1,People,Recruitment,Finance,24568.21,26497.05,Pending,-1928.84,Store Assigned
+295,5/11/2025,7,Utilities,Internet,Operations,22441.37,25316.5,Paid,-2875.13,Store Assigned
+296,4/9/2025,9,Marketing,Promotions,Operations,44851.65,47661.2,Paid,-2809.55,Store Assigned
+297,14/2/2025,11,people,Salaries,Marketing,39348.35,51888.38,Paid,-12540.03,Store Assigned
+298,28/6/2025,12,Occupancy,Property Maintenance,Finance,46743.99,50718.85,Paid,-3974.86,Store Assigned
+299,30/9/2025,14,Logistics,Warehousing,Human Resources,36524.64,35633.21,Paid,891.43,Store Assigned
+300,11/1/2025,11,Marketing,Print Advertising,Human Resources,25764.27,35640.38,Paid,-9876.11,Store Assigned
+301,1/2/2025,12,Logistics,Fuel,Marketing,88368.05,94679.38,Paid,-6311.33,Store Assigned
+302,19/11/2025,7,People,Staff Training,IT,22961.92,27858.36,Overdue,-4896.44,Store Assigned
+303,23/7/2025,1,People,Staff Training,Finance,39283.16,53738.99,Overdue,-14455.83,Store Assigned
+304,21/6/2025,7,Marketing,Print Advertising,Administration,43956.86,53640.95,Paid,-9684.09,Store Assigned
+305,18/11/2025,14,People,Salaries,Human Resources,32714.72,24106.12,Paid,8608.6,Store Assigned
+306,15/1/2025,7,Logistics,Fuel,IT,101766.61,80071.99,Pending,21694.62,Store Assigned
+307,31/7/2025,13,Utilities,Electricity,Human Resources,19955,25887.73,Paid,-5932.73,Store Assigned
+308,3/1/2025,1,Administration,Software Subscriptions,IT,52127.65,61991.9,Paid,-9864.25,Store Assigned
+309,10/2/2025,4,Marketing,Print Advertising,Marketing,28121.28,25873.88,Paid,2247.4,Store Assigned
+310,30/11/2025,3,People,Staff Training,IT,29360.77,32329.36,Paid,-2968.59,Store Assigned
+311,10/1/2025,4,Logistics,Fuel,Human Resources,20258.09,19022.02,Paid,1236.07,Store Assigned
+312,20/9/2025,11,Marketing,Print Advertising,Marketing,16868.25,14110.71,Paid,2757.54,Store Assigned
+313,30/4/2025,1,Logistics,Fuel,Finance,12269.97,9818.77,Pending,2451.2,Store Assigned
+314,11/8/2025,3,Administration,Unknown,IT,36063.56,36397.19,Paid,-333.63,Store Assigned
+315,30/5/2025,10,Logistics,Delivery,Marketing,29632.1,19171.46,Paid,10460.64,Store Assigned
+316,23/6/2025,9,Occupancy,Service Charge,Administration,95951.36,65229.75,Paid,30721.61,Store Assigned
+317,17/2/2025,4,Logistics,Warehousing,Marketing,330098.73,330449.47,Paid,-350.74,Store Assigned
+318,26/3/2025,2,Logistics,Warehousing,Administration,24434.49,22521.5,Paid,1912.99,Store Assigned
+319,4/7/2025,15,People,Staff Training,Operations,15273.94,16537.5,Paid,-1263.56,Store Assigned
+320,22/5/2025,14,People,Recruitment,IT,10950.36,12063.73,Paid,-1113.37,Store Assigned
+321,5/8/2025,5,Utilities,Electricity,Marketing,11806.77,15076.94,Paid,-3270.17,Store Assigned
+322,30/10/2025,10,Occupancy,Property Maintenance,Marketing,9194.87,10194.34,Paid,-999.47,Store Assigned
+323,28/10/2025,2,Occupancy,Property Maintenance,Finance,13480.54,15165.28,Paid,-1684.74,Store Assigned
+324,7/5/2025,14,Logistics,Warehousing,Finance,10208.95,12071.45,Paid,-1862.5,Store Assigned
+325,3/10/2025,8,Occupancy,Service Charge,Human Resources,138730.99,181361.03,Pending,-42630.04,Store Assigned
+326,13/2/2025,11,Utilities,Internet,Administration,47767.3,45166.37,Paid,2600.93,Store Assigned
+327,23/2/2025,13,Logistics,Warehousing,Operations,16222.53,13807.98,Pending,2414.55,Store Assigned
+328,30/4/2025,3,Utilities,Internet,IT,50091.81,47869,Pending,2222.81,Store Assigned
+329,9/5/2025,15,Logistics,Fuel,Administration,22345.36,21120.66,Paid,1224.7,Store Assigned
+330,19/7/2025,4,Administration,Software Subscriptions,IT,43499.56,56718.08,Paid,-13218.52,Store Assigned
+331,14/5/2025,2,Occupancy,Property Maintenance,Operations,32205.31,48319.19,Paid,-16113.88,Store Assigned
+332,18/6/2025,,People,Recruitment,Administration,32825.52,46560.84,Paid,-13735.32,Unallocated
+333,22/5/2025,8,Utilities,Electricity,Administration,17321.86,16853.45,Paid,468.41,Store Assigned
+334,18/5/2025,4,Occupancy,Service Charge,Operations,129255.71,147356.73,Paid,-18101.02,Store Assigned
+335,12/8/2025,6,Administration,Professional Fees,Operations,12321.38,15491.58,Paid,-3170.2,Store Assigned
+336,7/6/2025,1,Logistics,Delivery,Administration,107502.48,107590.1,Paid,-87.62,Store Assigned
+337,26/7/2025,11,Utilities,Electricity,Operations,67602.35,72676.5,Paid,-5074.15,Store Assigned
+338,4/9/2025,9,Utilities,Electricity,Human Resources,7541.99,6161.25,Pending,1380.74,Store Assigned
+339,22/6/2025,13,Utilities,Water,Marketing,23344.47,18246.7,Paid,5097.77,Store Assigned
+340,10/12/2025,,People,Salaries,IT,171907.54,145753.74,Paid,26153.8,Unallocated
+341,12/5/2025,9,Logistics,Warehousing,Administration,12793.2,12031.33,Paid,761.87,Store Assigned
+342,24/7/2025,5,People,Salaries,Finance,292273.54,281016.62,Pending,11256.92,Store Assigned
+343,28/1/2025,7,Occupancy,Property Maintenance,Marketing,29224.3,25545.17,Paid,3679.13,Store Assigned
+344,2/11/2025,13,Marketing,Print Advertising,Finance,21643.38,23954.73,Paid,-2311.35,Store Assigned
+345,7/4/2025,2,Logistics,Warehousing,Finance,30117.43,37065.69,Pending,-6948.26,Store Assigned
+346,31/3/2025,14,People,Staff Training,Administration,9141.15,10456.73,Paid,-1315.58,Store Assigned
+347,9/12/2025,15,Utilities,Water,Human Resources,21570.91,20372.82,Paid,1198.09,Store Assigned
+348,23/12/2025,1,Administration,Office Supplies,Marketing,31334.35,35436.04,Paid,-4101.69,Store Assigned
+349,13/6/2025,,Utilities,Internet,IT,15088.58,17757.9,Paid,-2669.32,Unallocated
+350,11/9/2025,11,People,Salaries,Marketing,11664.73,13042.47,Paid,-1377.74,Store Assigned
+351,9/4/2025,,Utilities,Internet,Human Resources,29278.53,33047.89,Paid,-3769.36,Unallocated
+352,2/7/2025,10,Administration,Software Subscriptions,Administration,40272.11,42478.68,Paid,-2206.57,Store Assigned
+353,6/1/2025,15,Utilities,Water,Human Resources,82679.93,72168.51,Paid,10511.42,Store Assigned
+354,25/10/2025,13,People,Staff Training,Marketing,50341.59,39271.08,Paid,11070.51,Store Assigned
+355,3/7/2025,13,Occupancy,Rent,Marketing,17054.12,19061.93,Paid,-2007.81,Store Assigned
+356,12/1/2025,3,Marketing,Promotions,IT,44074.64,45758.95,Paid,-1684.31,Store Assigned
+357,29/11/2025,,Utilities,Internet,Human Resources,35325.76,46980.56,Paid,-11654.8,Unallocated
+358,25/9/2025,4,Occupancy,Property Maintenance,Marketing,11863.23,11439.22,Paid,424.01,Store Assigned
+359,26/7/2025,,Utilities,Electricity,IT,21289.26,21432.21,Paid,-142.95,Unallocated
+360,1/12/2025,11,Administration,Professional Fees,Operations,19901.25,21313.92,Paid,-1412.67,Store Assigned
+361,14/4/2025,9,Marketing,Print Advertising,Marketing,82829.71,63862.14,Paid,18967.57,Store Assigned
+362,4/11/2025,14,Utilities,Electricity,IT,20662.34,24551.59,Overdue,-3889.25,Store Assigned
+363,8/3/2025,8,Utilities,Electricity,Administration,57863.95,43195.89,Pending,14668.06,Store Assigned
+364,23/11/2025,,People,Recruitment,Human Resources,7977.9,8656.92,Paid,-679.02,Unallocated
+365,22/2/2025,11,Administration,Professional Fees,Administration,35605.74,27550.33,Paid,8055.41,Store Assigned
+366,22/4/2025,11,Administration,Office Supplies,Administration,76613.82,92063.36,Paid,-15449.54,Store Assigned
+367,4/10/2025,,Occupancy,Property Maintenance,Administration,42405.77,24886.23,Paid,17519.54,Unallocated
+368,27/11/2025,10,Occupancy,Service Charge,Marketing,67054.01,91169.87,Paid,-24115.86,Store Assigned
+369,4/3/2025,,Occupancy,Property Maintenance,Human Resources,11028.47,9248.04,Paid,1780.43,Unallocated
+370,23/9/2025,,Administration,Office Supplies,Operations,6638.71,5894.17,Paid,744.54,Unallocated
+371,8/1/2025,2,Utilities,Water,Administration,14297.26,14133.22,Paid,164.04,Store Assigned
+372,10/11/2025,14,Logistics,Delivery,Finance,7227.04,7925.07,Paid,-698.03,Store Assigned
+373,1/7/2025,,People,Recruitment,Human Resources,20876.03,19522.73,Paid,1353.3,Unallocated
+374,17/6/2025,,Marketing,Print Advertising,Human Resources,66628.63,101380.4,Paid,-34751.77,Unallocated
+375,1/12/2025,14,People,Staff Training,Marketing,37792.01,40687.85,Paid,-2895.84,Store Assigned
+376,5/4/2025,,Utilities,Internet,Human Resources,4345.02,5408.35,Paid,-1063.33,Unallocated
+377,7/7/2025,,Occupancy,Service Charge,Operations,9450.61,10525.01,Paid,-1074.4,Unallocated
+378,22/12/2025,12,People,Salaries,Administration,77869.06,65756.42,Paid,12112.64,Store Assigned
+379,16/10/2025,7,Administration,Professional Fees,Marketing,23643.53,26213.46,Paid,-2569.93,Store Assigned
+380,26/10/2025,10,Marketing,Promotions,Operations,45239.34,33872.77,Paid,11366.57,Store Assigned
+381,29/11/2025,,Logistics,Delivery,Human Resources,24531.51,24968.31,Paid,-436.8,Unallocated
+382,20/4/2025,7,Marketing,Digital Advertising,Marketing,16424.49,23025.11,Overdue,-6600.62,Store Assigned
+383,20/8/2025,10,Utilities,Internet,Administration,24006.22,30971.7,Paid,-6965.48,Store Assigned
+384,20/5/2025,2,Administration,Software Subscriptions,IT,26642.78,21213.43,Paid,5429.35,Store Assigned
+385,11/6/2025,,Logistics,Warehousing,Human Resources,49189.3,42992.07,Paid,6197.23,Unallocated
+386,18/8/2025,,Occupancy,Property Maintenance,Finance,28676.65,38227.9,Paid,-9551.25,Unallocated
+387,23/4/2025,,Logistics,Delivery,IT,50536.48,51024.67,Paid,-488.19,Unallocated
+388,30/11/2025,9,Marketing,Promotions,IT,25323.9,26714.44,Overdue,-1390.54,Store Assigned
+389,1/6/2025,1,People,Recruitment,Operations,15883.58,17999.1,Paid,-2115.52,Store Assigned
+390,11/7/2025,14,Administration,Software Subscriptions,Administration,8687.61,10065.87,Paid,-1378.26,Store Assigned
+391,28/1/2025,2,Utilities,Internet,Marketing,84327.58,106231.77,Paid,-21904.19,Store Assigned
+392,22/10/2025,10,Occupancy,Rent,Operations,29824.05,25565.09,Paid,4258.96,Store Assigned
+393,24/3/2025,5,Occupancy,Service Charge,Marketing,12979.86,12933.14,Paid,46.72,Store Assigned
+394,4/11/2025,,Occupancy,Rent,Finance,63047.28,63378.6,Paid,-331.32,Unallocated
+395,15/6/2025,,Marketing,Digital Advertising,Marketing,13497.75,15719.8,Paid,-2222.05,Unallocated
+396,17/11/2025,4,Logistics,Fuel,Administration,29500.71,31023.66,Paid,-1522.95,Store Assigned
+397,25/9/2025,8,Administration,Professional Fees,IT,20707.31,21699.76,Paid,-992.45,Store Assigned
+398,25/12/2025,14,Logistics,Warehousing,Administration,23719.06,29662.26,Paid,-5943.2,Store Assigned
+399,19/11/2025,6,Administration,Office Supplies,Marketing,24613.23,29346.2,Overdue,-4732.97,Store Assigned
+400,24/7/2025,,Administration,Office Supplies,Marketing,79278.48,71940.03,Paid,7338.45,Unallocated
+401,5/4/2025,8,Marketing,Promotions,Human Resources,69469.95,85851.35,Paid,-16381.4,Store Assigned
+402,4/4/2025,14,Occupancy,Property Maintenance,Human Resources,29096.8,33798.7,Paid,-4701.9,Store Assigned
+403,16/4/2025,,People,Staff Training,Marketing,14889.85,19981.08,Paid,-5091.23,Unallocated
+404,10/6/2025,13,People,Staff Training,Operations,12974.81,12803.5,Paid,171.31,Store Assigned
+405,15/5/2025,1,Administration,Software Subscriptions,IT,31882.27,30812.01,Pending,1070.26,Store Assigned
+406,29/6/2025,,Administration,Software Subscriptions,Operations,3433.28,3723.09,Paid,-289.81,Unallocated
+407,26/5/2025,1,Logistics,Fuel,Finance,13108.31,16284.59,Paid,-3176.28,Store Assigned
+408,5/7/2025,,Occupancy,Service Charge,Operations,22866.17,24907.29,Paid,-2041.12,Unallocated
+409,7/1/2025,13,Administration,Office Supplies,Administration,8273.28,12652.34,Paid,-4379.06,Store Assigned
+410,31/1/2025,13,Administration,Professional Fees,Operations,56252.23,47511.8,Paid,8740.43,Store Assigned
+411,6/4/2025,1,Occupancy,Service Charge,Finance,32779.49,47646.72,Overdue,-14867.23,Store Assigned
+412,10/3/2025,13,People,Recruitment,Finance,66796.3,61125.68,Paid,5670.62,Store Assigned
+413,3/3/2025,15,Occupancy,Property Maintenance,Finance,37119.11,30479.03,Paid,6640.08,Store Assigned
+414,13/3/2025,12,Marketing,Digital Advertising,Finance,36463.73,35776.46,Paid,687.27,Store Assigned
+415,22/4/2025,,Utilities,Electricity,IT,157811.02,213130.02,Paid,-55319,Unallocated
+416,23/12/2025,3,Occupancy,Service Charge,Finance,46827.54,44452.94,Paid,2374.6,Store Assigned
+417,10/6/2025,3,People,Recruitment,Human Resources,141867.78,151255.83,Paid,-9388.05,Store Assigned
+418,13/6/2025,5,People,Salaries,Administration,40395.24,43418.58,Overdue,-3023.34,Store Assigned
+419,13/9/2025,14,Occupancy,Rent,Operations,113769.05,118870.88,Paid,-5101.83,Store Assigned
+420,4/6/2025,3,Utilities,Electricity,IT,13433.75,14457.52,Paid,-1023.77,Store Assigned
+421,3/4/2025,13,Utilities,Electricity,Finance,4083.98,4128.34,Paid,-44.36,Store Assigned
+422,13/9/2025,15,Utilities,Electricity,Finance,44491.64,46411.53,Paid,-1919.89,Store Assigned
+423,15/8/2025,,Administration,Software Subscriptions,IT,60382.5,79717.98,Paid,-19335.48,Unallocated
+424,31/12/2025,,Occupancy,Property Maintenance,Operations,24611.57,29523.75,Paid,-4912.18,Unallocated
+425,21/6/2025,14,Logistics,Fuel,Human Resources,10687.22,14513.94,Overdue,-3826.72,Store Assigned
+426,3/4/2025,6,Marketing,Print Advertising,Operations,23465.75,19535.85,Paid,3929.9,Store Assigned
+427,17/6/2025,8,Logistics,Warehousing,Finance,31960.2,29305.16,Paid,2655.04,Store Assigned
+428,21/9/2025,8,Marketing,Digital Advertising,Administration,10802.81,13278.11,Paid,-2475.3,Store Assigned
+429,15/3/2025,11,Administration,Professional Fees,Human Resources,6709.31,7260.17,Paid,-550.86,Store Assigned
+430,4/2/2025,13,Logistics,Warehousing,Operations,15824.11,11480.08,Paid,4344.03,Store Assigned
+431,29/10/2025,12,Occupancy,Service Charge,Marketing,8231.92,8482.52,Paid,-250.6,Store Assigned
+432,13/9/2025,4,Logistics,Warehousing,Operations,153167.58,179201.03,Paid,-26033.45,Store Assigned
+433,30/4/2025,12,Logistics,Warehousing,Marketing,19653.87,19223.43,Paid,430.44,Store Assigned
+434,11/9/2025,9,Occupancy,Rent,Human Resources,27012.13,18570.18,Paid,8441.95,Store Assigned
+435,3/11/2025,9,Marketing,Digital Advertising,Operations,45449.78,42617.6,Paid,2832.18,Store Assigned
+436,11/10/2025,10,People,Staff Training,IT,27399.56,33915.74,Paid,-6516.18,Store Assigned
+437,22/5/2025,10,Administration,Professional Fees,IT,46491.34,63159.69,Paid,-16668.35,Store Assigned
+438,11/2/2025,10,Administration,Software Subscriptions,Marketing,12477.04,16316.73,Paid,-3839.69,Store Assigned
+439,26/11/2025,3,Marketing,Print Advertising,Human Resources,13665.91,8511.59,Paid,5154.32,Store Assigned
+440,15/5/2025,4,Logistics,Warehousing,IT,13082.03,13120.09,Paid,-38.06,Store Assigned
+441,25/10/2025,7,Logistics,Delivery,Administration,49786.29,56139.12,Pending,-6352.83,Store Assigned
+442,30/8/2025,,Occupancy,Property Maintenance,Administration,26595.61,22080.4,Paid,4515.21,Unallocated
+443,15/11/2025,2,Marketing,Print Advertising,Finance,71108.82,75816.63,Paid,-4707.81,Store Assigned
+444,6/1/2025,15,Logistics,Fuel,Finance,151933.27,160059.87,Paid,-8126.6,Store Assigned
+445,6/4/2025,3,Logistics,Fuel,Marketing,21819.75,21969.92,Pending,-150.17,Store Assigned
+446,7/10/2025,6,Logistics,Fuel,Administration,106545.1,117101.81,Paid,-10556.71,Store Assigned
+447,4/10/2025,5,Occupancy,Service Charge,Marketing,12766.24,9464.96,Paid,3301.28,Store Assigned
+448,25/8/2025,12,Utilities,Internet,Human Resources,66345.48,73310.1,Paid,-6964.62,Store Assigned
+449,8/10/2025,8,Utilities,Electricity,Administration,20008.97,20941.37,Paid,-932.4,Store Assigned
+450,29/12/2025,6,Logistics,Delivery,Operations,18172.68,16127.08,Paid,2045.6,Store Assigned
+451,22/5/2025,2,Occupancy,Rent,Marketing,34422.97,40030.6,Overdue,-5607.63,Store Assigned
+452,2/8/2025,13,Occupancy,Property Maintenance,Administration,68247.03,78797.56,Paid,-10550.53,Store Assigned
+453,6/3/2025,8,Utilities,Electricity,IT,8043.27,9628.08,Paid,-1584.81,Store Assigned
+454,13/7/2025,11,Occupancy,Property Maintenance,IT,68609.31,85416.95,Paid,-16807.64,Store Assigned
+455,15/2/2025,4,Marketing,Promotions,Administration,20284.34,12808.24,Paid,7476.1,Store Assigned
+456,18/9/2025,12,Occupancy,Service Charge,Human Resources,13162.3,13011.04,Paid,151.26,Store Assigned
+457,17/10/2025,,Administration,Software Subscriptions,Administration,25491.35,25807.57,Paid,-316.22,Unallocated
+458,2/6/2025,7,Occupancy,Service Charge,IT,111913.15,116053.85,Paid,-4140.7,Store Assigned
+459,21/2/2025,2,Utilities,Water,Operations,13729.06,13764.97,Paid,-35.91,Store Assigned
+460,10/2/2025,1,Marketing,Print Advertising,Finance,8222.66,8294.75,Paid,-72.09,Store Assigned
+461,14/10/2025,4,People,Recruitment,Marketing,18907.78,23272.69,Paid,-4364.91,Store Assigned
+462,15/8/2025,11,People,Salaries,Human Resources,94938.56,92171.74,Paid,2766.82,Store Assigned
+463,19/4/2025,5,Marketing,Promotions,Operations,24179.92,25595,Pending,-1415.08,Store Assigned
+464,13/2/2025,4,Utilities,Internet,Finance,14306.93,11289.92,Paid,3017.01,Store Assigned
+465,10/4/2025,13,Logistics,Warehousing,IT,51941.27,55729.69,Pending,-3788.42,Store Assigned
+466,16/12/2025,10,Marketing,Print Advertising,Administration,8168.34,7470.25,Paid,698.09,Store Assigned
+467,12/5/2025,13,Marketing,Digital Advertising,IT,28960.24,24863.67,Paid,4096.57,Store Assigned
+468,26/12/2025,1,Administration,Professional Fees,Human Resources,16218.15,13629.61,Paid,2588.54,Store Assigned
+469,5/1/2025,5,Occupancy,Rent,Human Resources,27968.34,31434.56,Paid,-3466.22,Store Assigned
+470,15/6/2025,13,Administration,Software Subscriptions,Human Resources,17682.17,18398.5,Paid,-716.33,Store Assigned
+471,1/4/2025,6,Utilities,Electricity,Finance,8142.14,4523.08,Paid,3619.06,Store Assigned
+472,6/1/2025,5,People,Recruitment,Administration,25781.94,27133.25,Paid,-1351.31,Store Assigned
+473,10/11/2025,15,Logistics,Delivery,Finance,31992.4,37521.29,Paid,-5528.89,Store Assigned
+474,15/4/2025,6,Administration,Professional Fees,Operations,6862.36,7756.66,Paid,-894.3,Store Assigned
+475,31/8/2025,9,Occupancy,Property Maintenance,IT,41298.83,42945.48,Paid,-1646.65,Store Assigned
+476,13/1/2025,11,People,Staff Training,Marketing,7587.16,7483.73,Overdue,103.43,Store Assigned
+477,8/10/2025,9,Logistics,Fuel,Finance,5465.87,3469.25,Paid,1996.62,Store Assigned
+478,25/11/2025,,Utilities,Water,Administration,25602.85,36128.81,Overdue,-10525.96,Unallocated
+479,15/8/2025,,Utilities,Internet,IT,35276.29,42279.28,Paid,-7002.99,Unallocated
+480,19/2/2025,15,Occupancy,Rent,Finance,20480.72,17162.48,Pending,3318.24,Store Assigned
+481,14/5/2025,5,People,Recruitment,Operations,36567.83,38484.83,Paid,-1917,Store Assigned
+482,19/6/2025,2,Administration,Office Supplies,Human Resources,23215.36,22835.39,Paid,379.97,Store Assigned
+483,1/1/2025,11,Logistics,Warehousing,Marketing,9830.72,12568.88,Paid,-2738.16,Store Assigned
+484,6/6/2025,4,Logistics,Warehousing,Marketing,45842.33,45760.61,Paid,81.72,Store Assigned
+485,22/2/2025,6,Logistics,Fuel,Finance,21627.28,24290.01,Paid,-2662.73,Store Assigned
+486,21/12/2025,15,Marketing,Digital Advertising,Human Resources,21363.65,18316.69,Paid,3046.96,Store Assigned
+487,17/10/2025,10,Logistics,Delivery,Human Resources,53501.85,39369.91,Paid,14131.94,Store Assigned
+488,5/3/2025,10,Administration,Professional Fees,IT,18538.22,22509.88,Paid,-3971.66,Store Assigned
+489,31/5/2025,,Logistics,Warehousing,Administration,7005.8,6790.44,Paid,215.36,Unallocated
+490,11/3/2025,4,Utilities,Electricity,Finance,7443.64,9842.62,Paid,-2398.98,Store Assigned
+491,23/1/2025,8,Logistics,Warehousing,Operations,143029,136781.29,Overdue,6247.71,Store Assigned
+492,27/3/2025,15,Occupancy,Rent,Human Resources,12119.58,14127.65,Paid,-2008.07,Store Assigned
+493,29/5/2025,4,People,Salaries,Human Resources,19040.87,21264.28,Paid,-2223.41,Store Assigned
+494,2/1/2025,15,Utilities,Water,Operations,6422.52,5942.67,Paid,479.85,Store Assigned
+495,10/5/2025,9,Occupancy,Service Charge,Administration,19362.46,14493.26,Paid,4869.2,Store Assigned
+496,8/1/2025,,Logistics,Delivery,Finance,28577.53,25467.56,Paid,3109.97,Unallocated
+497,30/5/2025,13,Logistics,Warehousing,Administration,16174.11,22652.74,Paid,-6478.63,Store Assigned
+498,10/9/2025,2,People,Recruitment,IT,10072.96,11809.06,Paid,-1736.1,Store Assigned
+499,10/4/2025,2,Administration,Software Subscriptions,Operations,13040.98,15170.36,Paid,-2129.38,Store Assigned
+500,16/2/2025,5,Logistics,Warehousing,Operations,80359.67,77518.42,Paid,2841.25,Store Assigned
+501,9/9/2025,,Logistics,Delivery,Marketing,69225.41,44399.35,Paid,24826.06,Unallocated
+502,21/3/2025,2,Occupancy,Service Charge,IT,17926.34,18000.62,Paid,-74.28,Store Assigned
+503,24/3/2025,8,Logistics,Warehousing,Marketing,29305.82,26313.92,Overdue,2991.9,Store Assigned
+504,24/11/2025,4,Administration,Professional Fees,Marketing,38420.37,42966.18,Paid,-4545.81,Store Assigned
+505,18/5/2025,,Utilities,Electricity,Marketing,110996.64,123756.24,Paid,-12759.6,Unallocated
+506,23/10/2025,,Occupancy,Service Charge,Finance,18849.23,25131.25,Paid,-6282.02,Unallocated
+507,17/1/2025,14,Marketing,Promotions,Administration,5763.32,4382.71,Paid,1380.61,Store Assigned
+508,4/5/2025,4,Utilities,Electricity,Marketing,41937.04,45537.22,Paid,-3600.18,Store Assigned
+509,24/11/2025,6,Occupancy,Rent,Marketing,24963.81,28535.79,Paid,-3571.98,Store Assigned
+510,23/1/2025,3,Marketing,Promotions,IT,11462.45,13133.45,Paid,-1671,Store Assigned
+511,12/10/2025,10,Occupancy,Service Charge,Human Resources,19145.95,21448.06,Paid,-2302.11,Store Assigned
+512,23/1/2025,15,Administration,Software Subscriptions,Finance,7537.3,8228.41,Paid,-691.11,Store Assigned
+513,19/5/2025,2,Utilities,Electricity,Operations,4342.65,4632.07,Paid,-289.42,Store Assigned
+514,17/11/2025,3,Marketing,Print Advertising,Operations,15655.81,15729.83,Paid,-74.02,Store Assigned
+515,11/2/2025,5,Marketing,Print Advertising,Finance,31903.01,40440.52,Paid,-8537.51,Store Assigned
+516,17/5/2025,1,Utilities,Water,Administration,41928.84,39118.7,Overdue,2810.14,Store Assigned
+517,18/8/2025,2,Administration,Office Supplies,Finance,42782.67,41601.5,Paid,1181.17,Store Assigned
+518,23/4/2025,,Occupancy,Rent,Human Resources,14694.15,17213.27,Paid,-2519.12,Unallocated
+519,31/5/2025,12,People,Salaries,IT,68059.44,67748.33,Paid,311.11,Store Assigned
+520,4/12/2025,8,People,Recruitment,Operations,7858.29,7578.11,Overdue,280.18,Store Assigned
+521,7/5/2025,13,People,Recruitment,Marketing,18022.59,22340.31,Paid,-4317.72,Store Assigned
+522,24/7/2025,,Logistics,Warehousing,IT,48419.39,50745.46,Pending,-2326.07,Unallocated
+523,2/1/2025,6,Logistics,Warehousing,IT,36897.42,53957.56,Pending,-17060.14,Store Assigned
+524,31/3/2025,3,Administration,Professional Fees,IT,27330.02,24419.39,Paid,2910.63,Store Assigned
+525,2/7/2025,7,Utilities,Internet,Human Resources,29453.11,31609.95,Paid,-2156.84,Store Assigned
+526,13/7/2025,2,People,Staff Training,Operations,33909.88,18894.66,Paid,15015.22,Store Assigned
+527,2/9/2025,6,Logistics,Fuel,Administration,24254.84,27251.78,Paid,-2996.94,Store Assigned
+528,24/2/2025,8,Utilities,Water,IT,67143.93,58235.01,Overdue,8908.92,Store Assigned
+529,23/10/2025,8,Occupancy,Service Charge,IT,34041.53,34236.33,Paid,-194.8,Store Assigned
+530,8/10/2025,10,Occupancy,Service Charge,Marketing,28915.36,27963.61,Paid,951.75,Store Assigned
+531,4/12/2025,7,Logistics,Delivery,Operations,2994.41,2331.83,Paid,662.58,Store Assigned
+532,3/3/2025,,Utilities,Water,Operations,50934.36,56413.78,Paid,-5479.42,Unallocated
+533,21/2/2025,,Administration,Office Supplies,IT,15828.37,15992.12,Paid,-163.75,Unallocated
+534,20/12/2025,,Marketing,Print Advertising,Marketing,32091.36,32876.51,Pending,-785.15,Unallocated
+535,25/8/2025,12,Logistics,Warehousing,IT,70749.75,45213.45,Paid,25536.3,Store Assigned
+536,7/10/2025,,Administration,Office Supplies,Marketing,7276.46,8992.64,Paid,-1716.18,Unallocated
+537,1/7/2025,,Marketing,Print Advertising,Finance,10958.35,11641.82,Paid,-683.47,Unallocated
+538,7/6/2025,8,Utilities,Internet,Marketing,12164.92,15473.8,Paid,-3308.88,Store Assigned
+539,5/12/2025,2,Marketing,Digital Advertising,Operations,53829.17,28200.97,Paid,25628.2,Store Assigned
+540,2/8/2025,2,Logistics,Delivery,Human Resources,36009.38,39974.78,Paid,-3965.4,Store Assigned
+541,29/6/2025,12,Administration,Office Supplies,IT,34335.34,34902.22,Paid,-566.88,Store Assigned
+542,12/6/2025,11,Administration,Office Supplies,Operations,55005.82,62262.8,Paid,-7256.98,Store Assigned
+543,28/12/2025,9,People,Recruitment,Marketing,4214.04,5335.64,Paid,-1121.6,Store Assigned
+544,11/11/2025,4,Logistics,Warehousing,IT,36457.95,43930.47,Paid,-7472.52,Store Assigned
+545,11/10/2025,1,Marketing,Digital Advertising,Human Resources,30611.65,32018.15,Paid,-1406.5,Store Assigned
+546,1/6/2025,9,Utilities,Water,Marketing,50444.8,61112.21,Paid,-10667.41,Store Assigned
+547,17/5/2025,10,Logistics,Fuel,Administration,6824.09,6165.24,Paid,658.85,Store Assigned
+548,24/4/2025,2,Marketing,Digital Advertising,Administration,16897.66,19208.53,Paid,-2310.87,Store Assigned
+549,14/2/2025,,Administration,Software Subscriptions,Operations,13452.62,14692.18,Paid,-1239.56,Unallocated
+550,14/3/2025,7,Utilities,Electricity,IT,41937.32,58110.14,Paid,-16172.82,Store Assigned
+551,28/2/2025,12,Administration,Software Subscriptions,Human Resources,9716.88,10504.55,Paid,-787.67,Store Assigned
+552,14/12/2025,6,Utilities,Internet,Administration,8549.28,7928.45,Paid,620.83,Store Assigned
+553,7/12/2025,,Marketing,Digital Advertising,Human Resources,24989.2,23650.85,Paid,1338.35,Unallocated
+554,22/1/2025,10,Occupancy,Property Maintenance,Administration,11608.02,12251.17,Paid,-643.15,Store Assigned
+555,18/4/2025,10,People,Staff Training,Human Resources,14865.49,11256.31,Paid,3609.18,Store Assigned
+556,24/5/2025,,Administration,Professional Fees,Administration,17446.31,20940.27,Paid,-3493.96,Unallocated
+557,1/9/2025,12,Logistics,Delivery,IT,46330.23,60827.98,Pending,-14497.75,Store Assigned
+558,29/9/2025,11,Administration,Office Supplies,Human Resources,5541.9,3600.89,Paid,1941.01,Store Assigned
+559,9/4/2025,7,Marketing,Promotions,Administration,33171.3,33763.64,Paid,-592.34,Store Assigned
+560,23/2/2025,6,Utilities,Electricity,Administration,47495.77,63288.39,Paid,-15792.62,Store Assigned
+561,7/3/2025,12,Administration,Professional Fees,Administration,20467.07,22441.24,Paid,-1974.17,Store Assigned
+562,28/3/2025,4,Marketing,Digital Advertising,Administration,25060.03,26154.05,Paid,-1094.02,Store Assigned
+563,12/3/2025,1,Administration,Software Subscriptions,IT,18578.62,20239.66,Paid,-1661.04,Store Assigned
+564,14/7/2025,,Utilities,Electricity,Human Resources,24386.54,26231.34,Paid,-1844.8,Unallocated
+565,27/8/2025,15,Utilities,Electricity,Finance,26122.05,23058.52,Paid,3063.53,Store Assigned
+566,7/4/2025,13,Utilities,Water,Finance,22140.13,25389.26,Paid,-3249.13,Store Assigned
+567,8/9/2025,13,People,Salaries,Finance,11007.95,11298.19,Pending,-290.24,Store Assigned
+568,1/10/2025,1,Occupancy,Service Charge,Operations,27577.66,27753.44,Paid,-175.78,Store Assigned
+569,4/4/2025,4,Marketing,Print Advertising,Administration,37003.33,40686.61,Paid,-3683.28,Store Assigned
+570,25/10/2025,,Marketing,Digital Advertising,Administration,40568.61,42615.2,Paid,-2046.59,Unallocated
+571,19/8/2025,13,Utilities,Internet,Finance,129837.37,171165.69,Paid,-41328.32,Store Assigned
+572,7/10/2025,,Marketing,Promotions,Finance,10761.03,10392.72,Overdue,368.31,Unallocated
+573,2/9/2025,7,People,Salaries,Administration,20849.83,24025.64,Paid,-3175.81,Store Assigned
+574,5/9/2025,14,Marketing,Digital Advertising,Administration,14982.66,15595.01,Overdue,-612.35,Store Assigned
+575,9/9/2025,15,Logistics,Delivery,Marketing,23095.62,21469.58,Paid,1626.04,Store Assigned
+576,6/5/2025,14,Utilities,Internet,Administration,52589.19,40384.43,Overdue,12204.76,Store Assigned
+577,9/5/2025,12,People,Staff Training,IT,18485.76,18211.28,Paid,274.48,Store Assigned
+578,28/8/2025,11,Utilities,Internet,Marketing,100421.18,124953.12,Paid,-24531.94,Store Assigned
+579,19/11/2025,7,People,Recruitment,Finance,32308.62,31214.89,Paid,1093.73,Store Assigned
+580,19/11/2025,5,Utilities,Water,Finance,12323.91,8230.18,Paid,4093.73,Store Assigned
+581,2/2/2025,,Utilities,Internet,IT,10192.9,5766.85,Paid,4426.05,Unallocated
+582,24/9/2025,5,Logistics,Fuel,Human Resources,5058.46,6084.38,Paid,-1025.92,Store Assigned
+583,28/2/2025,11,Logistics,Warehousing,IT,19490.88,22912.51,Paid,-3421.63,Store Assigned
+584,12/3/2025,11,Logistics,Delivery,Finance,18025.42,24692.77,Pending,-6667.35,Store Assigned
+585,10/11/2025,1,Marketing,Digital Advertising,Human Resources,29068.4,35747.27,Overdue,-6678.87,Store Assigned
+586,18/3/2025,13,Occupancy,Property Maintenance,Marketing,17162.52,19614.07,Paid,-2451.55,Store Assigned
+587,17/7/2025,1,Utilities,Internet,Operations,18675.23,21020.8,Paid,-2345.57,Store Assigned
+588,5/5/2025,10,Administration,Professional Fees,Operations,7301.21,8043.38,Paid,-742.17,Store Assigned
+589,6/1/2025,15,Utilities,Electricity,Finance,19859.29,20878.64,Paid,-1019.35,Store Assigned
+590,25/12/2025,,Utilities,Water,IT,19569.79,19227.9,Paid,341.89,Unallocated
+591,4/5/2025,7,People,Staff Training,Operations,9185.31,6640.7,Paid,2544.61,Store Assigned
+592,1/1/2025,12,People,Staff Training,Human Resources,11055.16,7276.81,Paid,3778.35,Store Assigned
+593,13/7/2025,6,Occupancy,Service Charge,Operations,22484.54,15524.73,Paid,6959.81,Store Assigned
+594,18/3/2025,15,Logistics,Warehousing,Human Resources,18264.99,21415.19,Pending,-3150.2,Store Assigned
+595,20/9/2025,7,People,Staff Training,Operations,31967.8,29653.84,Paid,2313.96,Store Assigned
+596,23/8/2025,9,Utilities,Electricity,Operations,20035.77,18979.17,Paid,1056.6,Store Assigned
+597,1/1/2025,9,Utilities,Electricity,Administration,19442.93,10802.8,Pending,8640.13,Store Assigned
+598,16/10/2025,12,Administration,Software Subscriptions,Finance,45607.24,46283.02,Paid,-675.78,Store Assigned
+599,8/5/2025,10,People,Salaries,Human Resources,28118.34,33087.29,Paid,-4968.95,Store Assigned
+600,1/2/2025,7,Logistics,Warehousing,Finance,4085.53,4641.04,Paid,-555.51,Store Assigned
+601,6/11/2025,5,Administration,Software Subscriptions,Marketing,8180.79,11505.07,Pending,-3324.28,Store Assigned
+602,22/10/2025,9,Marketing,Digital Advertising,Operations,27554.62,34036.02,Pending,-6481.4,Store Assigned
+603,9/4/2025,1,Occupancy,Service Charge,Finance,12228.13,17416.59,Paid,-5188.46,Store Assigned
+604,31/7/2025,6,People,Recruitment,Administration,4625.24,6161.28,Paid,-1536.04,Store Assigned
+605,4/7/2025,10,Marketing,Print Advertising,Marketing,7505.49,7353.25,Paid,152.24,Store Assigned
+606,26/8/2025,,Occupancy,Service Charge,Finance,6857.28,8063.25,Paid,-1205.97,Unallocated
+607,30/5/2025,2,Utilities,Electricity,Operations,65440.44,84369.82,Paid,-18929.38,Store Assigned
+608,10/9/2025,3,People,Staff Training,Administration,10530.54,13009.62,Paid,-2479.08,Store Assigned
+609,14/8/2025,15,Marketing,Promotions,Operations,18980.52,22517.59,Paid,-3537.07,Store Assigned
+610,6/1/2025,,Occupancy,Service Charge,IT,12999.99,10992.68,Paid,2007.31,Unallocated
+611,7/8/2025,12,Marketing,Digital Advertising,Administration,20901.82,21741.1,Pending,-839.28,Store Assigned
+612,12/6/2025,,Marketing,Print Advertising,Finance,44728.15,54141.59,Paid,-9413.44,Unallocated
+613,12/4/2025,3,Administration,Office Supplies,Human Resources,16256.23,20269.68,Paid,-4013.45,Store Assigned
+614,20/4/2025,1,Logistics,Delivery,IT,19173.09,15644.13,Paid,3528.96,Store Assigned
+615,15/2/2025,10,Utilities,Electricity,IT,31534.2,41685.18,Paid,-10150.98,Store Assigned
+616,31/7/2025,,Logistics,Delivery,Administration,14584.1,18133.18,Paid,-3549.08,Unallocated
+617,11/12/2025,7,Administration,Office Supplies,IT,6383.29,4139.35,Paid,2243.94,Store Assigned
+618,2/2/2025,7,Utilities,Electricity,IT,10495.74,11016.95,Paid,-521.21,Store Assigned
+619,18/9/2025,4,Marketing,Print Advertising,IT,61426.7,70301.65,Paid,-8874.95,Store Assigned
+620,14/11/2025,2,Marketing,Digital Advertising,Marketing,36078.14,36975.66,Paid,-897.52,Store Assigned
+621,5/7/2025,15,Logistics,Delivery,Administration,9538.88,10112.96,Paid,-574.08,Store Assigned
+622,29/7/2025,10,Logistics,Fuel,Human Resources,12891.55,14975.68,Paid,-2084.13,Store Assigned
+623,2/9/2025,9,Administration,Office Supplies,Human Resources,24324.29,19664.16,Paid,4660.13,Store Assigned
+624,29/4/2025,10,Occupancy,Service Charge,Finance,125071.83,123640.02,Paid,1431.81,Store Assigned
+625,4/3/2025,13,Administration,Professional Fees,Administration,13230.47,14465.09,Paid,-1234.62,Store Assigned
+626,17/4/2025,6,Occupancy,Property Maintenance,Administration,81216.6,109065.64,Paid,-27849.04,Store Assigned
+627,5/1/2025,4,Utilities,Electricity,Operations,23403.74,22015.27,Paid,1388.47,Store Assigned
+628,12/5/2025,11,Utilities,Internet,Human Resources,25518.04,20722.19,Paid,4795.85,Store Assigned
+629,26/11/2025,7,Administration,Office Supplies,Administration,14221.54,13715.11,Paid,506.43,Store Assigned
+630,10/9/2025,,Logistics,Warehousing,Marketing,2821.09,3597.18,Paid,-776.09,Unallocated
+631,30/12/2025,10,Administration,Office Supplies,Finance,12014.48,12316,Paid,-301.52,Store Assigned
+632,4/8/2025,8,Occupancy,Property Maintenance,Marketing,36276.59,34764.91,Paid,1511.68,Store Assigned
+633,23/6/2025,,Occupancy,Service Charge,Finance,10861.17,12783.59,Paid,-1922.42,Unallocated
+634,10/10/2025,5,Occupancy,Rent,Operations,20805.72,18924.28,Paid,1881.44,Store Assigned
+635,25/6/2025,15,Utilities,Water,IT,20892.31,18509,Paid,2383.31,Store Assigned
+636,10/1/2025,14,Logistics,Warehousing,Marketing,38095.11,41337.31,Paid,-3242.2,Store Assigned
+637,20/7/2025,,Utilities,Electricity,Administration,12754.92,17340.58,Paid,-4585.66,Unallocated
+638,9/4/2025,,People,Staff Training,Human Resources,32095.3,44948.73,Paid,-12853.43,Unallocated
+639,22/1/2025,7,Occupancy,Property Maintenance,Human Resources,197722.07,226994.43,Pending,-29272.36,Store Assigned
+640,9/12/2025,14,Utilities,Electricity,Human Resources,28588.86,18491.64,Paid,10097.22,Store Assigned
+641,14/7/2025,5,Logistics,Fuel,Administration,49872.45,35344.56,Paid,14527.89,Store Assigned
+642,19/7/2025,6,Logistics,Fuel,Human Resources,21660.72,24897.25,Paid,-3236.53,Store Assigned
+643,13/10/2025,,People,Staff Training,Administration,8045.98,8423.93,Paid,-377.95,Unallocated
+644,14/12/2025,13,Logistics,Fuel,IT,46394.18,35015.12,Paid,11379.06,Store Assigned
+645,1/3/2025,6,Utilities,Electricity,Administration,39727.76,38258.03,Paid,1469.73,Store Assigned
+646,19/5/2025,14,Logistics,Delivery,Marketing,18250.61,20279.33,Paid,-2028.72,Store Assigned
+647,30/11/2025,8,Marketing,Digital Advertising,IT,37525.27,35211.22,Overdue,2314.05,Store Assigned
+648,10/7/2025,10,Utilities,Water,Operations,19051.01,27900.4,Paid,-8849.39,Store Assigned
+649,30/11/2025,14,Occupancy,Service Charge,Administration,17426.79,21320.17,Paid,-3893.38,Store Assigned
+650,17/12/2025,8,Utilities,Water,Marketing,39715.11,36191.03,Overdue,3524.08,Store Assigned
+651,30/9/2025,,Marketing,Print Advertising,Marketing,31720.83,37305.53,Paid,-5584.7,Unallocated
+652,11/3/2025,5,People,Recruitment,Marketing,11564.72,10359.22,Paid,1205.5,Store Assigned
+653,28/12/2025,15,Utilities,Water,Operations,128883.83,86947.78,Paid,41936.05,Store Assigned
+654,20/11/2025,8,Administration,Software Subscriptions,IT,15944.42,11190.6,Paid,4753.82,Store Assigned
+655,8/11/2025,8,Logistics,Fuel,Administration,118201.44,177058.79,Paid,-58857.35,Store Assigned
+656,8/7/2025,,Occupancy,Rent,Administration,7262.51,6711.77,Paid,550.74,Unallocated
+657,19/3/2025,9,Administration,Software Subscriptions,Human Resources,33588.71,40402.05,Paid,-6813.34,Store Assigned
+658,22/5/2025,5,Marketing,Print Advertising,Administration,27906.11,24174.64,Paid,3731.47,Store Assigned
+659,2/3/2025,10,People,Salaries,Finance,76181.06,73252.32,Pending,2928.74,Store Assigned
+660,19/6/2025,5,Marketing,Print Advertising,Marketing,7003.57,4204.2,Paid,2799.37,Store Assigned
+661,20/3/2025,12,Occupancy,Rent,Operations,22577.7,22510.27,Paid,67.43,Store Assigned
+662,5/5/2025,,People,Recruitment,Human Resources,101488.41,116045.23,Paid,-14556.82,Unallocated
+663,30/3/2025,7,Utilities,Unknown,IT,29125.4,33610.29,Paid,-4484.89,Store Assigned
+664,2/5/2025,11,Occupancy,Property Maintenance,Finance,26781.93,33379.75,Paid,-6597.82,Store Assigned
+665,19/11/2025,1,Administration,Software Subscriptions,Human Resources,29613.29,34836.49,Paid,-5223.2,Store Assigned
+666,1/7/2025,6,Utilities,Water,Operations,21449.93,17494.55,Paid,3955.38,Store Assigned
+667,5/10/2025,8,Marketing,Digital Advertising,IT,66485.3,93025.97,Paid,-26540.67,Store Assigned
+668,5/1/2025,4,Utilities,Water,Human Resources,9405.07,9965.27,Pending,-560.2,Store Assigned
+669,11/10/2025,,Administration,Software Subscriptions,Finance,15873.13,15154.34,Pending,718.79,Unallocated
+670,14/2/2025,2,Occupancy,Rent,Administration,31567.43,31180.97,Paid,386.46,Store Assigned
+671,23/1/2025,10,People,Staff Training,IT,50478.91,60551.52,Paid,-10072.61,Store Assigned
+672,10/9/2025,11,Logistics,Warehousing,Operations,50998.93,46378.6,Paid,4620.33,Store Assigned
+673,19/11/2025,8,Utilities,Water,Administration,56020.57,55504.4,Paid,516.17,Store Assigned
+674,26/11/2025,14,Logistics,Delivery,IT,19918.98,13736.71,Paid,6182.27,Store Assigned
+675,8/12/2025,9,Utilities,Internet,Marketing,8255.6,9237.3,Paid,-981.7,Store Assigned
+676,25/10/2025,,People,Salaries,Finance,17101.18,12140.97,Paid,4960.21,Unallocated
+677,18/9/2025,7,Occupancy,Service Charge,Finance,14006.06,12146.94,Paid,1859.12,Store Assigned
+678,11/10/2025,5,Administration,Software Subscriptions,Operations,42139.59,40701.35,Paid,1438.24,Store Assigned
+679,15/4/2025,,Administration,Software Subscriptions,Administration,38196.06,26269.83,Paid,11926.23,Unallocated
+680,11/6/2025,7,Utilities,Internet,Operations,44285.23,51028.79,Paid,-6743.56,Store Assigned
+681,20/7/2025,9,Marketing,Print Advertising,Human Resources,16431,11877.58,Paid,4553.42,Store Assigned
+682,17/12/2025,8,Utilities,Electricity,Administration,73344.6,76803.66,Paid,-3459.06,Store Assigned
+683,7/12/2025,5,Administration,Professional Fees,Administration,21435.15,25061.45,Pending,-3626.3,Store Assigned
+684,10/10/2025,8,People,Staff Training,IT,26822.37,29177.95,Paid,-2355.58,Store Assigned
+685,11/2/2025,7,People,Salaries,Finance,124889.2,145937.25,Paid,-21048.05,Store Assigned
+686,30/9/2025,,People,Salaries,Marketing,80583.29,74551.51,Paid,6031.78,Unallocated
+687,22/4/2025,4,Occupancy,Service Charge,IT,4306.04,4372.74,Paid,-66.7,Store Assigned
+688,28/5/2025,5,Marketing,Promotions,Marketing,38813.53,28749.64,Paid,10063.89,Store Assigned
+689,23/4/2025,12,Marketing,Digital Advertising,IT,3763.57,4593.18,Paid,-829.61,Store Assigned
+690,7/2/2025,,Occupancy,Rent,Human Resources,153335.55,149019.86,Pending,4315.69,Unallocated
+691,23/9/2025,5,Logistics,Warehousing,Administration,50891.66,40507.79,Paid,10383.87,Store Assigned
+692,9/11/2025,,Logistics,Warehousing,Marketing,9383.8,8533.89,Paid,849.91,Unallocated
+693,3/8/2025,,Logistics,Warehousing,Operations,17057.29,19248.79,Paid,-2191.5,Unallocated
+694,12/11/2025,1,People,Staff Training,Administration,19342.06,22615.5,Pending,-3273.44,Store Assigned
+695,10/3/2025,8,Occupancy,Service Charge,Marketing,16384.69,15364.98,Paid,1019.71,Store Assigned
+696,15/1/2025,2,Administration,Professional Fees,Human Resources,45006.04,44318.65,Paid,687.39,Store Assigned
+697,28/2/2025,10,People,Recruitment,Administration,13552.79,14430.72,Pending,-877.93,Store Assigned
+698,5/10/2025,14,Marketing,Digital Advertising,Finance,151642.56,162766.23,Paid,-11123.67,Store Assigned
+699,26/8/2025,14,Logistics,Warehousing,Operations,15514.3,14134.11,Overdue,1380.19,Store Assigned
+700,11/2/2025,1,Occupancy,Property Maintenance,Finance,27987.69,34525.75,Paid,-6538.06,Store Assigned
+701,5/11/2025,10,Utilities,Electricity,Finance,8667.81,7721.22,Paid,946.59,Store Assigned
+702,4/5/2025,15,Utilities,Internet,Finance,29504.72,25861.35,Paid,3643.37,Store Assigned
+703,25/4/2025,4,Utilities,Internet,Human Resources,9814.49,13666.58,Paid,-3852.09,Store Assigned
+704,4/2/2025,10,Occupancy,Service Charge,Finance,88254.8,103711.53,Paid,-15456.73,Store Assigned
+705,4/3/2025,6,Administration,Professional Fees,Human Resources,20311.45,23245.3,Paid,-2933.85,Store Assigned
+706,12/5/2025,2,People,Recruitment,Human Resources,49767.01,55890.75,Overdue,-6123.74,Store Assigned
+707,5/8/2025,8,Marketing,Print Advertising,Operations,56315.46,44160.63,Overdue,12154.83,Store Assigned
+708,1/2/2025,3,Marketing,Print Advertising,Finance,8440.06,8361.1,Pending,78.96,Store Assigned
+709,9/2/2025,5,Marketing,Print Advertising,Finance,31624.23,33433.73,Paid,-1809.5,Store Assigned
+710,13/1/2025,9,People,Recruitment,IT,19776.76,19179.1,Pending,597.66,Store Assigned
+711,22/7/2025,,Administration,Professional Fees,Human Resources,61051.62,76562.19,Paid,-15510.57,Unallocated
+712,7/1/2025,3,Marketing,Digital Advertising,Operations,26003.34,26291.33,Paid,-287.99,Store Assigned
+713,13/7/2025,3,Occupancy,Rent,Administration,75543.14,70664.35,Paid,4878.79,Store Assigned
+714,13/1/2025,13,Marketing,Promotions,Administration,14180.21,13147.35,Paid,1032.86,Store Assigned
+715,21/5/2025,5,People,Recruitment,Marketing,5076.37,3945.73,Paid,1130.64,Store Assigned
+716,15/1/2025,4,Marketing,Print Advertising,Operations,14068.53,15814.01,Overdue,-1745.48,Store Assigned
+717,4/8/2025,4,Logistics,Warehousing,IT,43686.13,42569.24,Overdue,1116.89,Store Assigned
+718,24/2/2025,14,Utilities,Internet,Human Resources,54809.3,48757.77,Paid,6051.53,Store Assigned
+719,27/9/2025,6,Logistics,Delivery,Administration,57799.29,78234.92,Pending,-20435.63,Store Assigned
+720,17/4/2025,9,Logistics,Fuel,Marketing,8020.09,10002.57,Paid,-1982.48,Store Assigned
+721,19/10/2025,,Occupancy,Property Maintenance,Operations,34097,37322.84,Paid,-3225.84,Unallocated
+722,27/1/2025,8,People,Staff Training,Marketing,38583.33,36854.51,Paid,1728.82,Store Assigned
+723,11/3/2025,1,Logistics,Fuel,Finance,24623.35,38427.55,Paid,-13804.2,Store Assigned
+724,30/11/2025,7,Utilities,Internet,Finance,77125.35,79393.38,Paid,-2268.03,Store Assigned
+725,13/11/2025,11,Utilities,Internet,Human Resources,18890.84,22853.48,Paid,-3962.64,Store Assigned
+726,7/9/2025,,Administration,Software Subscriptions,Marketing,22729.55,26145.92,Paid,-3416.37,Unallocated
+727,18/6/2025,5,People,Staff Training,IT,13857.73,13636.92,Paid,220.81,Store Assigned
+728,5/3/2025,14,Marketing,Digital Advertising,Human Resources,100059.07,110198.28,Paid,-10139.21,Store Assigned
+729,16/7/2025,4,People,Staff Training,Operations,8252.9,6836.51,Paid,1416.39,Store Assigned
+730,21/12/2025,9,Utilities,Water,Finance,16050.65,16704.54,Paid,-653.89,Store Assigned
+731,23/4/2025,7,People,Salaries,Operations,52536.79,72735.44,Overdue,-20198.65,Store Assigned
+732,9/5/2025,5,Utilities,Water,IT,7498.81,9346.89,Paid,-1848.08,Store Assigned
+733,15/1/2025,3,Logistics,Delivery,Finance,66202.12,38961.69,Paid,27240.43,Store Assigned
+734,27/1/2025,10,Utilities,Internet,Administration,6516.41,6631.68,Overdue,-115.27,Store Assigned
+735,19/7/2025,,Utilities,Electricity,Finance,27166.79,27354.57,Paid,-187.78,Unallocated
+736,15/12/2025,8,Logistics,Warehousing,Marketing,76307.69,60932.3,Paid,15375.39,Store Assigned
+737,9/3/2025,6,Logistics,Fuel,Marketing,11149.64,9762.18,Paid,1387.46,Store Assigned
+738,15/6/2025,2,Occupancy,Rent,Marketing,38242.27,43854.36,Paid,-5612.09,Store Assigned
+739,27/3/2025,7,Marketing,Promotions,Finance,27791.33,25046.1,Paid,2745.23,Store Assigned
+740,10/6/2025,,People,Recruitment,Human Resources,164043.66,145598.22,Overdue,18445.44,Unallocated
+741,25/2/2025,8,Occupancy,Rent,Human Resources,240368.38,263998.59,Pending,-23630.21,Store Assigned
+742,17/11/2025,8,Logistics,Warehousing,Administration,38429.89,44800.03,Paid,-6370.14,Store Assigned
+743,15/8/2025,3,Administration,Software Subscriptions,Human Resources,12502.03,14045.07,Paid,-1543.04,Store Assigned
+744,9/2/2025,,Marketing,Digital Advertising,Operations,16655.78,21855.58,Paid,-5199.8,Unallocated
+745,19/11/2025,12,Logistics,Delivery,Human Resources,5847.57,5512.47,Pending,335.1,Store Assigned
+746,27/8/2025,1,Administration,Software Subscriptions,Marketing,44431.24,37358.69,Paid,7072.55,Store Assigned
+747,2/2/2025,11,Utilities,Electricity,Marketing,15327.48,21955.13,Paid,-6627.65,Store Assigned
+748,19/5/2025,11,Occupancy,Property Maintenance,IT,22174.83,23668.4,Paid,-1493.57,Store Assigned
+749,24/6/2025,,People,Staff Training,IT,9414.67,9487.32,Paid,-72.65,Unallocated
+750,12/6/2025,11,Utilities,Electricity,Marketing,28567.04,30484.05,Paid,-1917.01,Store Assigned
+751,2/8/2025,7,Marketing,Promotions,IT,11139.31,10086.55,Pending,1052.76,Store Assigned
+752,27/9/2025,,Utilities,Internet,Administration,16470.6,21886.01,Paid,-5415.41,Unallocated
+753,8/8/2025,,Marketing,Digital Advertising,Finance,24782.82,22181.98,Paid,2600.84,Unallocated
+754,16/12/2025,12,Occupancy,Service Charge,Human Resources,66240.73,57282.56,Paid,8958.17,Store Assigned
+755,20/8/2025,13,Utilities,Internet,Human Resources,6687.66,7379.95,Paid,-692.29,Store Assigned
+756,13/6/2025,6,People,Salaries,IT,16458.83,17160.01,Paid,-701.18,Store Assigned
+757,19/5/2025,15,Marketing,Promotions,IT,32528.53,35590.18,Paid,-3061.65,Store Assigned
+758,14/9/2025,,Occupancy,Rent,Operations,37772.42,39244.35,Paid,-1471.93,Unallocated
+759,4/6/2025,1,People,Recruitment,Human Resources,26452.74,30144.01,Pending,-3691.27,Store Assigned
+760,11/12/2025,14,Logistics,Warehousing,Marketing,14764.08,18223.38,Paid,-3459.3,Store Assigned
+761,31/7/2025,8,People,Recruitment,IT,43691.52,47837.59,Paid,-4146.07,Store Assigned
+762,27/6/2025,7,People,Staff Training,IT,9059.19,8977.38,Paid,81.81,Store Assigned
+763,4/11/2025,2,Utilities,Electricity,Marketing,27553.33,29382.47,Paid,-1829.14,Store Assigned
+764,7/12/2025,5,Marketing,Print Advertising,Human Resources,41136.68,36836.85,Paid,4299.83,Store Assigned
+765,29/7/2025,,Marketing,Promotions,IT,15429.94,12974.24,Paid,2455.7,Unallocated
+766,29/10/2025,3,Marketing,Print Advertising,Marketing,38791.89,42905.41,Paid,-4113.52,Store Assigned
+767,3/7/2025,2,Administration,Professional Fees,Human Resources,9617.7,11901.52,Overdue,-2283.82,Store Assigned
+768,25/9/2025,9,Logistics,Delivery,Human Resources,29562.18,37981.94,Pending,-8419.76,Store Assigned
+769,19/1/2025,,Utilities,Internet,Operations,11741.43,12877.54,Paid,-1136.11,Unallocated
+770,19/6/2025,15,Logistics,Warehousing,Human Resources,250960.7,210976.03,Paid,39984.67,Store Assigned
+771,13/4/2025,7,Administration,Professional Fees,Administration,8458.75,10128.11,Paid,-1669.36,Store Assigned
+772,26/9/2025,9,Occupancy,Property Maintenance,Marketing,11483.67,9698.43,Paid,1785.24,Store Assigned
+773,17/6/2025,,Utilities,Internet,IT,36854.1,25571.17,Paid,11282.93,Unallocated
+774,27/2/2025,2,Marketing,Digital Advertising,Administration,26118.21,22840.15,Paid,3278.06,Store Assigned
+775,4/6/2025,13,Occupancy,Property Maintenance,Marketing,28971.34,32068.22,Paid,-3096.88,Store Assigned
+776,7/7/2025,1,People,Recruitment,Administration,34653.83,39985.03,Paid,-5331.2,Store Assigned
+777,24/10/2025,14,Administration,Professional Fees,Marketing,76981.92,46907.05,Paid,30074.87,Store Assigned
+778,23/4/2025,9,People,Recruitment,Finance,26408.51,31238.79,Overdue,-4830.28,Store Assigned
+779,31/3/2025,,Occupancy,Property Maintenance,Administration,25409.7,30452.21,Paid,-5042.51,Unallocated
+780,8/8/2025,7,Occupancy,Rent,Operations,179676.91,173480.03,Paid,6196.88,Store Assigned
+781,15/4/2025,8,Logistics,Fuel,Marketing,16192.48,18026.84,Paid,-1834.36,Store Assigned
+782,18/10/2025,12,People,Staff Training,Administration,54119.63,53419.94,Paid,699.69,Store Assigned
+783,15/9/2025,12,People,Staff Training,IT,14824.88,19514.38,Paid,-4689.5,Store Assigned
+784,17/7/2025,10,Marketing,Promotions,Administration,29503.48,32122.03,Overdue,-2618.55,Store Assigned
+785,27/5/2025,9,Administration,Office Supplies,Administration,10916.76,10775.57,Paid,141.19,Store Assigned
+786,26/9/2025,8,People,Recruitment,Finance,50530.48,59319.18,Paid,-8788.7,Store Assigned
+787,18/7/2025,4,Marketing,Promotions,Administration,30395.66,30160.72,Paid,234.94,Store Assigned
+788,23/8/2025,11,Logistics,Warehousing,Marketing,28155.18,27597.84,Paid,557.34,Store Assigned
+789,9/10/2025,5,Utilities,Electricity,Marketing,31827.59,38596.7,Pending,-6769.11,Store Assigned
+790,1/1/2025,6,Marketing,Promotions,IT,20266.22,23768.59,Paid,-3502.37,Store Assigned
+791,4/2/2025,5,Utilities,Internet,Administration,159318.62,192127.76,Overdue,-32809.14,Store Assigned
+792,11/11/2025,15,Administration,Professional Fees,Administration,6379.16,5836.48,Pending,542.68,Store Assigned
+793,27/5/2025,5,Utilities,Internet,Marketing,14615.91,16219.65,Paid,-1603.74,Store Assigned
+794,12/7/2025,12,People,Unknown,Human Resources,16660.42,13491.79,Overdue,3168.63,Store Assigned
+795,1/4/2025,1,Marketing,Promotions,Finance,9828.75,9383.14,Paid,445.61,Store Assigned
+796,3/1/2025,,Utilities,Water,Administration,15554.98,14129.66,Paid,1425.32,Unallocated
+797,15/1/2025,5,People,Recruitment,Administration,11204.02,10020.91,Pending,1183.11,Store Assigned
+798,27/3/2025,11,Logistics,Fuel,Marketing,17056.22,19558.18,Paid,-2501.96,Store Assigned
+799,9/3/2025,5,Utilities,Internet,Administration,6193.17,7311.4,Paid,-1118.23,Store Assigned
+800,8/8/2025,9,Utilities,Water,Operations,14302.26,17382.45,Paid,-3080.19,Store Assigned
+801,27/2/2025,,Marketing,Print Advertising,IT,40558.09,38336.38,Overdue,2221.71,Unallocated
+802,21/10/2025,9,Logistics,Fuel,Human Resources,23622.7,31913.44,Paid,-8290.74,Store Assigned
+803,3/3/2025,,People,Staff Training,Operations,66312.31,78991.65,Paid,-12679.34,Unallocated
+804,25/10/2025,9,Utilities,Internet,Operations,24175.96,20809.24,Paid,3366.72,Store Assigned
+805,28/3/2025,14,Utilities,Water,Administration,54681.61,40993.3,Paid,13688.31,Store Assigned
+806,14/11/2025,1,Utilities,Internet,Marketing,26912.69,25996.36,Pending,916.33,Store Assigned
+807,7/3/2025,2,People,Salaries,IT,49609.71,50572.64,Paid,-962.93,Store Assigned
+808,15/7/2025,5,Utilities,Internet,Administration,63571.98,54403.15,Paid,9168.83,Store Assigned
+809,22/11/2025,6,Utilities,Electricity,Operations,17502.26,19554.56,Paid,-2052.3,Store Assigned
+810,15/8/2025,13,Marketing,Print Advertising,IT,7993.64,8643.08,Paid,-649.44,Store Assigned
+811,5/12/2025,,People,Salaries,Operations,15889.46,19405.4,Paid,-3515.94,Unallocated
+812,16/7/2025,,Administration,Professional Fees,Finance,14521.45,14816.31,Overdue,-294.86,Unallocated
+813,19/1/2025,12,Administration,Office Supplies,Operations,11744.1,17349.95,Paid,-5605.85,Store Assigned
+814,22/5/2025,1,Occupancy,Service Charge,Human Resources,16856.14,15976.02,Overdue,880.12,Store Assigned
+815,31/7/2025,3,Administration,Software Subscriptions,Operations,57415.08,53342.57,Paid,4072.51,Store Assigned
+816,19/12/2025,,Administration,Office Supplies,Operations,49649.64,50629.2,Paid,-979.56,Unallocated
+817,31/5/2025,4,Marketing,Digital Advertising,Marketing,39415.83,41466.54,Paid,-2050.71,Store Assigned
+818,5/12/2025,4,Administration,Software Subscriptions,Marketing,41777.22,35966.19,Paid,5811.03,Store Assigned
+819,2/10/2025,3,Administration,Office Supplies,Human Resources,8012.43,8108.62,Paid,-96.19,Store Assigned
+820,17/6/2025,13,Utilities,Water,Administration,16969.91,24016.84,Paid,-7046.93,Store Assigned
+821,23/7/2025,,Occupancy,Rent,Administration,25301.19,23374.61,Paid,1926.58,Unallocated
+822,12/2/2025,10,Marketing,Digital Advertising,IT,35522.61,39723.8,Paid,-4201.19,Store Assigned
+823,28/7/2025,4,Administration,Professional Fees,Operations,15375.12,19831.29,Paid,-4456.17,Store Assigned
+824,13/6/2025,7,People,Staff Training,Finance,38895.13,46696.53,Paid,-7801.4,Store Assigned
+825,18/7/2025,,Occupancy,Service Charge,Marketing,22479.89,23829.99,Paid,-1350.1,Unallocated
+826,16/9/2025,3,People,Recruitment,Human Resources,107348.82,106424.07,Paid,924.75,Store Assigned
+827,31/7/2025,8,Occupancy,Rent,Human Resources,15755.77,18742.69,Paid,-2986.92,Store Assigned
+828,20/3/2025,4,Marketing,Print Advertising,Operations,27402.85,23797.22,Paid,3605.63,Store Assigned
+829,17/2/2025,7,Utilities,Water,Marketing,17009.03,22068.62,Paid,-5059.59,Store Assigned
+830,8/7/2025,12,Administration,Professional Fees,IT,9098.74,11209.07,Paid,-2110.33,Store Assigned
+831,10/5/2025,,Logistics,Delivery,IT,16702.88,18264.97,Paid,-1562.09,Unallocated
+832,6/5/2025,8,Logistics,Fuel,Finance,4622.02,4398.3,Paid,223.72,Store Assigned
+833,20/6/2025,11,Occupancy,Service Charge,Finance,14041.76,18205.56,Pending,-4163.8,Store Assigned
+834,23/8/2025,13,Administration,Software Subscriptions,Administration,12322.45,12880.13,Paid,-557.68,Store Assigned
+835,14/8/2025,2,Utilities,Internet,Finance,3338.83,3337.08,Paid,1.75,Store Assigned
+836,13/10/2025,11,Occupancy,Property Maintenance,Human Resources,11629.09,12768.87,Paid,-1139.78,Store Assigned
+837,16/6/2025,,Utilities,Internet,Administration,27789.92,32393.38,Paid,-4603.46,Unallocated
+838,19/9/2025,,People,Salaries,IT,58184.68,80440.68,Paid,-22256,Unallocated
+839,11/4/2025,1,Administration,Software Subscriptions,Marketing,36325.18,35982.59,Paid,342.59,Store Assigned
+840,11/4/2025,13,Marketing,Promotions,Operations,20339.82,25227.98,Overdue,-4888.16,Store Assigned
+841,26/11/2025,4,Logistics,Warehousing,Operations,24975.09,23797.28,Paid,1177.81,Store Assigned
+842,25/10/2025,14,People,Salaries,Marketing,26248.74,23065.22,Paid,3183.52,Store Assigned
+843,3/12/2025,6,Utilities,Electricity,Operations,9578.48,9935.32,Paid,-356.84,Store Assigned
+844,17/3/2025,9,Utilities,Water,Finance,43030.34,51505.68,Paid,-8475.34,Store Assigned
+845,18/11/2025,13,Logistics,Fuel,Human Resources,29515.17,28262.12,Paid,1253.05,Store Assigned
+846,2/12/2025,,Utilities,Internet,Administration,39390.49,46514.73,Paid,-7124.24,Unallocated
+847,23/2/2025,5,Marketing,Digital Advertising,Human Resources,14270.14,16792.96,Paid,-2522.82,Store Assigned
+848,9/12/2025,6,Administration,Software Subscriptions,Administration,10392.26,9974.85,Paid,417.41,Store Assigned
+849,29/10/2025,2,People,Salaries,Administration,24879.34,22386.69,Paid,2492.65,Store Assigned
+850,6/3/2025,8,Occupancy,Service Charge,Human Resources,26465.74,22811.6,Paid,3654.14,Store Assigned
+851,27/1/2025,9,People,Staff Training,Administration,81892.56,103741.14,Paid,-21848.58,Store Assigned
+852,16/2/2025,,Marketing,Print Advertising,Human Resources,24067.25,16199.43,Paid,7867.82,Unallocated
+853,29/8/2025,2,Administration,Office Supplies,Administration,14596.33,17304.05,Pending,-2707.72,Store Assigned
+854,15/10/2025,,Utilities,Water,IT,10705.44,12469.23,Paid,-1763.79,Unallocated
+855,20/2/2025,7,People,Salaries,Finance,67775.71,68411.83,Paid,-636.12,Store Assigned
+856,21/8/2025,,Logistics,Delivery,Marketing,21345.41,19325.83,Paid,2019.58,Unallocated
+857,29/6/2025,14,Administration,Professional Fees,Human Resources,20615.95,14190.11,Paid,6425.84,Store Assigned
+858,10/8/2025,13,Logistics,Warehousing,IT,5949.17,7376.91,Paid,-1427.74,Store Assigned
+859,16/2/2025,1,Logistics,Warehousing,Administration,199704.58,222289.11,Paid,-22584.53,Store Assigned
+860,19/1/2025,6,People,Salaries,Administration,35825.33,37931.91,Paid,-2106.58,Store Assigned
+861,17/5/2025,7,Marketing,Digital Advertising,IT,21450.17,16467.39,Paid,4982.78,Store Assigned
+862,17/8/2025,3,Logistics,Warehousing,Administration,24614.25,29193.15,Paid,-4578.9,Store Assigned
+863,25/1/2025,5,Utilities,Electricity,IT,50541.33,52307.26,Paid,-1765.93,Store Assigned
+864,7/7/2025,9,Occupancy,Rent,IT,6639.13,8228.42,Paid,-1589.29,Store Assigned
+865,13/1/2025,,Marketing,Digital Advertising,IT,16506.35,17634.96,Paid,-1128.61,Unallocated
+866,10/11/2025,9,Marketing,Digital Advertising,Finance,91997.53,90962.06,Paid,1035.47,Store Assigned
+867,15/8/2025,,Utilities,Internet,Marketing,11153.54,10294,Paid,859.54,Unallocated
+868,4/2/2025,9,Occupancy,Property Maintenance,Finance,37767.17,34688.19,Paid,3078.98,Store Assigned
+869,15/11/2025,15,Administration,Professional Fees,Marketing,16359.1,13790.93,Paid,2568.17,Store Assigned
+870,18/8/2025,13,Occupancy,Property Maintenance,Marketing,8213.73,7569.43,Paid,644.3,Store Assigned
+871,23/12/2025,3,Occupancy,Service Charge,Finance,40265.72,32144.35,Paid,8121.37,Store Assigned
+872,6/3/2025,13,Marketing,Promotions,Marketing,12875.6,10538.04,Paid,2337.56,Store Assigned
+873,24/9/2025,5,Marketing,Digital Advertising,IT,12043.94,14640.09,Paid,-2596.15,Store Assigned
+874,20/9/2025,13,Logistics,Warehousing,Human Resources,27873.82,23306.92,Paid,4566.9,Store Assigned
+875,24/4/2025,9,Administration,Office Supplies,Marketing,11768.43,10798.22,Paid,970.21,Store Assigned
+876,4/8/2025,10,Utilities,Electricity,Administration,18310.05,11885.61,Paid,6424.44,Store Assigned
+877,27/5/2025,6,People,Recruitment,Operations,14681.4,18299.76,Paid,-3618.36,Store Assigned
+878,2/10/2025,10,Occupancy,Service Charge,Human Resources,15420.09,20473.79,Paid,-5053.7,Store Assigned
+879,2/4/2025,,Administration,Office Supplies,IT,9022.14,7781.02,Pending,1241.12,Unallocated
+880,1/12/2025,12,Occupancy,Rent,Marketing,29426.87,35345.92,Paid,-5919.05,Store Assigned
+881,15/9/2025,11,Occupancy,Service Charge,Marketing,41557.41,37761.52,Paid,3795.89,Store Assigned
+882,20/11/2025,,People,Salaries,Administration,84147.85,96646.26,Paid,-12498.41,Unallocated
+883,26/10/2025,10,Administration,Professional Fees,Marketing,129646.48,94184.42,Paid,35462.06,Store Assigned
+884,20/8/2025,1,Utilities,Water,Marketing,31238.89,36729.17,Paid,-5490.28,Store Assigned
+885,12/8/2025,5,Logistics,Fuel,Operations,33854.6,46303.49,Paid,-12448.89,Store Assigned
+886,14/8/2025,8,Administration,Professional Fees,IT,21537.32,17412.95,Paid,4124.37,Store Assigned
+887,28/9/2025,12,People,Recruitment,Human Resources,49659.71,61299.77,Paid,-11640.06,Store Assigned
+888,27/7/2025,7,Occupancy,Rent,IT,18118.19,21472.11,Paid,-3353.92,Store Assigned
+889,8/12/2025,5,Logistics,Warehousing,Finance,21054.34,24321.6,Paid,-3267.26,Store Assigned
+890,7/10/2025,,Administration,Office Supplies,Operations,8961.43,9070.87,Paid,-109.44,Unallocated
+891,14/2/2025,6,Occupancy,Service Charge,Marketing,37931.39,34266.48,Paid,3664.91,Store Assigned
+892,21/12/2025,,Administration,Professional Fees,IT,79951.69,84587.7,Paid,-4636.01,Unallocated
+893,26/3/2025,5,Logistics,Warehousing,Marketing,41906.77,43518.69,Paid,-1611.92,Store Assigned
+894,19/8/2025,14,People,Salaries,Marketing,61788.92,69554.9,Paid,-7765.98,Store Assigned
+895,2/11/2025,11,Utilities,Electricity,Human Resources,17064.31,16383.7,Paid,680.61,Store Assigned
+896,14/2/2025,6,People,Recruitment,Operations,25286.3,22599.79,Pending,2686.51,Store Assigned
+897,13/12/2025,9,Occupancy,Property Maintenance,Marketing,10413.03,13666.03,Pending,-3253,Store Assigned
+898,30/12/2025,15,Marketing,Digital Advertising,Finance,48235.81,48781.73,Pending,-545.92,Store Assigned
+899,5/4/2025,13,People,Salaries,Operations,30438.38,31500.35,Paid,-1061.97,Store Assigned
+900,1/8/2025,13,Marketing,Digital Advertising,Marketing,55701.71,74625.11,Paid,-18923.4,Store Assigned
+901,8/12/2025,5,Marketing,Print Advertising,Administration,7626.99,5797.29,Paid,1829.7,Store Assigned
+902,27/12/2025,5,Occupancy,Rent,Administration,30205.15,33717.1,Paid,-3511.95,Store Assigned
+903,1/9/2025,4,Occupancy,Service Charge,Marketing,7477.26,7445.18,Paid,32.08,Store Assigned
+904,4/8/2025,8,People,Recruitment,Finance,19021.88,22208.18,Paid,-3186.3,Store Assigned
+905,17/4/2025,9,Occupancy,Rent,IT,33566.91,40908.99,Paid,-7342.08,Store Assigned
+906,7/2/2025,,Utilities,Unknown,Administration,27530.6,32784.44,Paid,-5253.84,Unallocated
+907,29/3/2025,15,Marketing,Promotions,IT,88044.5,92786.21,Paid,-4741.71,Store Assigned
+908,9/7/2025,2,Marketing,Print Advertising,Human Resources,30937.42,35133.03,Paid,-4195.61,Store Assigned
+909,11/5/2025,11,People,Staff Training,Finance,6363.49,6535.22,Overdue,-171.73,Store Assigned
+910,10/1/2025,8,Administration,Professional Fees,Finance,14618.2,15367.98,Paid,-749.78,Store Assigned
+911,3/4/2025,14,Logistics,Fuel,Human Resources,13041.96,12628.34,Paid,413.62,Store Assigned
+912,24/3/2025,10,Occupancy,Property Maintenance,IT,26577.94,30234.7,Paid,-3656.76,Store Assigned
+913,5/11/2025,2,Administration,Office Supplies,Administration,14666.06,17649.42,Pending,-2983.36,Store Assigned
+914,3/2/2025,14,Administration,Software Subscriptions,IT,51554.88,44932.52,Paid,6622.36,Store Assigned
+915,25/10/2025,5,Logistics,Delivery,Human Resources,120153.74,147467.99,Paid,-27314.25,Store Assigned
+916,9/6/2025,6,Administration,Professional Fees,Marketing,27351.31,26857,Paid,494.31,Store Assigned
+917,6/7/2025,7,Marketing,Promotions,Administration,8145.26,9388.85,Paid,-1243.59,Store Assigned
+918,26/11/2025,2,Logistics,Fuel,Finance,31920.64,42848.45,Paid,-10927.81,Store Assigned
+919,15/3/2025,14,Utilities,Water,Finance,28075.2,30384.57,Paid,-2309.37,Store Assigned
+920,6/12/2025,,Marketing,Promotions,Finance,21186.06,21323.13,Overdue,-137.07,Unallocated
+921,14/3/2025,12,People,Staff Training,Administration,39845.28,44290.74,Paid,-4445.46,Store Assigned
+922,20/9/2025,,People,Staff Training,Operations,28497.25,33207.52,Paid,-4710.27,Unallocated
+923,11/2/2025,,Marketing,Promotions,Marketing,21278.9,22939.23,Paid,-1660.33,Unallocated
+924,13/11/2025,13,Marketing,Print Advertising,Finance,9029.06,12289.06,Paid,-3260,Store Assigned
+925,28/4/2025,5,Logistics,Delivery,Human Resources,209715.94,259475.38,Paid,-49759.44,Store Assigned
+926,25/2/2025,4,People,Staff Training,Administration,62386.51,56047.92,Paid,6338.59,Store Assigned
+927,19/1/2025,1,Occupancy,Service Charge,Human Resources,23010.51,24737.21,Paid,-1726.7,Store Assigned
+928,21/6/2025,8,Occupancy,Property Maintenance,Administration,12434.09,11972.31,Paid,461.78,Store Assigned
+929,28/11/2025,2,People,Salaries,Human Resources,6952.09,5947.73,Paid,1004.36,Store Assigned
+930,25/8/2025,4,Logistics,Warehousing,IT,8687.14,7441,Paid,1246.14,Store Assigned
+931,21/12/2025,,Marketing,Digital Advertising,Operations,23020.8,22920.29,Paid,100.51,Unallocated
+932,16/4/2025,14,People,Recruitment,Administration,47457.2,42666.4,Paid,4790.8,Store Assigned
+933,6/12/2025,13,Administration,Professional Fees,Finance,11034.5,12544.82,Paid,-1510.32,Store Assigned
+934,18/1/2025,5,Logistics,Delivery,Human Resources,6939.08,6929.45,Pending,9.63,Store Assigned
+935,18/9/2025,15,Utilities,Electricity,Finance,34770.42,49482.85,Paid,-14712.43,Store Assigned
+936,3/6/2025,13,People,Recruitment,Operations,84153.3,103804.37,Pending,-19651.07,Store Assigned
+937,23/5/2025,4,Administration,Software Subscriptions,Finance,242417.66,261329.07,Paid,-18911.41,Store Assigned
+938,5/10/2025,6,Administration,Professional Fees,Administration,33404.87,30408.4,Paid,2996.47,Store Assigned
+939,28/1/2025,,People,Staff Training,Finance,60818.28,79301.02,Paid,-18482.74,Unallocated
+940,6/9/2025,4,Marketing,Promotions,Human Resources,63027.1,70649.95,Paid,-7622.85,Store Assigned
+941,20/1/2025,3,Logistics,Fuel,IT,26485.38,31413.93,Paid,-4928.55,Store Assigned
+942,28/7/2025,6,Administration,Software Subscriptions,Human Resources,9118.94,8994.68,Paid,124.26,Store Assigned
+943,22/8/2025,5,Utilities,Water,IT,49282.44,61532.76,Paid,-12250.32,Store Assigned
+944,17/4/2025,4,Logistics,Fuel,Operations,22960.49,24411.09,Paid,-1450.6,Store Assigned
+945,7/1/2025,13,Administration,Software Subscriptions,Human Resources,4319.72,4123.81,Paid,195.91,Store Assigned
+946,19/8/2025,,People,Staff Training,Human Resources,8819.06,9158.86,Paid,-339.8,Unallocated
+947,15/7/2025,,Logistics,Delivery,IT,17605.86,18845.2,Paid,-1239.34,Unallocated
+948,23/9/2025,1,People,Recruitment,Finance,28788.38,29105.18,Paid,-316.8,Store Assigned
+949,15/6/2025,,Occupancy,Service Charge,IT,14414.81,12462.69,Paid,1952.12,Unallocated
+950,25/9/2025,5,Marketing,Print Advertising,Administration,27868.31,23942.56,Paid,3925.75,Store Assigned
+951,15/6/2025,10,Logistics,Fuel,Finance,53847,58545.34,Paid,-4698.34,Store Assigned
+952,25/4/2025,8,People,Staff Training,Finance,44170.11,46233.03,Paid,-2062.92,Store Assigned
+953,7/10/2025,14,Logistics,Warehousing,Finance,11835.43,11775.88,Paid,59.55,Store Assigned
+954,23/9/2025,14,Logistics,Warehousing,Administration,5755.12,6894.28,Paid,-1139.16,Store Assigned
+955,11/5/2025,8,Administration,Software Subscriptions,Human Resources,6335.24,8067.44,Paid,-1732.2,Store Assigned
+956,11/9/2025,10,Logistics,Warehousing,Administration,44930.9,53349.14,Paid,-8418.24,Store Assigned
+957,25/10/2025,9,Administration,Software Subscriptions,Marketing,24051.39,22906.07,Paid,1145.32,Store Assigned
+958,8/6/2025,4,People,Recruitment,Human Resources,14142.88,10979.24,Pending,3163.64,Store Assigned
+959,27/1/2025,,People,Salaries,Administration,12686.34,14064.44,Paid,-1378.1,Unallocated
+960,12/8/2025,14,Marketing,Promotions,Finance,31443.34,41676.67,Paid,-10233.33,Store Assigned
+961,20/11/2025,7,Marketing,Print Advertising,Operations,34642.53,41884.21,Paid,-7241.68,Store Assigned
+962,6/3/2025,10,Marketing,Digital Advertising,Operations,88142.34,97960.51,Paid,-9818.17,Store Assigned
+963,27/2/2025,13,Administration,Office Supplies,Operations,27903.95,31775.97,Paid,-3872.02,Store Assigned
+964,23/7/2025,5,Logistics,Delivery,Administration,36735.99,28531.55,Paid,8204.44,Store Assigned
+965,19/5/2025,,People,Salaries,Administration,159486.78,151689.24,Paid,7797.54,Unallocated
+966,11/7/2025,7,People,Salaries,Finance,21000.05,20340.65,Paid,659.4,Store Assigned
+967,19/10/2025,,Marketing,Promotions,Human Resources,51503.69,60550.21,Paid,-9046.52,Unallocated
+968,11/12/2025,5,Occupancy,Property Maintenance,Administration,48022.6,61109.23,Paid,-13086.63,Store Assigned
+969,17/11/2025,15,Administration,Professional Fees,Marketing,19723.36,24505.86,Paid,-4782.5,Store Assigned
+970,1/1/2025,1,Administration,Software Subscriptions,Operations,6266.76,6218.49,Paid,48.27,Store Assigned
+971,24/10/2025,,Occupancy,Property Maintenance,IT,12258.69,9598.82,Paid,2659.87,Unallocated
+972,26/5/2025,15,Logistics,Delivery,Operations,14526.5,15543.21,Paid,-1016.71,Store Assigned
+973,25/9/2025,10,Marketing,Print Advertising,Human Resources,40232.84,43820.18,Paid,-3587.34,Store Assigned
+974,22/4/2025,8,Marketing,Promotions,Operations,16771.87,15572.28,Paid,1199.59,Store Assigned
+975,31/7/2025,4,Marketing,Print Advertising,Administration,25724.29,25573.22,Paid,151.07,Store Assigned
+976,16/3/2025,,Logistics,Delivery,Operations,8515.17,8681.62,Paid,-166.45,Unallocated
+977,22/6/2025,10,Occupancy,Property Maintenance,Finance,13534.66,13861.47,Paid,-326.81,Store Assigned
+978,18/2/2025,4,People,Salaries,IT,14926.67,17424.54,Paid,-2497.87,Store Assigned
+979,23/12/2025,,Marketing,Promotions,Human Resources,63453.02,74908.29,Paid,-11455.27,Unallocated
+980,7/8/2025,10,Utilities,Water,Operations,56526.01,46645.48,Paid,9880.53,Store Assigned
+981,10/3/2025,12,Utilities,Water,Marketing,92517.56,104964.05,Paid,-12446.49,Store Assigned
+982,1/11/2025,6,Marketing,Digital Advertising,Administration,5262.63,4451.07,Paid,811.56,Store Assigned
+983,5/3/2025,,People,Staff Training,Administration,23172.08,35250.47,Pending,-12078.39,Unallocated
+984,19/7/2025,13,Occupancy,Property Maintenance,Administration,36672.82,41271.59,Paid,-4598.77,Store Assigned
+985,1/1/2025,10,Occupancy,Rent,Marketing,22096.59,21158.27,Paid,938.32,Store Assigned
+986,23/1/2025,14,Logistics,Fuel,IT,8480.74,9222.46,Paid,-741.72,Store Assigned
+987,17/7/2025,13,Logistics,Delivery,Administration,13791.92,13824.73,Paid,-32.81,Store Assigned
+988,6/4/2025,4,Occupancy,Property Maintenance,Finance,58954.48,62570.71,Paid,-3616.23,Store Assigned
+989,4/6/2025,11,Occupancy,Service Charge,Marketing,16010.96,24036.25,Paid,-8025.29,Store Assigned
+990,18/3/2025,,Administration,Software Subscriptions,IT,22592.01,21501.76,Overdue,1090.25,Unallocated
+991,19/12/2025,,Occupancy,Property Maintenance,Operations,10769.01,11620.1,Paid,-851.09,Unallocated
+992,30/3/2025,,People,Salaries,Administration,32552.8,34740.94,Paid,-2188.14,Unallocated
+993,18/2/2025,12,Marketing,Promotions,Human Resources,4325.89,4559.11,Paid,-233.22,Store Assigned
+994,3/3/2025,9,Occupancy,Rent,Administration,28050.78,33809.9,Paid,-5759.12,Store Assigned
+995,6/5/2025,6,Utilities,Internet,IT,7522.82,8194,Paid,-671.18,Store Assigned
+996,8/11/2025,2,Administration,Office Supplies,Finance,7268.6,7693.54,Paid,-424.94,Store Assigned
+997,27/12/2025,11,Utilities,Electricity,Finance,9334.8,9587.97,Paid,-253.17,Store Assigned
+998,13/6/2025,15,Marketing,Digital Advertising,Administration,19092.09,20225.26,Paid,-1133.17,Store Assigned
+999,1/6/2025,12,Logistics,Delivery,Human Resources,19352.5,21069.61,Paid,-1717.11,Store Assigned
+1000,8/8/2025,,People,Recruitment,Finance,86804.91,87258.75,Paid,-453.84,Unallocated
+1001,5/2/2025,8,Marketing,Promotions,Administration,56144.91,53056.31,Paid,3088.6,Store Assigned
+1002,5/10/2025,12,Marketing,Promotions,Marketing,15032.81,11970.32,Paid,3062.49,Store Assigned
+1003,7/3/2025,12,Administration,Office Supplies,Administration,29582.76,29078.74,Paid,504.02,Store Assigned
+1004,8/12/2025,11,Administration,Office Supplies,IT,22057.78,22773.28,Paid,-715.5,Store Assigned
+1005,22/11/2025,,Administration,Software Subscriptions,Operations,10548.2,12611.99,Paid,-2063.79,Unallocated
+1006,29/11/2025,1,Occupancy,Service Charge,Finance,9078.55,10046.43,Pending,-967.88,Store Assigned
+1007,4/10/2025,5,Occupancy,Service Charge,IT,10214.65,10307.99,Paid,-93.34,Store Assigned
+1008,16/6/2025,9,Marketing,Print Advertising,Marketing,25125.39,33300.27,Paid,-8174.88,Store Assigned
+1009,15/8/2025,15,Utilities,Electricity,Administration,5030.83,5644.75,Paid,-613.92,Store Assigned
+1010,2/1/2025,14,Utilities,Water,Marketing,27101.1,25281.09,Paid,1820.01,Store Assigned
+1011,2/2/2025,15,People,Staff Training,IT,38799.7,44705.28,Paid,-5905.58,Store Assigned
+1012,4/1/2025,4,Logistics,Fuel,Finance,14744.36,18033.47,Paid,-3289.11,Store Assigned
+1013,4/12/2025,10,Administration,Professional Fees,Administration,22440.35,23163.63,Paid,-723.28,Store Assigned
+1014,16/7/2025,,Logistics,Delivery,IT,88619.32,78123.54,Paid,10495.78,Unallocated
+1015,27/7/2025,9,Utilities,Electricity,Administration,50375.02,40564.29,Paid,9810.73,Store Assigned
+1016,1/7/2025,,Occupancy,Rent,Human Resources,8953.15,9205.88,Paid,-252.73,Unallocated
+1017,27/5/2025,10,People,Staff Training,Administration,9471.92,11476.82,Paid,-2004.9,Store Assigned
+1018,21/5/2025,3,Administration,Office Supplies,Administration,14436.88,11263.33,Paid,3173.55,Store Assigned
+1019,15/4/2025,4,Logistics,Fuel,Human Resources,90433.89,111887.06,Paid,-21453.17,Store Assigned
+1020,12/5/2025,1,Occupancy,Rent,Operations,7338.01,4674.47,Paid,2663.54,Store Assigned
+1021,27/10/2025,8,Utilities,Water,Human Resources,19905.15,17379.96,Paid,2525.19,Store Assigned
+1022,24/4/2025,14,Utilities,Electricity,Finance,22741.33,12562.24,Paid,10179.09,Store Assigned
+1023,22/4/2025,,Occupancy,Rent,Marketing,55215.56,63441.39,Pending,-8225.83,Unallocated
+1024,12/11/2025,,Logistics,Warehousing,IT,52282.97,47278.03,Paid,5004.94,Unallocated
+1025,4/7/2025,14,Marketing,Promotions,Operations,28256.35,35833.79,Paid,-7577.44,Store Assigned
+1026,30/5/2025,4,Occupancy,Rent,Human Resources,21304.35,25757.29,Paid,-4452.94,Store Assigned
+1027,21/12/2025,11,Marketing,Digital Advertising,IT,16617.82,14588.2,Paid,2029.62,Store Assigned
+1028,22/5/2025,,Marketing,Promotions,Marketing,7247.88,9296.46,Paid,-2048.58,Unallocated
+1029,5/5/2025,14,Occupancy,Service Charge,Marketing,12945.32,9119.47,Paid,3825.85,Store Assigned
+1030,28/1/2025,13,Logistics,Delivery,Administration,22184.45,23134.2,Paid,-949.75,Store Assigned
+1031,16/11/2025,13,Marketing,Digital Advertising,IT,28540.94,29044.8,Paid,-503.86,Store Assigned
+1032,15/1/2025,3,Marketing,Digital Advertising,Administration,63365.18,76901.37,Paid,-13536.19,Store Assigned
+1033,25/1/2025,15,Logistics,Delivery,Finance,49910.82,38331.69,Paid,11579.13,Store Assigned
+1034,12/3/2025,,Utilities,Water,Human Resources,20195.18,26638.66,Overdue,-6443.48,Unallocated
+1035,28/5/2025,,Logistics,Delivery,Operations,22558.24,16815.02,Paid,5743.22,Unallocated
+1036,8/9/2025,,People,Staff Training,Human Resources,20991.81,17901.43,Overdue,3090.38,Unallocated
+1037,21/12/2025,,Logistics,Fuel,Marketing,9938.45,13367.29,Paid,-3428.84,Unallocated
+1038,25/11/2025,1,Occupancy,Service Charge,Human Resources,21292.36,17338.74,Paid,3953.62,Store Assigned
+1039,14/12/2025,1,People,Recruitment,Administration,46047.93,50239.57,Paid,-4191.64,Store Assigned
+1040,6/10/2025,4,Logistics,Warehousing,IT,11857.45,11892.26,Paid,-34.81,Store Assigned
+1041,30/7/2025,12,People,Staff Training,Operations,12641.2,14428.1,Paid,-1786.9,Store Assigned
+1042,26/8/2025,9,People,Staff Training,Operations,11740.58,12379.1,Paid,-638.52,Store Assigned
+1043,4/8/2025,2,Logistics,Fuel,IT,16637.38,19533.46,Paid,-2896.08,Store Assigned
+1044,7/11/2025,13,Logistics,Fuel,Marketing,49590.65,56520.75,Paid,-6930.1,Store Assigned
+1045,10/6/2025,,Utilities,Water,Administration,37494.93,34592.51,Paid,2902.42,Unallocated
+1046,23/7/2025,11,Marketing,Digital Advertising,Human Resources,29670.28,24753.05,Paid,4917.23,Store Assigned
+1047,25/10/2025,14,Utilities,Internet,Administration,69931.16,78397.92,Paid,-8466.76,Store Assigned
+1048,6/1/2025,5,People,Staff Training,Human Resources,41361.48,36475.98,Paid,4885.5,Store Assigned
+1049,22/3/2025,1,People,Staff Training,Human Resources,29166.75,31896.39,Paid,-2729.64,Store Assigned
+1050,30/4/2025,9,Utilities,Internet,Administration,16141.04,16369.63,Paid,-228.59,Store Assigned
+1051,12/7/2025,7,Administration,Software Subscriptions,IT,18803.52,22861.74,Paid,-4058.22,Store Assigned
+1052,28/12/2025,6,People,Staff Training,Marketing,27006.89,27111.03,Paid,-104.14,Store Assigned
+1053,21/5/2025,2,Utilities,Water,Human Resources,14463.21,17031.66,Paid,-2568.45,Store Assigned
+1054,25/2/2025,7,occupancy,Property Maintenance,Finance,11042.3,12109.16,Paid,-1066.86,Store Assigned
+1055,20/10/2025,12,Marketing,Print Advertising,Finance,58687.29,57685.98,Paid,1001.31,Store Assigned
+1056,15/3/2025,10,Administration,Professional Fees,Operations,55354.51,55955.67,Paid,-601.16,Store Assigned
+1057,4/12/2025,3,Administration,Software Subscriptions,Administration,35839.12,36886.56,Paid,-1047.44,Store Assigned
+1058,26/4/2025,7,People,Staff Training,Human Resources,109206.8,133359.87,Paid,-24153.07,Store Assigned
+1059,26/11/2025,1,Administration,Office Supplies,Marketing,10863.73,11449.07,Paid,-585.34,Store Assigned
+1060,24/8/2025,8,Administration,Software Subscriptions,Finance,25625.94,28161.38,Paid,-2535.44,Store Assigned
+1061,22/5/2025,9,Administration,Software Subscriptions,Finance,14850.71,21135.9,Paid,-6285.19,Store Assigned
+1062,11/4/2025,5,Utilities,Internet,Finance,33149.37,40652.15,Paid,-7502.78,Store Assigned
+1063,8/10/2025,10,Administration,Software Subscriptions,Marketing,8991.28,12080.84,Pending,-3089.56,Store Assigned
+1064,9/12/2025,,Occupancy,Service Charge,IT,14550.79,18009.96,Paid,-3459.17,Unallocated
+1065,24/8/2025,6,Logistics,Warehousing,Marketing,5845.07,6244.7,Overdue,-399.63,Store Assigned
+1066,9/10/2025,3,Marketing,Print Advertising,Administration,21603.11,21799.41,Paid,-196.3,Store Assigned
+1067,27/8/2025,6,Logistics,Warehousing,Operations,38184.73,43440.42,Pending,-5255.69,Store Assigned
+1068,7/5/2025,8,Utilities,Internet,IT,21319.37,21596.06,Paid,-276.69,Store Assigned
+1069,4/4/2025,7,Marketing,Print Advertising,Operations,28411.64,26100.1,Paid,2311.54,Store Assigned
+1070,19/4/2025,11,Occupancy,Rent,Administration,24159.96,24364.58,Pending,-204.62,Store Assigned
+1071,6/12/2025,,Administration,Software Subscriptions,Finance,60004.45,68495.23,Paid,-8490.78,Unallocated
+1072,28/4/2025,12,Administration,Professional Fees,Operations,21269.27,24458.43,Paid,-3189.16,Store Assigned
+1073,31/7/2025,13,Marketing,Print Advertising,Administration,11341.91,9051.1,Paid,2290.81,Store Assigned
+1074,21/9/2025,15,Administration,Software Subscriptions,Human Resources,29453.24,28422.59,Paid,1030.65,Store Assigned
+1075,2/9/2025,,Logistics,Delivery,Operations,10506.74,10283.52,Paid,223.22,Unallocated
+1076,28/3/2025,4,Occupancy,Service Charge,Finance,55196.52,55339.11,Paid,-142.59,Store Assigned
+1077,16/1/2025,9,Marketing,Print Advertising,IT,15218.92,20065.6,Paid,-4846.68,Store Assigned
+1078,14/3/2025,6,Marketing,Print Advertising,Administration,15733.51,15688.06,Paid,45.45,Store Assigned
+1079,26/5/2025,,Marketing,Digital Advertising,Marketing,36187.03,40521.79,Overdue,-4334.76,Unallocated
+1080,28/12/2025,4,Utilities,Water,Marketing,36430.47,46314.35,Paid,-9883.88,Store Assigned
+1081,20/10/2025,6,Administration,Professional Fees,Administration,71002.33,102673.04,Paid,-31670.71,Store Assigned
+1082,26/11/2025,5,Marketing,Digital Advertising,Human Resources,30228.96,34811.73,Paid,-4582.77,Store Assigned
+1083,13/2/2025,3,Occupancy,Service Charge,Operations,36029.23,33380.58,Paid,2648.65,Store Assigned
+1084,15/5/2025,7,Utilities,Water,Operations,11763.33,15736.14,Paid,-3972.81,Store Assigned
+1085,1/7/2025,9,Occupancy,Property Maintenance,Finance,41146.85,36772.57,Paid,4374.28,Store Assigned
+1086,22/12/2025,11,Utilities,Water,Human Resources,42281.22,52208.65,Overdue,-9927.43,Store Assigned
+1087,25/10/2025,6,Logistics,Delivery,IT,34238.93,34500.15,Paid,-261.22,Store Assigned
+1088,16/10/2025,7,Logistics,Fuel,Marketing,105113.4,100699.07,Pending,4414.33,Store Assigned
+1089,27/10/2025,14,Occupancy,Service Charge,Administration,13788.66,12025.63,Pending,1763.03,Store Assigned
+1090,29/10/2025,10,Administration,Software Subscriptions,Human Resources,31199.33,28115.54,Paid,3083.79,Store Assigned
+1091,18/2/2025,7,Occupancy,Service Charge,Operations,13009.38,10751.56,Paid,2257.82,Store Assigned
+1092,3/10/2025,,Administration,Office Supplies,Operations,11582.22,11857.04,Overdue,-274.82,Unallocated
+1093,29/11/2025,10,Utilities,Internet,Operations,7885.47,7798.77,Overdue,86.7,Store Assigned
+1094,26/10/2025,4,Administration,Office Supplies,Administration,28733.46,26109.2,Paid,2624.26,Store Assigned
+1095,26/11/2025,3,People,Recruitment,Finance,16029.82,17045.48,Paid,-1015.66,Store Assigned
+1096,6/1/2025,14,Marketing,Digital Advertising,Human Resources,34917.48,45383.98,Paid,-10466.5,Store Assigned
+1097,11/7/2025,1,Marketing,Promotions,Marketing,8308.89,10665,Paid,-2356.11,Store Assigned
+1098,29/9/2025,6,People,Staff Training,Administration,50277.48,48520.34,Paid,1757.14,Store Assigned
+1099,12/7/2025,,People,Salaries,Administration,51338.44,40745.69,Paid,10592.75,Unallocated
+1100,29/7/2025,,Administration,Software Subscriptions,Marketing,14193.75,19123.58,Pending,-4929.83,Unallocated
+1101,31/7/2025,,Occupancy,Property Maintenance,IT,35565.58,35180.74,Paid,384.84,Unallocated
+1102,25/1/2025,9,People,Staff Training,IT,35000.05,38103.76,Paid,-3103.71,Store Assigned
+1103,1/8/2025,2,Logistics,Fuel,Operations,32418.14,13332.44,Paid,19085.7,Store Assigned
+1104,14/12/2025,11,Administration,Office Supplies,Finance,54598.41,60241.74,Paid,-5643.33,Store Assigned
+1105,18/11/2025,15,Utilities,Internet,Operations,22939.27,24973.72,Paid,-2034.45,Store Assigned
+1106,9/11/2025,5,Marketing,Digital Advertising,IT,43227.1,44856.92,Paid,-1629.82,Store Assigned
+1107,2/10/2025,2,People,Staff Training,Human Resources,37755.31,30710.9,Paid,7044.41,Store Assigned
+1108,11/6/2025,,People,Staff Training,Operations,13879.99,13010.74,Overdue,869.25,Unallocated
+1109,12/10/2025,5,Utilities,Internet,Marketing,42567.1,40248.02,Paid,2319.08,Store Assigned
+1110,29/9/2025,9,Marketing,Print Advertising,Human Resources,7390.25,6599.75,Paid,790.5,Store Assigned
+1111,31/12/2025,9,Marketing,Promotions,IT,67316.61,64384.87,Overdue,2931.74,Store Assigned
+1112,23/8/2025,,Logistics,Warehousing,Operations,6581,7694.55,Paid,-1113.55,Unallocated
+1113,9/7/2025,6,Utilities,Water,Marketing,14921.8,15364.41,Pending,-442.61,Store Assigned
+1114,14/6/2025,6,Marketing,Digital Advertising,Administration,13376.85,8719.58,Paid,4657.27,Store Assigned
+1115,19/2/2025,7,Administration,Software Subscriptions,IT,5867.29,8070.27,Paid,-2202.98,Store Assigned
+1116,24/9/2025,11,Marketing,Digital Advertising,Administration,105671.05,81888.68,Paid,23782.37,Store Assigned
+1117,16/3/2025,9,People,Staff Training,Operations,19538.71,15104.7,Paid,4434.01,Store Assigned
+1118,17/5/2025,4,People,Staff Training,Operations,12484.1,12922.25,Paid,-438.15,Store Assigned
+1119,17/1/2025,9,People,Staff Training,Administration,36564.45,52053.57,Paid,-15489.12,Store Assigned
+1120,17/2/2025,15,People,Recruitment,Marketing,10080.2,8790.75,Paid,1289.45,Store Assigned
+1121,3/7/2025,7,Logistics,Warehousing,Finance,90468.23,103563.05,Paid,-13094.82,Store Assigned
+1122,28/11/2025,7,Marketing,Promotions,Marketing,10536.91,14364.79,Paid,-3827.88,Store Assigned
+1123,27/9/2025,,People,Staff Training,Administration,97421.91,107000.78,Pending,-9578.87,Unallocated
+1124,30/9/2025,5,Marketing,Print Advertising,Administration,10374.58,10048.14,Paid,326.44,Store Assigned
+1125,25/5/2025,2,People,Recruitment,Finance,34631.71,22529.33,Paid,12102.38,Store Assigned
+1126,15/10/2025,15,Logistics,Fuel,Finance,30028.63,30046.33,Pending,-17.7,Store Assigned
+1127,6/8/2025,1,People,Staff Training,Marketing,18312.72,24373.58,Paid,-6060.86,Store Assigned
+1128,10/1/2025,,Marketing,Digital Advertising,Human Resources,5108.83,4534.46,Paid,574.37,Unallocated
+1129,25/7/2025,2,Occupancy,Service Charge,Finance,5089.73,5499.97,Paid,-410.24,Store Assigned
+1130,30/12/2025,2,People,Staff Training,IT,27424.65,27110.25,Pending,314.4,Store Assigned
+1131,11/11/2025,,Marketing,Print Advertising,Marketing,34204.15,29949.27,Paid,4254.88,Unallocated
+1132,7/11/2025,1,Logistics,Warehousing,Marketing,13653.35,11067.91,Pending,2585.44,Store Assigned
+1133,8/12/2025,,Logistics,Warehousing,Marketing,18088.48,22463.17,Paid,-4374.69,Unallocated
+1134,1/8/2025,14,Logistics,Delivery,Operations,6718,7277.85,Paid,-559.85,Store Assigned
+1135,4/9/2025,9,Marketing,Digital Advertising,Finance,8577.43,8669.95,Paid,-92.52,Store Assigned
+1136,18/9/2025,13,Utilities,Electricity,Human Resources,13995.96,17938.74,Paid,-3942.78,Store Assigned
+1137,9/10/2025,2,People,Recruitment,Human Resources,9505.81,9592.64,Paid,-86.83,Store Assigned
+1138,21/5/2025,10,People,Unknown,IT,95480.68,89921.95,Paid,5558.73,Store Assigned
+1139,7/3/2025,13,Administration,Software Subscriptions,IT,51120.99,50299.79,Paid,821.2,Store Assigned
+1140,26/1/2025,10,Marketing,Digital Advertising,IT,92233.03,95583.12,Paid,-3350.09,Store Assigned
+1141,9/11/2025,12,Occupancy,Service Charge,IT,19891.78,18569.13,Paid,1322.65,Store Assigned
+1142,8/6/2025,12,Utilities,Internet,Operations,3947.34,3632.3,Paid,315.04,Store Assigned
+1143,31/10/2025,7,Administration,Software Subscriptions,IT,15489.18,18651.89,Pending,-3162.71,Store Assigned
+1144,24/7/2025,13,People,Staff Training,Operations,80009.18,70767.61,Paid,9241.57,Store Assigned
+1145,25/2/2025,,Administration,Professional Fees,Finance,39597.25,55677.77,Paid,-16080.52,Unallocated
+1146,6/6/2025,9,Utilities,Electricity,Marketing,17330.61,17991.05,Paid,-660.44,Store Assigned
+1147,4/4/2025,3,Utilities,Water,Operations,30538.96,33873.68,Paid,-3334.72,Store Assigned
+1148,5/1/2025,14,Logistics,Delivery,Finance,26495.59,33884.48,Paid,-7388.89,Store Assigned
+1149,7/10/2025,,People,Recruitment,IT,16037.72,18045.41,Paid,-2007.69,Unallocated
+1150,11/5/2025,,Administration,Software Subscriptions,Administration,22524.92,24817.95,Paid,-2293.03,Unallocated
+1151,30/12/2025,,Marketing,Print Advertising,Marketing,23532.95,23653.81,Paid,-120.86,Unallocated
+1152,26/10/2025,,People,Recruitment,Finance,14505.93,13972.17,Paid,533.76,Unallocated
+1153,6/12/2025,12,People,Salaries,Operations,14208.97,13147.57,Paid,1061.4,Store Assigned
+1154,10/12/2025,9,Marketing,Promotions,IT,20425.99,25894.08,Paid,-5468.09,Store Assigned
+1155,19/7/2025,14,Utilities,Internet,IT,24868.96,27724.03,Paid,-2855.07,Store Assigned
+1156,21/10/2025,13,People,Staff Training,Administration,22327.01,21215.15,Pending,1111.86,Store Assigned
+1157,3/12/2025,2,Utilities,Water,IT,36999.24,49703.68,Paid,-12704.44,Store Assigned
+1158,15/3/2025,2,Utilities,Internet,Administration,45837.21,33064.52,Paid,12772.69,Store Assigned
+1159,28/3/2025,1,Occupancy,Rent,Marketing,25413.24,27031.16,Paid,-1617.92,Store Assigned
+1160,6/5/2025,,Occupancy,Service Charge,Administration,35023.52,23568.6,Paid,11454.92,Unallocated
+1161,9/11/2025,14,People,Recruitment,Finance,20959.23,18665.07,Paid,2294.16,Store Assigned
+1162,16/6/2025,,People,Salaries,Administration,41891.25,48454.96,Pending,-6563.71,Unallocated
+1163,25/3/2025,,Utilities,Electricity,Administration,25503.46,22449.27,Paid,3054.19,Unallocated
+1164,25/2/2025,4,Logistics,Fuel,Finance,29611.76,30425.9,Paid,-814.14,Store Assigned
+1165,3/3/2025,15,Marketing,Print Advertising,Human Resources,73774.87,63463.19,Paid,10311.68,Store Assigned
+1166,3/2/2025,,Administration,Software Subscriptions,Marketing,4374.96,3567.84,Paid,807.12,Unallocated
+1167,18/12/2025,,Logistics,Delivery,Administration,29822.6,26169.67,Pending,3652.93,Unallocated
+1168,19/8/2025,,Occupancy,Service Charge,IT,51739.26,72451.74,Paid,-20712.48,Unallocated
+1169,25/4/2025,3,Administration,Software Subscriptions,Administration,62932.08,54982.84,Paid,7949.24,Store Assigned
+1170,26/2/2025,2,Utilities,Water,Marketing,27478.76,29676.51,Paid,-2197.75,Store Assigned
+1171,13/6/2025,13,Utilities,Internet,Operations,62212.15,86446.57,Paid,-24234.42,Store Assigned
+1172,16/1/2025,15,Administration,Office Supplies,Administration,119514.69,101852.56,Paid,17662.13,Store Assigned
+1173,6/8/2025,7,Logistics,Warehousing,Administration,16626.43,20085.54,Paid,-3459.11,Store Assigned
+1174,1/5/2025,4,Administration,Software Subscriptions,Operations,35474.36,33034.31,Paid,2440.05,Store Assigned
+1175,10/3/2025,,Marketing,Promotions,Finance,6700.33,8162.3,Pending,-1461.97,Unallocated
+1176,21/5/2025,12,Logistics,Delivery,Marketing,6210.5,7066.8,Paid,-856.3,Store Assigned
+1177,23/3/2025,3,Utilities,Water,Human Resources,40001.99,45456.41,Paid,-5454.42,Store Assigned
+1178,18/4/2025,,Utilities,Internet,IT,33833.08,31272.12,Paid,2560.96,Unallocated
+1179,25/6/2025,9,People,Recruitment,Marketing,27581.92,25452.93,Paid,2128.99,Store Assigned
+1180,9/3/2025,2,Utilities,Internet,Operations,16430.11,18232.57,Paid,-1802.46,Store Assigned
+1181,23/1/2025,5,Occupancy,Rent,Administration,31056.44,29474.39,Pending,1582.05,Store Assigned
+1182,13/11/2025,5,Logistics,Delivery,Operations,1128.72,1492.91,Overdue,-364.19,Store Assigned
+1183,13/2/2025,13,People,Staff Training,Marketing,4633.39,5312.97,Paid,-679.58,Store Assigned
+1184,14/12/2025,14,Occupancy,Service Charge,Finance,32455.72,35585.72,Pending,-3130,Store Assigned
+1185,27/11/2025,9,Administration,Office Supplies,Administration,14061.74,17903.64,Paid,-3841.9,Store Assigned
+1186,27/1/2025,10,Utilities,Electricity,Human Resources,51224.26,61494.22,Paid,-10269.96,Store Assigned
+1187,21/11/2025,6,Occupancy,Property Maintenance,Human Resources,58737.17,69519.7,Paid,-10782.53,Store Assigned
+1188,14/7/2025,1,Utilities,Electricity,Human Resources,15264.96,18186.76,Paid,-2921.8,Store Assigned
+1189,1/11/2025,7,Administration,Professional Fees,Finance,75966.77,72354.45,Paid,3612.32,Store Assigned
+1190,4/12/2025,3,Occupancy,Service Charge,Administration,9260.44,11206.07,Pending,-1945.63,Store Assigned
+1191,20/11/2025,,Utilities,Internet,Administration,61057.14,55678.88,Paid,5378.26,Unallocated
+1192,21/3/2025,12,People,Staff Training,Administration,7224.72,9814.28,Paid,-2589.56,Store Assigned
+1193,15/2/2025,3,Occupancy,Property Maintenance,Operations,3302.75,4009.91,Paid,-707.16,Store Assigned
+1194,26/7/2025,,Occupancy,Rent,Marketing,12556.34,12599.98,Paid,-43.64,Unallocated
+1195,27/5/2025,11,Occupancy,Rent,IT,27598.71,27387.11,Paid,211.6,Store Assigned
+1196,30/8/2025,5,People,Recruitment,Administration,18422.21,25780.24,Paid,-7358.03,Store Assigned
+1197,13/4/2025,15,Logistics,Delivery,Operations,146194.6,173860.99,Overdue,-27666.39,Store Assigned
+1198,14/9/2025,,Administration,Software Subscriptions,Operations,20361.5,15523.26,Paid,4838.24,Unallocated
+1199,29/11/2025,5,Logistics,Warehousing,Finance,24659.35,25462.05,Paid,-802.7,Store Assigned
+1200,12/2/2025,,Logistics,Delivery,Finance,9245.69,11258.16,Paid,-2012.47,Unallocated
+1201,25/10/2025,9,Logistics,Delivery,Administration,9637.16,7085.86,Paid,2551.3,Store Assigned
+1202,11/2/2025,10,Occupancy,Rent,Human Resources,11895.13,14278.63,Paid,-2383.5,Store Assigned
+1203,21/9/2025,7,Utilities,Water,Finance,11007.83,11725.27,Overdue,-717.44,Store Assigned
+1204,23/6/2025,13,Logistics,Delivery,Administration,24764.08,19657.18,Paid,5106.9,Store Assigned
+1205,13/3/2025,4,Administration,Office Supplies,Operations,15821.77,20136.88,Paid,-4315.11,Store Assigned
+1206,9/4/2025,1,Marketing,Print Advertising,Operations,10475.94,15257.02,Paid,-4781.08,Store Assigned
+1207,31/10/2025,3,Marketing,Print Advertising,Finance,6251.26,6868.11,Paid,-616.85,Store Assigned
+1208,12/12/2025,9,Logistics,Fuel,Administration,5982.64,6583.7,Paid,-601.06,Store Assigned
+1209,3/8/2025,2,People,Recruitment,Administration,19677.5,17296.39,Overdue,2381.11,Store Assigned
+1210,24/7/2025,14,people,Staff Training,IT,20137.96,20909.28,Paid,-771.32,Store Assigned
+1211,24/7/2025,5,Administration,Software Subscriptions,Finance,38319.47,34589.94,Paid,3729.53,Store Assigned
+1212,2/3/2025,11,Occupancy,Rent,Finance,21739.48,25431.83,Paid,-3692.35,Store Assigned
+1213,29/10/2025,10,Occupancy,Property Maintenance,Administration,58128.85,58386.68,Paid,-257.83,Store Assigned
+1214,3/11/2025,1,Logistics,Fuel,Marketing,8697.65,8222.56,Paid,475.09,Store Assigned
+1215,24/12/2025,6,Utilities,Electricity,Finance,160976.76,178935.64,Paid,-17958.88,Store Assigned
+1216,18/9/2025,12,Utilities,Internet,Operations,3063.19,3176.12,Pending,-112.93,Store Assigned
+1217,24/6/2025,9,People,Recruitment,IT,40457.8,33306.49,Paid,7151.31,Store Assigned
+1218,3/11/2025,3,Marketing,Print Advertising,IT,18773.23,25050.54,Paid,-6277.31,Store Assigned
+1219,12/5/2025,8,Utilities,Internet,Operations,4283.2,4737.91,Overdue,-454.71,Store Assigned
+1220,27/3/2025,14,Administration,Software Subscriptions,Finance,5721.64,5270.71,Paid,450.93,Store Assigned
+1221,30/7/2025,8,Marketing,Print Advertising,IT,27530.46,22720.44,Paid,4810.02,Store Assigned
+1222,8/7/2025,1,People,Recruitment,Marketing,39941.83,39200.76,Paid,741.07,Store Assigned
+1223,2/7/2025,3,Utilities,Internet,Operations,9521.93,8865.52,Paid,656.41,Store Assigned
+1224,19/2/2025,,People,Staff Training,Marketing,12771.62,13501.2,Paid,-729.58,Unallocated
+1225,15/2/2025,8,Occupancy,Rent,Marketing,16462.04,17689.48,Paid,-1227.44,Store Assigned
+1226,2/8/2025,6,Administration,Professional Fees,Operations,72228.23,86846.24,Paid,-14618.01,Store Assigned
+1227,22/2/2025,4,Marketing,Digital Advertising,Human Resources,35675.31,45362.7,Paid,-9687.39,Store Assigned
+1228,7/8/2025,9,Utilities,Electricity,Marketing,3948.47,4717.11,Paid,-768.64,Store Assigned
+1229,6/3/2025,3,Marketing,Promotions,Human Resources,12582.44,12157.27,Paid,425.17,Store Assigned
+1230,12/1/2025,1,Marketing,Print Advertising,Finance,8711.01,10391.94,Paid,-1680.93,Store Assigned
+1231,19/2/2025,7,Logistics,Delivery,Operations,19200.41,16847.07,Paid,2353.34,Store Assigned
+1232,21/3/2025,3,Marketing,Digital Advertising,Operations,10389.1,8042.06,Paid,2347.04,Store Assigned
+1233,6/11/2025,10,Utilities,Electricity,Operations,4713.88,4142.76,Paid,571.12,Store Assigned
+1234,19/6/2025,1,Occupancy,Service Charge,IT,7162.7,8462.89,Paid,-1300.19,Store Assigned
+1235,23/10/2025,3,Utilities,Internet,Administration,123569.92,136711.07,Pending,-13141.15,Store Assigned
+1236,29/5/2025,,Marketing,Promotions,Marketing,35511.8,39151.54,Paid,-3639.74,Unallocated
+1237,26/11/2025,,Administration,Software Subscriptions,Operations,15584.32,17541.9,Paid,-1957.58,Unallocated
+1238,30/7/2025,14,Administration,Professional Fees,IT,25146.93,21106.23,Paid,4040.7,Store Assigned
+1239,3/12/2025,,Marketing,Digital Advertising,Human Resources,39177.68,35396.94,Paid,3780.74,Unallocated
+1240,27/12/2025,,Occupancy,Service Charge,Operations,15066.71,15274.29,Paid,-207.58,Unallocated
+1241,11/5/2025,,Marketing,Digital Advertising,Finance,29800.54,32639.3,Paid,-2838.76,Unallocated
+1242,20/4/2025,3,Marketing,Promotions,Marketing,32645.62,29953.01,Paid,2692.61,Store Assigned
+1243,10/9/2025,15,Marketing,Print Advertising,Administration,28533.83,29696.31,Paid,-1162.48,Store Assigned
+1244,6/9/2025,1,Administration,Professional Fees,Operations,53913.39,48721.7,Paid,5191.69,Store Assigned
+1245,7/5/2025,13,Utilities,Internet,Marketing,30449.85,28800.42,Pending,1649.43,Store Assigned
+1246,8/9/2025,9,Administration,Office Supplies,Operations,17366.11,22612.5,Paid,-5246.39,Store Assigned
+1247,14/10/2025,2,People,Salaries,Marketing,21184.3,25713.91,Paid,-4529.61,Store Assigned
+1248,24/5/2025,5,Occupancy,Service Charge,IT,7759.81,8555.81,Paid,-796,Store Assigned
+1249,22/5/2025,15,Marketing,Digital Advertising,Human Resources,39891.74,41310.16,Overdue,-1418.42,Store Assigned
+1250,12/6/2025,8,Administration,Professional Fees,Administration,5994.66,5452.2,Paid,542.46,Store Assigned
+1251,14/12/2025,12,Administration,Office Supplies,Operations,2588.74,3204.26,Paid,-615.52,Store Assigned
+1252,8/6/2025,,Occupancy,Property Maintenance,Finance,18800.61,19865.71,Paid,-1065.1,Unallocated
+1253,20/3/2025,11,Administration,Office Supplies,Finance,45455.86,39952.63,Paid,5503.23,Store Assigned
+1254,10/3/2025,11,Logistics,Fuel,IT,22941.59,27231.18,Paid,-4289.59,Store Assigned
+1255,2/3/2025,,Marketing,Print Advertising,Human Resources,52998.01,62865.5,Paid,-9867.49,Unallocated
+1256,28/10/2025,,People,Staff Training,Finance,13907.78,7805.42,Paid,6102.36,Unallocated
+1257,31/3/2025,4,Administration,Software Subscriptions,Administration,47466.69,51496.25,Paid,-4029.56,Store Assigned
+1258,7/11/2025,11,Occupancy,Rent,Human Resources,46531.02,66702.44,Paid,-20171.42,Store Assigned
+1259,31/3/2025,10,Logistics,Fuel,IT,28346.49,24883.97,Paid,3462.52,Store Assigned
+1260,30/8/2025,,Occupancy,Service Charge,Administration,30417.65,29575.93,Pending,841.72,Unallocated
+1261,20/7/2025,15,Marketing,Print Advertising,Operations,42008.34,43898.08,Paid,-1889.74,Store Assigned
+1262,4/3/2025,13,Logistics,Fuel,IT,5692.14,6506.34,Paid,-814.2,Store Assigned
+1263,30/6/2025,7,Utilities,Electricity,Marketing,8675.91,8061.44,Pending,614.47,Store Assigned
+1264,4/10/2025,11,Marketing,Digital Advertising,Human Resources,7356.99,7994.98,Paid,-637.99,Store Assigned
+1265,13/9/2025,7,People,Staff Training,Operations,16663.26,20183.42,Paid,-3520.16,Store Assigned
+1266,16/12/2025,,Marketing,Print Advertising,Administration,48147.47,51954.05,Paid,-3806.58,Unallocated
+1267,2/4/2025,10,Occupancy,Rent,Administration,21245.03,24481.53,Paid,-3236.5,Store Assigned
+1268,25/9/2025,11,Marketing,Digital Advertising,Operations,16693.29,12683.76,Paid,4009.53,Store Assigned
+1269,1/3/2025,6,Occupancy,Rent,Operations,168302.4,177629.55,Paid,-9327.15,Store Assigned
+1270,2/3/2025,6,Logistics,Fuel,Marketing,38437.25,36446.14,Paid,1991.11,Store Assigned
+1271,1/4/2025,13,People,Salaries,Operations,17515.36,17898.38,Paid,-383.02,Store Assigned
+1272,4/10/2025,12,Marketing,Print Advertising,Administration,118537.5,82143.06,Paid,36394.44,Store Assigned
+1273,18/4/2025,5,Administration,Software Subscriptions,Finance,60713.24,57445.08,Paid,3268.16,Store Assigned
+1274,13/11/2025,11,Utilities,Electricity,Marketing,26190.36,30552.88,Paid,-4362.52,Store Assigned
+1275,8/10/2025,9,Administration,Software Subscriptions,Human Resources,45122.12,54389.57,Paid,-9267.45,Store Assigned
+1276,4/3/2025,1,Occupancy,Property Maintenance,Human Resources,58631.12,68037.38,Paid,-9406.26,Store Assigned
+1277,19/3/2025,7,Occupancy,Property Maintenance,Administration,15194.27,15692.26,Paid,-497.99,Store Assigned
+1278,1/8/2025,,Occupancy,Rent,Finance,12393.59,11087.59,Paid,1306,Unallocated
+1279,2/10/2025,12,Marketing,Digital Advertising,Marketing,21489.62,28595.8,Paid,-7106.18,Store Assigned
+1280,5/2/2025,14,Occupancy,Service Charge,Human Resources,11458.61,13164.21,Paid,-1705.6,Store Assigned
+1281,16/4/2025,8,Utilities,Water,Operations,25894.38,28291.62,Paid,-2397.24,Store Assigned
+1282,12/1/2025,11,Marketing,Promotions,Operations,27281.12,23595.53,Paid,3685.59,Store Assigned
+1283,10/10/2025,11,Utilities,Electricity,Human Resources,18997.05,21612.07,Paid,-2615.02,Store Assigned
+1284,4/2/2025,,Marketing,Promotions,Administration,51216.25,51038.21,Paid,178.04,Unallocated
+1285,19/1/2025,2,Marketing,Digital Advertising,Marketing,131828.38,121670.64,Paid,10157.74,Store Assigned
+1286,23/4/2025,11,Utilities,Internet,Marketing,6518.75,5932.19,Paid,586.56,Store Assigned
+1287,22/5/2025,4,People,Recruitment,IT,5485.22,4838.87,Paid,646.35,Store Assigned
+1288,4/1/2025,6,People,Salaries,Operations,18753.25,16220.31,Paid,2532.94,Store Assigned
+1289,25/6/2025,,Logistics,Delivery,Finance,18834.9,20151.81,Paid,-1316.91,Unallocated
+1290,15/12/2025,5,Marketing,Promotions,Administration,65852.52,77814.49,Pending,-11961.97,Store Assigned
+1291,4/7/2025,4,Administration,Office Supplies,Human Resources,46057.32,53978.69,Paid,-7921.37,Store Assigned
+1292,12/2/2025,4,Occupancy,Property Maintenance,Marketing,132437.84,123686.14,Paid,8751.7,Store Assigned
+1293,22/8/2025,14,Administration,Professional Fees,Human Resources,32286.36,29325.35,Paid,2961.01,Store Assigned
+1294,9/8/2025,5,Occupancy,Rent,IT,12333.89,11555.96,Paid,777.93,Store Assigned
+1295,26/5/2025,13,People,Staff Training,Marketing,48133.14,55974,Paid,-7840.86,Store Assigned
+1296,24/8/2025,3,Occupancy,Rent,Administration,15854.89,10613.66,Paid,5241.23,Store Assigned
+1297,14/1/2025,12,Utilities,Electricity,Operations,170569.54,140527.56,Paid,30041.98,Store Assigned
+1298,24/2/2025,4,People,Recruitment,Marketing,51996.12,54391.76,Pending,-2395.64,Store Assigned
+1299,1/12/2025,2,Administration,Software Subscriptions,Marketing,8782.67,10339.57,Overdue,-1556.9,Store Assigned
+1300,2/12/2025,4,administration,Office Supplies,IT,15036.77,11018.84,Paid,4017.93,Store Assigned
+1301,28/2/2025,2,Occupancy,Property Maintenance,Finance,46225.08,50385.22,Paid,-4160.14,Store Assigned
+1302,16/4/2025,14,Administration,Software Subscriptions,Operations,5410.78,7089.29,Paid,-1678.51,Store Assigned
+1303,9/2/2025,3,Marketing,Print Advertising,Operations,104727.5,107947.01,Pending,-3219.51,Store Assigned
+1304,24/6/2025,,Logistics,Warehousing,Finance,16557.9,15066.56,Paid,1491.34,Unallocated
+1305,8/1/2025,11,People,Staff Training,Human Resources,14036.39,19251.22,Paid,-5214.83,Store Assigned
+1306,30/11/2025,,Utilities,Water,Administration,9048.02,9490.75,Paid,-442.73,Unallocated
+1307,3/9/2025,10,Administration,Software Subscriptions,Human Resources,14093.17,13799,Paid,294.17,Store Assigned
+1308,23/6/2025,2,Logistics,Fuel,Finance,21298.88,22854.89,Paid,-1556.01,Store Assigned
+1309,19/9/2025,11,Occupancy,Rent,Finance,23148.89,19259.03,Overdue,3889.86,Store Assigned
+1310,28/12/2025,13,Marketing,Digital Advertising,Finance,26181.79,28391.32,Pending,-2209.53,Store Assigned
+1311,14/1/2025,10,Occupancy,Rent,Marketing,6695.37,6384.22,Paid,311.15,Store Assigned
+1312,30/3/2025,6,Logistics,Fuel,Marketing,8722.99,7193.15,Pending,1529.84,Store Assigned
+1313,7/2/2025,,Occupancy,Property Maintenance,Human Resources,22924.13,24816.46,Paid,-1892.33,Unallocated
+1314,12/4/2025,10,People,Staff Training,Human Resources,7583.68,8519.44,Paid,-935.76,Store Assigned
+1315,30/11/2025,15,Logistics,Fuel,Operations,9103.95,9395.28,Paid,-291.33,Store Assigned
+1316,23/12/2025,15,Occupancy,Rent,Administration,55852.32,50434.67,Pending,5417.65,Store Assigned
+1317,18/12/2025,3,Utilities,Internet,Administration,31199.12,34702.36,Paid,-3503.24,Store Assigned
+1318,26/8/2025,8,Marketing,Digital Advertising,Finance,27163.21,24379.7,Paid,2783.51,Store Assigned
+1319,29/7/2025,8,Utilities,Electricity,Operations,174203.18,182472.41,Paid,-8269.23,Store Assigned
+1320,23/12/2025,14,Administration,Office Supplies,Human Resources,7275.12,6037.88,Pending,1237.24,Store Assigned
+1321,9/12/2025,13,Logistics,Warehousing,Operations,7902.7,9101.34,Paid,-1198.64,Store Assigned
+1322,25/1/2025,9,Administration,Software Subscriptions,Human Resources,72242.77,84619.72,Paid,-12376.95,Store Assigned
+1323,13/2/2025,1,People,Salaries,Marketing,6665.77,8267.98,Paid,-1602.21,Store Assigned
+1324,5/8/2025,7,Logistics,Warehousing,Administration,53767.32,64236.28,Overdue,-10468.96,Store Assigned
+1325,16/12/2025,3,Marketing,Digital Advertising,Operations,47109.32,40941.81,Overdue,6167.51,Store Assigned
+1326,3/5/2025,5,Logistics,Delivery,Finance,16835.58,19592.53,Paid,-2756.95,Store Assigned
+1327,10/9/2025,12,Occupancy,Rent,Operations,37182.66,30957.53,Paid,6225.13,Store Assigned
+1328,7/5/2025,12,People,Salaries,Finance,18317.6,21916.94,Paid,-3599.34,Store Assigned
+1329,7/1/2025,,Logistics,Fuel,Administration,53924.2,58613.62,Paid,-4689.42,Unallocated
+1330,29/7/2025,1,Administration,Professional Fees,Operations,48054.77,56668.3,Pending,-8613.53,Store Assigned
+1331,27/9/2025,7,Marketing,Print Advertising,Human Resources,19847.24,17869.6,Paid,1977.64,Store Assigned
+1332,23/4/2025,15,Occupancy,Rent,Operations,30048.14,28765.3,Overdue,1282.84,Store Assigned
+1333,12/11/2025,9,People,Recruitment,Marketing,80036.75,76948.61,Pending,3088.14,Store Assigned
+1334,2/2/2025,2,People,Salaries,Human Resources,9312.57,7477.51,Overdue,1835.06,Store Assigned
+1335,4/4/2025,,Occupancy,Rent,Marketing,14613.06,17785.02,Paid,-3171.96,Unallocated
+1336,5/5/2025,8,Occupancy,Rent,IT,64045.93,59988.93,Paid,4057,Store Assigned
+1337,4/3/2025,7,Logistics,Warehousing,Marketing,52421.57,44002.37,Pending,8419.2,Store Assigned
+1338,14/5/2025,11,Logistics,Delivery,Marketing,38511.09,36031.95,Paid,2479.14,Store Assigned
+1339,18/10/2025,,Administration,Software Subscriptions,Finance,8826.66,7730.34,Paid,1096.32,Unallocated
+1340,29/7/2025,10,Utilities,Electricity,Finance,126837.61,129995.38,Paid,-3157.77,Store Assigned
+1341,13/4/2025,6,Utilities,Water,Marketing,11224.9,12536.13,Paid,-1311.23,Store Assigned
+1342,13/9/2025,11,People,Salaries,IT,41716.08,42100.98,Paid,-384.9,Store Assigned
+1343,7/9/2025,,Marketing,Print Advertising,Finance,29367.93,31330.95,Paid,-1963.02,Unallocated
+1344,22/6/2025,4,Administration,Software Subscriptions,Marketing,65214.2,60123.32,Paid,5090.88,Store Assigned
+1345,9/6/2025,9,Logistics,Warehousing,Marketing,10690.48,10468.35,Paid,222.13,Store Assigned
+1346,25/12/2025,8,Occupancy,Rent,Human Resources,20609.37,21218.11,Paid,-608.74,Store Assigned
+1347,11/9/2025,12,Logistics,Delivery,Marketing,20845.19,19046.18,Paid,1799.01,Store Assigned
+1348,5/10/2025,4,People,Recruitment,IT,87459.35,72224.77,Paid,15234.58,Store Assigned
+1349,6/2/2025,,People,Recruitment,IT,36198.07,44452.34,Overdue,-8254.27,Unallocated
+1350,11/3/2025,,Occupancy,Service Charge,Administration,18291.38,14841.75,Paid,3449.63,Unallocated
+1351,31/12/2025,5,Utilities,Water,IT,46431.76,45485.4,Paid,946.36,Store Assigned
+1352,10/6/2025,10,Logistics,Fuel,IT,40748.24,38527.27,Pending,2220.97,Store Assigned
+1353,7/11/2025,,Marketing,Promotions,Marketing,55687.25,43016.08,Paid,12671.17,Unallocated
+1354,26/11/2025,2,Utilities,Electricity,Operations,69065.32,73918.16,Overdue,-4852.84,Store Assigned
+1355,30/7/2025,8,Utilities,Internet,Finance,23827.55,21851.81,Paid,1975.74,Store Assigned
+1356,15/12/2025,1,Occupancy,Service Charge,Operations,71241.19,76846.18,Paid,-5604.99,Store Assigned
+1357,23/11/2025,15,Logistics,Warehousing,Human Resources,3941.49,4375.92,Paid,-434.43,Store Assigned
+1358,14/9/2025,12,Marketing,Digital Advertising,Finance,119177.35,146301.79,Paid,-27124.44,Store Assigned
+1359,12/4/2025,12,Occupancy,Rent,Administration,6433.06,7457.37,Paid,-1024.31,Store Assigned
+1360,31/1/2025,15,People,Staff Training,IT,7368.81,9909.55,Paid,-2540.74,Store Assigned
+1361,22/11/2025,12,Administration,Office Supplies,Finance,7161.02,7804.7,Paid,-643.68,Store Assigned
+1362,29/4/2025,8,Marketing,Promotions,Human Resources,8100.74,10577.31,Paid,-2476.57,Store Assigned
+1363,25/4/2025,6,People,Salaries,Finance,80121.47,84395.82,Paid,-4274.35,Store Assigned
+1364,5/4/2025,3,Marketing,Promotions,Administration,63043.73,68500.73,Paid,-5457,Store Assigned
+1365,2/5/2025,,Administration,Software Subscriptions,IT,38861.14,41476.21,Paid,-2615.07,Unallocated
+1366,25/4/2025,2,Occupancy,Property Maintenance,Administration,43729.72,31955.24,Paid,11774.48,Store Assigned
+1367,1/9/2025,9,Utilities,Internet,IT,30457.36,36443.62,Pending,-5986.26,Store Assigned
+1368,18/4/2025,12,People,Recruitment,Finance,10915.18,9312.75,Paid,1602.43,Store Assigned
+1369,9/3/2025,11,Logistics,Warehousing,Human Resources,9673.95,12502.01,Paid,-2828.06,Store Assigned
+1370,20/6/2025,3,People,Staff Training,Operations,13551.05,12386.46,Paid,1164.59,Store Assigned
+1371,13/12/2025,12,Occupancy,Rent,Finance,42149.02,43187.77,Paid,-1038.75,Store Assigned
+1372,9/6/2025,11,Marketing,Digital Advertising,Operations,155664.84,147909.15,Paid,7755.69,Store Assigned
+1373,25/5/2025,,Marketing,Promotions,Operations,116912.68,121767.22,Paid,-4854.54,Unallocated
+1374,23/7/2025,7,Utilities,Internet,Finance,19865.42,13805.34,Paid,6060.08,Store Assigned
+1375,20/5/2025,8,People,Staff Training,Administration,6734.65,5869.49,Paid,865.16,Store Assigned
+1376,11/2/2025,2,People,Staff Training,Operations,14707.71,15549.3,Paid,-841.59,Store Assigned
+1377,30/1/2025,13,Occupancy,Rent,IT,10224.04,10306.25,Paid,-82.21,Store Assigned
+1378,1/10/2025,,Administration,Office Supplies,Operations,54386.82,59439.99,Paid,-5053.17,Unallocated
+1379,15/11/2025,5,Marketing,Promotions,Operations,7274,8497.2,Pending,-1223.2,Store Assigned
+1380,30/5/2025,10,Utilities,Internet,Administration,5350.54,6982.94,Paid,-1632.4,Store Assigned
+1381,9/7/2025,1,Logistics,Warehousing,Operations,66382.39,61337.17,Paid,5045.22,Store Assigned
+1382,18/6/2025,4,Utilities,Water,Human Resources,37179.42,43202.27,Paid,-6022.85,Store Assigned
+1383,24/4/2025,3,People,Salaries,Administration,42280.77,62255.35,Paid,-19974.58,Store Assigned
+1384,30/9/2025,9,Logistics,Warehousing,Marketing,43837.8,46600.19,Paid,-2762.39,Store Assigned
+1385,22/5/2025,12,Administration,Software Subscriptions,Finance,16361.16,17012.34,Paid,-651.18,Store Assigned
+1386,19/6/2025,5,Administration,Professional Fees,Administration,17272.45,27107.45,Paid,-9835,Store Assigned
+1387,13/6/2025,5,Marketing,Promotions,Finance,41511.49,47320.61,Paid,-5809.12,Store Assigned
+1388,9/8/2025,4,Administration,Professional Fees,Finance,4917.75,6560.7,Pending,-1642.95,Store Assigned
+1389,10/3/2025,4,Logistics,Fuel,Administration,46967.55,31591.37,Paid,15376.18,Store Assigned
+1390,1/1/2025,9,Administration,Software Subscriptions,Finance,17580.48,18844.06,Paid,-1263.58,Store Assigned
+1391,24/2/2025,1,People,Recruitment,Operations,91779.08,86600.91,Paid,5178.17,Store Assigned
+1392,31/3/2025,2,Administration,Professional Fees,Marketing,12895.2,8395.98,Paid,4499.22,Store Assigned
+1393,18/4/2025,13,Marketing,Digital Advertising,Finance,9292.69,8078.82,Pending,1213.87,Store Assigned
+1394,24/11/2025,5,Marketing,Promotions,IT,15648.39,21282.81,Paid,-5634.42,Store Assigned
+1395,19/7/2025,4,People,Recruitment,IT,17632.82,17013.9,Paid,618.92,Store Assigned
+1396,3/9/2025,15,Occupancy,Service Charge,Finance,14000.37,14407.34,Paid,-406.97,Store Assigned
+1397,25/1/2025,14,Utilities,Internet,Operations,13925.4,13104.38,Paid,821.02,Store Assigned
+1398,4/8/2025,,People,Staff Training,Human Resources,14795.89,16684.23,Overdue,-1888.34,Unallocated
+1399,10/3/2025,8,People,Recruitment,Operations,14202.36,12151.42,Paid,2050.94,Store Assigned
+1400,13/7/2025,,Administration,Unknown,Administration,80743.99,96478.57,Paid,-15734.58,Unallocated
+1401,28/2/2025,12,Administration,Software Subscriptions,Marketing,18172.82,15639.29,Pending,2533.53,Store Assigned
+1402,28/9/2025,4,Occupancy,Service Charge,Finance,19303.43,20154.51,Paid,-851.08,Store Assigned
+1403,14/6/2025,12,People,Recruitment,Operations,41862.15,41368.56,Paid,493.59,Store Assigned
+1404,22/6/2025,4,Utilities,Water,Operations,51854.91,68757.53,Paid,-16902.62,Store Assigned
+1405,1/7/2025,3,Administration,Office Supplies,Operations,18031.29,18875.38,Paid,-844.09,Store Assigned
+1406,16/9/2025,5,Logistics,Fuel,Administration,23063.16,20011.26,Paid,3051.9,Store Assigned
+1407,30/7/2025,6,Logistics,Delivery,Marketing,79040.33,92093.3,Paid,-13052.97,Store Assigned
+1408,1/3/2025,10,Logistics,Fuel,Human Resources,51288.95,50640.51,Overdue,648.44,Store Assigned
+1409,7/10/2025,1,Marketing,Promotions,Operations,45953.09,33722.6,Paid,12230.49,Store Assigned
+1410,16/11/2025,,Logistics,Warehousing,Administration,5301.66,6091.14,Paid,-789.48,Unallocated
+1411,30/3/2025,,Administration,Office Supplies,Finance,26510.13,22208.55,Paid,4301.58,Unallocated
+1412,22/10/2025,12,Logistics,Delivery,Operations,46854.81,50633.18,Paid,-3778.37,Store Assigned
+1413,15/8/2025,,Utilities,Electricity,Human Resources,23967.99,25839.72,Paid,-1871.73,Unallocated
+1414,23/2/2025,15,Utilities,Electricity,Operations,14732.71,17294.45,Paid,-2561.74,Store Assigned
+1415,9/1/2025,7,Utilities,Electricity,Marketing,5636.17,5911.39,Paid,-275.22,Store Assigned
+1416,21/11/2025,3,People,Recruitment,Operations,3719.42,4837.34,Paid,-1117.92,Store Assigned
+1417,19/11/2025,12,Marketing,Digital Advertising,Human Resources,4408.54,3754.16,Paid,654.38,Store Assigned
+1418,1/12/2025,4,Marketing,Print Advertising,Marketing,10760.46,11446.16,Paid,-685.7,Store Assigned
+1419,21/5/2025,3,Administration,Office Supplies,Marketing,83977.32,97275.13,Paid,-13297.81,Store Assigned
+1420,22/9/2025,1,Administration,Office Supplies,IT,32448.68,24847,Paid,7601.68,Store Assigned
+1421,5/6/2025,1,Logistics,Delivery,Operations,16102.25,21329.56,Paid,-5227.31,Store Assigned
+1422,16/1/2025,4,Occupancy,Service Charge,Finance,30201.74,24760.08,Paid,5441.66,Store Assigned
+1423,16/1/2025,12,People,Staff Training,Administration,14615.47,16059.5,Paid,-1444.03,Store Assigned
+1424,5/1/2025,9,Marketing,Print Advertising,Administration,22525.09,23424.74,Paid,-899.65,Store Assigned
+1425,1/1/2025,5,Marketing,Promotions,Administration,28764.24,29395.16,Paid,-630.92,Store Assigned
+1426,9/8/2025,14,Utilities,Water,Finance,34333.57,38748.66,Paid,-4415.09,Store Assigned
+1427,22/11/2025,10,Occupancy,Rent,Marketing,22786.34,14062.3,Paid,8724.04,Store Assigned
+1428,13/11/2025,4,Marketing,Print Advertising,Marketing,164829.61,234059.98,Paid,-69230.37,Store Assigned
+1429,28/7/2025,4,People,Salaries,Human Resources,95460.61,82975.42,Paid,12485.19,Store Assigned
+1430,13/10/2025,,Occupancy,Service Charge,Operations,112601.72,142770.74,Paid,-30169.02,Unallocated
+1431,17/10/2025,,Utilities,Internet,Administration,36184.31,41358.45,Paid,-5174.14,Unallocated
+1432,2/2/2025,,Marketing,Promotions,Finance,22685.47,23342.28,Paid,-656.81,Unallocated
+1433,24/2/2025,13,Occupancy,Rent,Finance,20921.8,19069.5,Paid,1852.3,Store Assigned
+1434,19/6/2025,7,People,Recruitment,Human Resources,36103.72,34913.61,Paid,1190.11,Store Assigned
+1435,28/6/2025,,Occupancy,Service Charge,Operations,6114.94,7707.48,Paid,-1592.54,Unallocated
+1436,27/10/2025,,Utilities,Water,Marketing,12195.8,15605.04,Paid,-3409.24,Unallocated
+1437,16/10/2025,3,Logistics,Warehousing,Human Resources,14271.42,17043.69,Paid,-2772.27,Store Assigned
+1438,25/7/2025,4,Occupancy,Property Maintenance,IT,22466.53,17580.03,Paid,4886.5,Store Assigned
+1439,12/9/2025,,Logistics,Delivery,Human Resources,18906.47,21641.9,Overdue,-2735.43,Unallocated
+1440,26/2/2025,6,Logistics,Fuel,Finance,20622.62,25566.48,Paid,-4943.86,Store Assigned
+1441,5/5/2025,13,Logistics,Delivery,Human Resources,11016.2,11451.92,Paid,-435.72,Store Assigned
+1442,4/4/2025,8,Logistics,Fuel,Human Resources,90057.14,99534.97,Paid,-9477.83,Store Assigned
+1443,25/1/2025,7,People,Staff Training,IT,39058.29,44472.16,Pending,-5413.87,Store Assigned
+1444,15/7/2025,3,Occupancy,Rent,Administration,16991.13,14983.3,Paid,2007.83,Store Assigned
+1445,26/9/2025,11,Administration,Office Supplies,Operations,15471.51,16538.78,Paid,-1067.27,Store Assigned
+1446,13/8/2025,9,Administration,Software Subscriptions,IT,13002.51,14598.91,Paid,-1596.4,Store Assigned
+1447,9/12/2025,11,Logistics,Warehousing,Finance,46433.04,34874.1,Paid,11558.94,Store Assigned
+1448,24/6/2025,12,Marketing,Digital Advertising,Marketing,17070.96,17800.55,Paid,-729.59,Store Assigned
+1449,2/7/2025,13,Marketing,Promotions,IT,15638.71,15607.49,Paid,31.22,Store Assigned
+1450,27/10/2025,2,Administration,Software Subscriptions,IT,30255.51,31832.36,Paid,-1576.85,Store Assigned
+1451,21/7/2025,1,People,Staff Training,Human Resources,12804.77,14546.72,Paid,-1741.95,Store Assigned
+1452,23/1/2025,13,Occupancy,Service Charge,Administration,49129.16,42544.17,Paid,6584.99,Store Assigned
+1453,17/5/2025,5,Occupancy,Property Maintenance,IT,73402.18,72105.16,Paid,1297.02,Store Assigned
+1454,15/5/2025,4,Marketing,Print Advertising,Administration,39040.28,43708.57,Paid,-4668.29,Store Assigned
+1455,16/8/2025,5,Marketing,Digital Advertising,Operations,19065.97,25741.97,Pending,-6676,Store Assigned
+1456,29/3/2025,,Logistics,Delivery,Finance,29361.92,29243.38,Paid,118.54,Unallocated
+1457,24/11/2025,3,People,Salaries,Finance,19467.52,23273.85,Paid,-3806.33,Store Assigned
+1458,21/10/2025,7,Occupancy,Service Charge,Operations,12303.24,10936.72,Overdue,1366.52,Store Assigned
+1459,17/10/2025,2,Administration,Software Subscriptions,Finance,10407.79,9944.22,Paid,463.57,Store Assigned
+1460,28/7/2025,11,Administration,Office Supplies,IT,17559.85,13963.86,Paid,3595.99,Store Assigned
+1461,25/12/2025,2,Utilities,Water,Administration,52544.48,51918.79,Paid,625.69,Store Assigned
+1462,27/12/2025,5,Occupancy,Rent,Marketing,59525.27,56468.81,Paid,3056.46,Store Assigned
+1463,20/12/2025,4,Marketing,Promotions,IT,21700.54,31097.9,Paid,-9397.36,Store Assigned
+1464,18/7/2025,11,Utilities,Water,IT,10749.68,11284.32,Paid,-534.64,Store Assigned
+1465,14/2/2025,11,Logistics,Delivery,Administration,28933.87,32168.84,Paid,-3234.97,Store Assigned
+1466,3/9/2025,12,Marketing,Print Advertising,IT,31953.92,38695.49,Paid,-6741.57,Store Assigned
+1467,12/12/2025,12,Logistics,Delivery,Marketing,15447.79,12400.94,Paid,3046.85,Store Assigned
+1468,24/11/2025,,People,Salaries,IT,42765.05,49882.84,Paid,-7117.79,Unallocated
+1469,29/3/2025,7,Marketing,Print Advertising,Operations,46663.05,46343.42,Paid,319.63,Store Assigned
+1470,17/4/2025,8,Occupancy,Property Maintenance,Operations,72886.69,239689.215,Pending,-166802.525,Store Assigned
+1471,10/11/2025,9,Utilities,Internet,Human Resources,11204.28,14898.28,Paid,-3694,Store Assigned
+1472,8/11/2025,2,Logistics,Fuel,Marketing,40535.6,33377.31,Paid,7158.29,Store Assigned
+1473,13/5/2025,1,Administration,Software Subscriptions,IT,69923.03,77287.16,Paid,-7364.13,Store Assigned
+1474,18/4/2025,8,Marketing,Promotions,Operations,8852.2,11285.62,Paid,-2433.42,Store Assigned
+1475,24/8/2025,3,People,Staff Training,Marketing,18347.29,22392.1,Paid,-4044.81,Store Assigned
+1476,7/11/2025,13,People,Recruitment,IT,56469.65,62339.83,Paid,-5870.18,Store Assigned
+1477,21/11/2025,1,Administration,Professional Fees,Marketing,20312.17,22360.18,Paid,-2048.01,Store Assigned
+1478,8/10/2025,9,Occupancy,Service Charge,Human Resources,18374.08,19139.86,Paid,-765.78,Store Assigned
+1479,3/7/2025,3,Administration,Office Supplies,Operations,40198.06,40231.39,Paid,-33.33,Store Assigned
+1480,5/1/2025,6,Administration,Software Subscriptions,Human Resources,17111.15,14217.75,Paid,2893.4,Store Assigned
+1481,2/4/2025,6,Utilities,Electricity,Human Resources,4824.46,5596.21,Paid,-771.75,Store Assigned
+1482,30/4/2025,9,Utilities,Water,Human Resources,6954.66,3721.1,Paid,3233.56,Store Assigned
+1483,24/3/2025,7,Logistics,Warehousing,Administration,83502.92,80337.15,Paid,3165.77,Store Assigned
+1484,14/8/2025,,Occupancy,Rent,Finance,33148.51,45487,Paid,-12338.49,Unallocated
+1485,3/12/2025,,Utilities,Internet,Marketing,19242.84,17488.3,Paid,1754.54,Unallocated
+1486,30/9/2025,3,Utilities,Water,Administration,44388.33,44817.31,Paid,-428.98,Store Assigned
+1487,29/9/2025,,Logistics,Warehousing,Administration,13165.11,16081.4,Paid,-2916.29,Unallocated
+1488,13/8/2025,14,Occupancy,Rent,Marketing,51344.3,45332.32,Paid,6011.98,Store Assigned
+1489,2/8/2025,2,People,Staff Training,Administration,10408.85,14988.64,Paid,-4579.79,Store Assigned
+1490,18/12/2025,4,Logistics,Warehousing,Human Resources,28109.02,34305.81,Paid,-6196.79,Store Assigned
+1491,15/7/2025,,Occupancy,Property Maintenance,Finance,29239.59,24181.9,Paid,5057.69,Unallocated
+1492,23/7/2025,4,Occupancy,Service Charge,Administration,15765.38,17415.93,Paid,-1650.55,Store Assigned
+1493,3/11/2025,4,Marketing,Promotions,Finance,7677,5572.18,Paid,2104.82,Store Assigned
+1494,5/1/2025,8,Marketing,Print Advertising,Operations,22298.16,20644.44,Paid,1653.72,Store Assigned
+1495,23/5/2025,9,People,Salaries,Finance,25720.17,20712.13,Paid,5008.04,Store Assigned
+1496,11/4/2025,8,Occupancy,Rent,Operations,16371.86,11406.64,Overdue,4965.22,Store Assigned
+1497,18/3/2025,15,Logistics,Delivery,Human Resources,8727.79,10023.1,Paid,-1295.31,Store Assigned
+1498,20/11/2025,15,Administration,Office Supplies,Human Resources,36615.29,42459.44,Paid,-5844.15,Store Assigned
+1499,18/3/2025,12,Utilities,Water,IT,22903.23,28511.08,Paid,-5607.85,Store Assigned
+1500,5/9/2025,,Logistics,Warehousing,Operations,101508.39,106531.02,Paid,-5022.63,Unallocated
+1501,4/9/2025,10,Administration,Office Supplies,Finance,59056.72,62524.67,Paid,-3467.95,Store Assigned
+1502,22/2/2025,4,Utilities,Water,IT,19685.44,13868.29,Paid,5817.15,Store Assigned
+1503,11/11/2025,11,Logistics,Delivery,Marketing,9358.29,13064.92,Paid,-3706.63,Store Assigned
+1504,8/11/2025,14,Marketing,Print Advertising,Human Resources,68264.54,70386.02,Paid,-2121.48,Store Assigned
+1505,22/7/2025,1,Utilities,Electricity,Human Resources,20069.78,23288.04,Paid,-3218.26,Store Assigned
+1506,1/1/2025,2,Administration,Professional Fees,Operations,47827.32,56730.26,Overdue,-8902.94,Store Assigned
+1507,16/6/2025,8,Utilities,Electricity,Marketing,32336.69,30160.33,Paid,2176.36,Store Assigned
+1508,27/8/2025,7,Occupancy,Rent,IT,16414.39,17838.81,Paid,-1424.42,Store Assigned
+1509,25/6/2025,13,People,Salaries,Administration,18901.3,19105.83,Paid,-204.53,Store Assigned
+1510,3/4/2025,4,People,Recruitment,Finance,31372.21,37116.99,Paid,-5744.78,Store Assigned
+1511,20/2/2025,13,Utilities,Internet,Marketing,11014.47,10728.16,Paid,286.31,Store Assigned
+1512,2/2/2025,10,Marketing,Digital Advertising,Administration,65537.49,64030.07,Paid,1507.42,Store Assigned
+1513,24/4/2025,1,Occupancy,Service Charge,Finance,38491.15,44316.75,Paid,-5825.6,Store Assigned
+1514,9/4/2025,14,administration,Office Supplies,IT,65009.4,68536.57,Pending,-3527.17,Store Assigned
+1515,4/3/2025,7,Occupancy,Rent,Human Resources,42222.19,40494.64,Paid,1727.55,Store Assigned
+1516,16/12/2025,,Marketing,Promotions,Administration,4134.99,3922.54,Paid,212.45,Unallocated
+1517,23/8/2025,6,Administration,Professional Fees,Human Resources,9478.58,8511.1,Pending,967.48,Store Assigned
+1518,30/1/2025,,Logistics,Fuel,Human Resources,14651.51,14827.03,Paid,-175.52,Unallocated
+1519,8/3/2025,10,Logistics,Fuel,Finance,124127.02,135515.28,Paid,-11388.26,Store Assigned
+1520,4/11/2025,2,Logistics,Fuel,Administration,78819.81,115133.11,Paid,-36313.3,Store Assigned
+1521,14/11/2025,5,Marketing,Print Advertising,Marketing,74580.29,94254.63,Paid,-19674.34,Store Assigned
+1522,26/2/2025,5,Marketing,Digital Advertising,Operations,29018.66,24031.23,Paid,4987.43,Store Assigned
+1523,14/9/2025,14,Marketing,Print Advertising,Human Resources,8684.24,10951.04,Paid,-2266.8,Store Assigned
+1524,19/9/2025,9,Marketing,Print Advertising,IT,26773.33,28155.34,Paid,-1382.01,Store Assigned
+1525,16/1/2025,14,Marketing,Promotions,Human Resources,38251.3,27746.05,Overdue,10505.25,Store Assigned
+1526,24/6/2025,,Administration,Office Supplies,Marketing,266854.09,282745.36,Paid,-15891.27,Unallocated
+1527,25/5/2025,,Occupancy,Service Charge,Human Resources,57926.75,59797.18,Paid,-1870.43,Unallocated
+1528,23/3/2025,6,Administration,Software Subscriptions,Human Resources,22707.21,20692.79,Paid,2014.42,Store Assigned
+1529,16/2/2025,8,Utilities,Internet,Administration,64818.78,75389.33,Paid,-10570.55,Store Assigned
+1530,23/7/2025,11,Administration,Software Subscriptions,Finance,26809.38,30448.63,Paid,-3639.25,Store Assigned
+1531,9/9/2025,7,People,Recruitment,Finance,32271.45,32814.31,Paid,-542.86,Store Assigned
+1532,4/4/2025,5,Occupancy,Property Maintenance,Marketing,6371.91,6001.12,Paid,370.79,Store Assigned
+1533,25/5/2025,1,Administration,Software Subscriptions,Administration,54659.61,46233.22,Paid,8426.39,Store Assigned
+1534,2/12/2025,14,People,Recruitment,Operations,23593.42,28576.64,Paid,-4983.22,Store Assigned
+1535,12/6/2025,11,Administration,Software Subscriptions,Human Resources,16385.21,15720.78,Paid,664.43,Store Assigned
+1536,5/12/2025,1,Utilities,Water,Marketing,19415.13,22635.37,Paid,-3220.24,Store Assigned
+1537,9/12/2025,13,Logistics,Warehousing,Operations,53178.96,36844.3,Pending,16334.66,Store Assigned
+1538,20/11/2025,15,Marketing,Print Advertising,IT,5842.59,4368.82,Paid,1473.77,Store Assigned
+1539,25/10/2025,9,People,Staff Training,Administration,17780.34,12022.26,Paid,5758.08,Store Assigned
+1540,27/1/2025,12,Administration,Office Supplies,Administration,6300.31,9075.4,Pending,-2775.09,Store Assigned
+1541,14/10/2025,5,Marketing,Print Advertising,Marketing,33633.95,32544.13,Pending,1089.82,Store Assigned
+1542,10/5/2025,1,Administration,Software Subscriptions,IT,26787.51,24211.11,Paid,2576.4,Store Assigned
+1543,31/1/2025,,Utilities,Electricity,Administration,42159.62,53065.98,Paid,-10906.36,Unallocated
+1544,5/12/2025,9,Marketing,Digital Advertising,Human Resources,12066.97,13978.38,Pending,-1911.41,Store Assigned
+1545,2/6/2025,,Occupancy,Service Charge,Finance,11928.69,10548.19,Paid,1380.5,Unallocated
+1546,18/6/2025,4,Administration,Software Subscriptions,Administration,15795.33,13340.33,Paid,2455,Store Assigned
+1547,26/6/2025,12,Marketing,Digital Advertising,Administration,23609.76,30854.44,Paid,-7244.68,Store Assigned
+1548,25/9/2025,,Utilities,Internet,Operations,31388.65,22370.46,Paid,9018.19,Unallocated
+1549,1/3/2025,15,People,Staff Training,Finance,11046.4,14240.47,Paid,-3194.07,Store Assigned
+1550,21/12/2025,7,Administration,Software Subscriptions,Marketing,76707.19,78804.13,Paid,-2096.94,Store Assigned
+1551,20/5/2025,7,Utilities,Water,Human Resources,8901.03,8963.97,Paid,-62.94,Store Assigned
+1552,28/1/2025,2,Marketing,Promotions,Marketing,3351.12,3166.46,Pending,184.66,Store Assigned
+1553,2/9/2025,,Occupancy,Service Charge,Operations,33891.21,43811.27,Paid,-9920.06,Unallocated
+1554,23/4/2025,12,Administration,Professional Fees,IT,40795.32,48692.93,Paid,-7897.61,Store Assigned
+1555,28/2/2025,5,Marketing,Digital Advertising,Marketing,9466.29,8097.17,Paid,1369.12,Store Assigned
+1556,17/2/2025,4,People,Recruitment,Operations,33856.24,32925.2,Pending,931.04,Store Assigned
+1557,22/8/2025,3,Administration,Software Subscriptions,IT,5875.73,7442.34,Pending,-1566.61,Store Assigned
+1558,11/7/2025,,Utilities,Water,Operations,26530.05,29859.65,Paid,-3329.6,Unallocated
+1559,9/9/2025,6,People,Salaries,Finance,20169.78,20783.56,Paid,-613.78,Store Assigned
+1560,17/12/2025,10,Utilities,Water,IT,175714.43,130098.82,Pending,45615.61,Store Assigned
+1561,5/12/2025,9,Logistics,Delivery,Human Resources,15748.27,20858.79,Overdue,-5110.52,Store Assigned
+1562,6/9/2025,6,Administration,Office Supplies,Operations,38716.46,31973.86,Paid,6742.6,Store Assigned
+1563,19/11/2025,8,Logistics,Fuel,Administration,10512.26,12015.66,Paid,-1503.4,Store Assigned
+1564,29/4/2025,8,People,Staff Training,Administration,53261.58,58040.11,Paid,-4778.53,Store Assigned
+1565,24/11/2025,13,Occupancy,Rent,Marketing,46690.79,33007.14,Paid,13683.65,Store Assigned
+1566,11/12/2025,6,Utilities,Electricity,Finance,11250.51,10918.74,Paid,331.77,Store Assigned
+1567,21/11/2025,13,Marketing,Digital Advertising,Marketing,35891.55,49647.32,Paid,-13755.77,Store Assigned
+1568,7/4/2025,,Occupancy,Rent,IT,51659.16,53904.17,Paid,-2245.01,Unallocated
+1569,5/5/2025,8,Logistics,Warehousing,Marketing,11810.86,14566.9,Paid,-2756.04,Store Assigned
+1570,1/9/2025,,Logistics,Fuel,Marketing,31133.62,31969.2,Paid,-835.58,Unallocated
+1571,24/3/2025,5,Logistics,Delivery,Operations,5260.84,6022.83,Paid,-761.99,Store Assigned
+1572,11/6/2025,6,Marketing,Digital Advertising,Administration,24432.43,30559.25,Paid,-6126.82,Store Assigned
+1573,4/6/2025,3,Utilities,Electricity,Human Resources,42880.4,40815.26,Paid,2065.14,Store Assigned
+1574,1/6/2025,,Marketing,Digital Advertising,Operations,3937.59,3686.97,Paid,250.62,Unallocated
+1575,1/2/2025,15,Administration,Office Supplies,Administration,8386.44,8696.89,Paid,-310.45,Store Assigned
+1576,20/11/2025,9,Administration,Office Supplies,Finance,38547.47,45970.35,Paid,-7422.88,Store Assigned
+1577,23/3/2025,2,Administration,Software Subscriptions,Human Resources,24128.26,28906.8,Paid,-4778.54,Store Assigned
+1578,16/11/2025,13,People,Salaries,Marketing,58790.29,62158.42,Paid,-3368.13,Store Assigned
+1579,29/6/2025,1,Marketing,Print Advertising,Human Resources,11074.87,10546.17,Paid,528.7,Store Assigned
+1580,11/10/2025,1,People,Salaries,Operations,38081.48,37611.68,Paid,469.8,Store Assigned
+1581,1/8/2025,12,Utilities,Water,Marketing,137972.68,173047.82,Paid,-35075.14,Store Assigned
+1582,23/6/2025,7,Administration,Professional Fees,IT,41134.59,34219.95,Paid,6914.64,Store Assigned
+1583,11/10/2025,12,Marketing,Promotions,Marketing,14647.56,17294.17,Paid,-2646.61,Store Assigned
+1584,26/4/2025,4,Administration,Office Supplies,Human Resources,4336.53,3338.82,Paid,997.71,Store Assigned
+1585,28/1/2025,8,Logistics,Fuel,Finance,26147.79,20605.91,Paid,5541.88,Store Assigned
+1586,30/10/2025,11,People,Staff Training,Operations,11479.15,14363.27,Paid,-2884.12,Store Assigned
+1587,11/5/2025,12,People,Salaries,Administration,176912.58,211030.27,Paid,-34117.69,Store Assigned
+1588,1/4/2025,14,People,Salaries,Administration,25532.65,32680.82,Paid,-7148.17,Store Assigned
+1589,2/11/2025,6,Occupancy,Property Maintenance,IT,40956.44,28891.93,Paid,12064.51,Store Assigned
+1590,31/7/2025,4,People,Salaries,Human Resources,79106.86,99858.16,Paid,-20751.3,Store Assigned
+1591,28/3/2025,8,Administration,Professional Fees,Operations,16999.93,15861.49,Pending,1138.44,Store Assigned
+1592,8/10/2025,14,Logistics,Warehousing,Human Resources,101575.59,108965.94,Paid,-7390.35,Store Assigned
+1593,23/2/2025,15,Marketing,Print Advertising,Operations,67885.18,65327.19,Pending,2557.99,Store Assigned
+1594,9/6/2025,11,Marketing,Digital Advertising,Administration,9650.91,8221.05,Paid,1429.86,Store Assigned
+1595,25/12/2025,6,Occupancy,Property Maintenance,Operations,11186.1,12152.69,Paid,-966.59,Store Assigned
+1596,24/4/2025,11,Occupancy,Property Maintenance,Operations,17543.71,18938.96,Paid,-1395.25,Store Assigned
+1597,24/1/2025,10,Logistics,Fuel,Marketing,120894.01,117754.22,Paid,3139.79,Store Assigned
+1598,28/5/2025,,Occupancy,Property Maintenance,Human Resources,40322.16,42891.3,Paid,-2569.14,Unallocated
+1599,21/6/2025,9,Logistics,Warehousing,Finance,23019.47,26222.22,Paid,-3202.75,Store Assigned
+1600,9/9/2025,10,People,Recruitment,Administration,49573.28,63067.27,Paid,-13493.99,Store Assigned
+1601,13/3/2025,6,Administration,Office Supplies,Human Resources,112806.03,132229.71,Paid,-19423.68,Store Assigned
+1602,13/9/2025,4,Logistics,Warehousing,Operations,32608.6,32815.74,Paid,-207.14,Store Assigned
+1603,15/10/2025,7,Administration,Professional Fees,Human Resources,6007.78,5780.76,Paid,227.02,Store Assigned
+1604,30/5/2025,5,Marketing,Print Advertising,Administration,22404.05,26206.55,Paid,-3802.5,Store Assigned
+1605,23/4/2025,3,People,Staff Training,Operations,34449.7,34725.94,Paid,-276.24,Store Assigned
+1606,18/1/2025,,Marketing,Print Advertising,IT,6400.64,8420.42,Paid,-2019.78,Unallocated
+1607,23/2/2025,2,Occupancy,Service Charge,Operations,9867.96,12486.77,Paid,-2618.81,Store Assigned
+1608,30/4/2025,,Occupancy,Service Charge,Finance,28280.45,33774.81,Paid,-5494.36,Unallocated
+1609,12/3/2025,8,Marketing,Digital Advertising,Human Resources,10268.83,11352.51,Paid,-1083.68,Store Assigned
+1610,30/5/2025,5,Marketing,Digital Advertising,Human Resources,31292.3,36143.28,Paid,-4850.98,Store Assigned
+1611,7/3/2025,15,Administration,Software Subscriptions,Human Resources,4105.34,5280.49,Paid,-1175.15,Store Assigned
+1612,13/10/2025,11,People,Salaries,IT,33750.26,41416.45,Paid,-7666.19,Store Assigned
+1613,26/4/2025,5,Logistics,Delivery,Administration,12221.88,14646.13,Paid,-2424.25,Store Assigned
+1614,14/4/2025,7,Logistics,Fuel,Finance,23388,19094.57,Paid,4293.43,Store Assigned
+1615,23/11/2025,8,Occupancy,Rent,Administration,41924.72,53623.73,Paid,-11699.01,Store Assigned
+1616,23/2/2025,,Occupancy,Rent,IT,20619.7,16646.72,Paid,3972.98,Unallocated
+1617,18/12/2025,9,Administration,Software Subscriptions,Finance,8567.22,11049.21,Paid,-2481.99,Store Assigned
+1618,13/4/2025,,Occupancy,Property Maintenance,Operations,42781.12,44486.06,Paid,-1704.94,Unallocated
+1619,27/11/2025,12,Administration,Professional Fees,Operations,9242.89,8899.88,Paid,343.01,Store Assigned
+1620,13/11/2025,11,Utilities,Internet,Finance,34627.85,28622.66,Overdue,6005.19,Store Assigned
+1621,29/4/2025,14,Logistics,Fuel,Human Resources,7464.56,6820.46,Paid,644.1,Store Assigned
+1622,5/2/2025,,Logistics,Delivery,Operations,15237.06,16071.55,Paid,-834.49,Unallocated
+1623,17/9/2025,9,People,Salaries,Human Resources,20570.19,15022.26,Paid,5547.93,Store Assigned
+1624,31/12/2025,11,Utilities,Internet,Human Resources,6179.61,7527.61,Paid,-1348,Store Assigned
+1625,8/4/2025,,Logistics,Warehousing,Operations,35252.82,33892.13,Paid,1360.69,Unallocated
+1626,18/8/2025,15,Occupancy,Rent,Operations,111142.68,132405.6,Paid,-21262.92,Store Assigned
+1627,15/10/2025,6,People,Recruitment,Administration,45932.74,56276.34,Paid,-10343.6,Store Assigned
+1628,23/11/2025,2,People,Staff Training,Human Resources,394236.05,371701.92,Paid,22534.13,Store Assigned
+1629,18/5/2025,6,Logistics,Warehousing,Human Resources,12546.98,18295.91,Paid,-5748.93,Store Assigned
+1630,27/2/2025,10,Administration,Office Supplies,Human Resources,40038.27,44280.1,Paid,-4241.83,Store Assigned
+1631,17/5/2025,5,Utilities,Electricity,Operations,12886.22,9415.45,Pending,3470.77,Store Assigned
+1632,18/12/2025,9,Logistics,Fuel,Marketing,25238,33964.16,Paid,-8726.16,Store Assigned
+1633,7/6/2025,9,Utilities,Water,Administration,22604.99,22345.99,Pending,259,Store Assigned
+1634,7/1/2025,13,Logistics,Fuel,Administration,82421.98,103041.97,Pending,-20619.99,Store Assigned
+1635,6/7/2025,,People,Salaries,Finance,34456.61,37071.9,Paid,-2615.29,Unallocated
+1636,1/1/2025,5,Administration,Professional Fees,Operations,16345.23,19036.01,Paid,-2690.78,Store Assigned
+1637,31/10/2025,11,People,Salaries,Marketing,27630.2,25911.28,Paid,1718.92,Store Assigned
+1638,19/6/2025,7,Marketing,Promotions,IT,19335.94,22325.71,Overdue,-2989.77,Store Assigned
+1639,7/1/2025,1,Administration,Software Subscriptions,Finance,13447.98,13420.76,Paid,27.22,Store Assigned
+1640,7/10/2025,7,Marketing,Promotions,Human Resources,32817.82,40645.79,Paid,-7827.97,Store Assigned
+1641,19/1/2025,,Marketing,Digital Advertising,Administration,49653.59,53246.39,Paid,-3592.8,Unallocated
+1642,4/8/2025,10,Administration,Office Supplies,Marketing,16645.71,19397.79,Paid,-2752.08,Store Assigned
+1643,26/6/2025,3,Logistics,Delivery,Marketing,117859.84,109304.44,Paid,8555.4,Store Assigned
+1644,6/12/2025,,Logistics,Delivery,Operations,16515.56,14266.05,Paid,2249.51,Unallocated
+1645,12/3/2025,1,Utilities,Internet,Human Resources,51734.52,51049.42,Paid,685.1,Store Assigned
+1646,2/6/2025,7,Occupancy,Property Maintenance,Administration,119213.34,149307.63,Paid,-30094.29,Store Assigned
+1647,17/7/2025,,Marketing,Print Advertising,IT,96299.77,110898.8,Paid,-14599.03,Unallocated
+1648,13/5/2025,13,Administration,Professional Fees,Finance,29138.34,43040.81,Paid,-13902.47,Store Assigned
+1649,5/9/2025,1,Administration,Software Subscriptions,IT,36130.71,26610.79,Pending,9519.92,Store Assigned
+1650,4/4/2025,11,Marketing,Print Advertising,Administration,8993.09,8467.85,Pending,525.24,Store Assigned
+1651,6/10/2025,5,Marketing,Digital Advertising,Marketing,51621.33,51646.1,Overdue,-24.77,Store Assigned
+1652,11/5/2025,14,Administration,Professional Fees,Finance,51812.52,64647.34,Paid,-12834.82,Store Assigned
+1653,25/5/2025,10,Logistics,Fuel,Administration,69487.35,64569.03,Paid,4918.32,Store Assigned
+1654,10/9/2025,,Administration,Professional Fees,Marketing,44185.07,45443.85,Overdue,-1258.78,Unallocated
+1655,3/3/2025,,People,Recruitment,IT,22165.61,21552,Paid,613.61,Unallocated
+1656,24/1/2025,11,Occupancy,Rent,Administration,77845.74,89387.23,Paid,-11541.49,Store Assigned
+1657,15/10/2025,10,People,Recruitment,Marketing,11247.39,10525.9,Paid,721.49,Store Assigned
+1658,16/5/2025,6,Logistics,Delivery,Operations,6229.87,6352.18,Pending,-122.31,Store Assigned
+1659,23/5/2025,,Logistics,Fuel,Finance,75051.29,70057,Paid,4994.29,Unallocated
+1660,3/1/2025,9,Utilities,Water,Operations,17076.39,19412.02,Paid,-2335.63,Store Assigned
+1661,10/11/2025,9,Marketing,Digital Advertising,IT,327473.31,263904.92,Paid,63568.39,Store Assigned
+1662,11/3/2025,13,Administration,Software Subscriptions,Marketing,16220.08,15311.03,Paid,909.05,Store Assigned
+1663,12/11/2025,3,People,Salaries,Marketing,18615.25,20531.75,Paid,-1916.5,Store Assigned
+1664,6/2/2025,5,Logistics,Warehousing,Marketing,27952.2,33834.27,Pending,-5882.07,Store Assigned
+1665,13/10/2025,5,Occupancy,Service Charge,Marketing,43981.25,47762.5,Paid,-3781.25,Store Assigned
+1666,9/4/2025,7,Utilities,Electricity,Marketing,85352.01,87623.6,Paid,-2271.59,Store Assigned
+1667,12/3/2025,4,Administration,Professional Fees,Operations,19872.14,19503.44,Paid,368.7,Store Assigned
+1668,18/5/2025,15,Occupancy,Service Charge,Marketing,21126.65,18733.26,Paid,2393.39,Store Assigned
+1669,15/10/2025,,Occupancy,Property Maintenance,IT,28354.81,30813.41,Paid,-2458.6,Unallocated
+1670,16/6/2025,15,Occupancy,Rent,IT,27127.78,32638.85,Paid,-5511.07,Store Assigned
+1671,17/8/2025,4,Marketing,Print Advertising,Human Resources,109824.84,126499.58,Paid,-16674.74,Store Assigned
+1672,5/11/2025,12,Marketing,Print Advertising,Finance,56055.97,64730.83,Paid,-8674.86,Store Assigned
+1673,28/2/2025,13,Administration,Professional Fees,Marketing,15345.78,15921.89,Paid,-576.11,Store Assigned
+1674,17/4/2025,13,Utilities,Water,Operations,33737.06,32677.01,Pending,1060.05,Store Assigned
+1675,4/1/2025,11,People,Staff Training,Human Resources,43789.04,39595.73,Paid,4193.31,Store Assigned
+1676,6/10/2025,1,Marketing,Print Advertising,IT,11293.04,10117.64,Paid,1175.4,Store Assigned
+1677,3/9/2025,7,Logistics,Warehousing,Administration,54346.74,64002.38,Pending,-9655.64,Store Assigned
+1678,27/1/2025,,Utilities,Internet,Marketing,85956.27,95698.24,Paid,-9741.97,Unallocated
+1679,23/3/2025,1,Occupancy,Rent,Administration,12828.76,12605.56,Paid,223.2,Store Assigned
+1680,27/4/2025,2,People,Salaries,Human Resources,4584.74,4280.97,Pending,303.77,Store Assigned
+1681,14/7/2025,15,Utilities,Internet,Human Resources,42246.01,46164.52,Paid,-3918.51,Store Assigned
+1682,22/7/2025,3,Marketing,Print Advertising,Human Resources,61192.85,60118.34,Paid,1074.51,Store Assigned
+1683,7/8/2025,5,Administration,Office Supplies,Operations,8056.71,9190.18,Paid,-1133.47,Store Assigned
+1684,19/3/2025,8,People,Staff Training,Finance,8986.14,9822.75,Paid,-836.61,Store Assigned
+1685,10/10/2025,,Administration,Professional Fees,Administration,56712.35,48456.78,Paid,8255.57,Unallocated
+1686,16/8/2025,7,Logistics,Delivery,Human Resources,49484.68,52478.33,Paid,-2993.65,Store Assigned
+1687,24/5/2025,12,Marketing,Digital Advertising,Finance,16865.64,21493.46,Pending,-4627.82,Store Assigned
+1688,23/7/2025,13,Occupancy,Service Charge,Finance,10182.45,7857.84,Paid,2324.61,Store Assigned
+1689,12/7/2025,,Logistics,Delivery,Administration,16300.06,17709.37,Paid,-1409.31,Unallocated
+1690,12/6/2025,,Utilities,Electricity,Marketing,19592.39,19409.96,Paid,182.43,Unallocated
+1691,13/11/2025,5,Occupancy,Property Maintenance,Administration,23139.38,25865.41,Paid,-2726.03,Store Assigned
+1692,9/8/2025,14,Marketing,Digital Advertising,Marketing,7435.6,10412.8,Paid,-2977.2,Store Assigned
+1693,24/1/2025,4,Logistics,Warehousing,IT,34594.19,47505.26,Paid,-12911.07,Store Assigned
+1694,20/11/2025,2,Marketing,Digital Advertising,Marketing,34448.26,37947.46,Paid,-3499.2,Store Assigned
+1695,7/6/2025,14,Occupancy,Property Maintenance,Administration,9979.29,10073.71,Paid,-94.42,Store Assigned
+1696,7/2/2025,8,Occupancy,Property Maintenance,Marketing,73350.41,95277.32,Paid,-21926.91,Store Assigned
+1697,29/7/2025,4,Marketing,Promotions,IT,57735.65,67470.73,Paid,-9735.08,Store Assigned
+1698,12/12/2025,7,People,Recruitment,IT,21695.26,32268.24,Paid,-10572.98,Store Assigned
+1699,21/12/2025,7,People,Recruitment,Finance,109139.1,97390.85,Paid,11748.25,Store Assigned
+1700,11/6/2025,13,Occupancy,Service Charge,Administration,16551.49,18347.09,Pending,-1795.6,Store Assigned
+1701,16/12/2025,13,Marketing,Print Advertising,Human Resources,35641.57,41319.95,Paid,-5678.38,Store Assigned
+1702,16/6/2025,4,Marketing,Promotions,Marketing,32071.68,38724.02,Paid,-6652.34,Store Assigned
+1703,29/12/2025,2,Marketing,Print Advertising,Finance,8364.31,8622.18,Overdue,-257.87,Store Assigned
+1704,14/9/2025,1,Utilities,Water,Human Resources,29894.53,34833.9,Paid,-4939.37,Store Assigned
+1705,18/10/2025,1,Utilities,Water,Finance,6032.46,6616.52,Paid,-584.06,Store Assigned
+1706,16/7/2025,15,People,Staff Training,IT,125682.36,108545.69,Paid,17136.67,Store Assigned
+1707,17/12/2025,3,Administration,Professional Fees,IT,31290.39,20342.81,Paid,10947.58,Store Assigned
+1708,21/6/2025,13,Utilities,Internet,IT,5347.63,5350.69,Paid,-3.06,Store Assigned
+1709,26/7/2025,3,Utilities,Internet,Administration,22346.67,30619.3,Paid,-8272.63,Store Assigned
+1710,7/9/2025,12,Marketing,Print Advertising,Finance,27860.41,27500.05,Paid,360.36,Store Assigned
+1711,31/10/2025,,People,Salaries,IT,47938.43,30784.17,Pending,17154.26,Unallocated
+1712,11/9/2025,4,Administration,Software Subscriptions,Administration,16871.66,14972.82,Paid,1898.84,Store Assigned
+1713,11/3/2025,11,Utilities,Internet,Finance,11342.1,11966.51,Paid,-624.41,Store Assigned
+1714,21/1/2025,11,Administration,Professional Fees,Finance,13273.02,11049.29,Paid,2223.73,Store Assigned
+1715,20/6/2025,4,Marketing,Print Advertising,Administration,27099.37,34164.09,Paid,-7064.72,Store Assigned
+1716,22/5/2025,11,Administration,Software Subscriptions,Administration,49815.84,59794.9,Pending,-9979.06,Store Assigned
+1717,14/3/2025,,Occupancy,Service Charge,IT,15987.48,16986.34,Paid,-998.86,Unallocated
+1718,29/5/2025,4,Logistics,Warehousing,IT,23079.84,18295.83,Paid,4784.01,Store Assigned
+1719,22/7/2025,10,Administration,Professional Fees,Marketing,100045.65,132979.57,Paid,-32933.92,Store Assigned
+1720,14/2/2025,9,Administration,Professional Fees,IT,66594.38,94388.14,Overdue,-27793.76,Store Assigned
+1721,18/4/2025,12,Utilities,Water,Operations,62934.57,68947.85,Paid,-6013.28,Store Assigned
+1722,11/1/2025,4,Marketing,Digital Advertising,Operations,104266.89,115243.79,Paid,-10976.9,Store Assigned
+1723,9/11/2025,3,Logistics,Delivery,Operations,16572.76,19550.87,Overdue,-2978.11,Store Assigned
+1724,3/1/2025,8,Administration,Office Supplies,Finance,14488.48,13573.69,Paid,914.79,Store Assigned
+1725,26/12/2025,1,Utilities,Electricity,Human Resources,88876.9,98414.75,Paid,-9537.85,Store Assigned
+1726,4/8/2025,9,Administration,Software Subscriptions,Finance,42967.87,39162.6,Paid,3805.27,Store Assigned
+1727,11/1/2025,11,Occupancy,Property Maintenance,Human Resources,19739.38,23121.14,Paid,-3381.76,Store Assigned
+1728,20/4/2025,15,People,Recruitment,Operations,73270.14,62639.79,Paid,10630.35,Store Assigned
+1729,30/5/2025,,Utilities,Water,Operations,111688.65,102183.94,Paid,9504.71,Unallocated
+1730,28/2/2025,3,Marketing,Print Advertising,Administration,12246.27,12559.59,Paid,-313.32,Store Assigned
+1731,22/2/2025,,Marketing,Digital Advertising,Administration,94033.95,59124.59,Paid,34909.36,Unallocated
+1732,30/3/2025,14,Administration,Professional Fees,Marketing,22478.43,23041.28,Paid,-562.85,Store Assigned
+1733,10/6/2025,1,People,Recruitment,Administration,54740.89,68843.65,Paid,-14102.76,Store Assigned
+1734,30/8/2025,12,Utilities,Unknown,Administration,106700.09,120830.03,Paid,-14129.94,Store Assigned
+1735,19/10/2025,9,Occupancy,Service Charge,Marketing,32067.95,27744.92,Paid,4323.03,Store Assigned
+1736,30/4/2025,12,Logistics,Warehousing,Human Resources,7887.93,8590.84,Pending,-702.91,Store Assigned
+1737,10/10/2025,6,Marketing,Digital Advertising,Operations,12276.25,13859.41,Paid,-1583.16,Store Assigned
+1738,7/3/2025,8,Administration,Software Subscriptions,Finance,39257.4,36365.11,Paid,2892.29,Store Assigned
+1739,23/2/2025,9,Marketing,Promotions,Finance,14473.07,17930.81,Paid,-3457.74,Store Assigned
+1740,8/8/2025,,Administration,Professional Fees,Administration,41269.08,37541.45,Paid,3727.63,Unallocated
+1741,20/8/2025,3,Administration,Software Subscriptions,IT,15906.66,16429.42,Paid,-522.76,Store Assigned
+1742,7/6/2025,,Marketing,Print Advertising,IT,21414.15,15250.52,Paid,6163.63,Unallocated
+1743,14/6/2025,,People,Recruitment,Finance,90876.69,91326.67,Paid,-449.98,Unallocated
+1744,23/7/2025,2,Utilities,Water,Finance,21564.09,21645.83,Paid,-81.74,Store Assigned
+1745,7/6/2025,3,Administration,Unknown,Finance,34694.68,32613.24,Paid,2081.44,Store Assigned
+1746,26/12/2025,3,People,Recruitment,IT,30782.81,34294.68,Paid,-3511.87,Store Assigned
+1747,7/2/2025,5,Occupancy,Service Charge,Operations,14227.04,15475.97,Paid,-1248.93,Store Assigned
+1748,3/7/2025,11,Logistics,Fuel,IT,8696.94,7881.4,Paid,815.54,Store Assigned
+1749,4/6/2025,,Utilities,Electricity,Finance,44267.48,54533.39,Paid,-10265.91,Unallocated
+1750,9/11/2025,,Marketing,Promotions,Operations,18190.14,18008.81,Pending,181.33,Unallocated
+1751,2/12/2025,9,Utilities,Water,Administration,33909.17,44310.91,Pending,-10401.74,Store Assigned
+1752,16/5/2025,14,People,Salaries,Finance,30275.37,32713.4,Paid,-2438.03,Store Assigned
+1753,9/6/2025,2,Utilities,Internet,Operations,49455.95,45521.86,Paid,3934.09,Store Assigned
+1754,18/4/2025,5,Administration,Professional Fees,Administration,13057.87,12935.19,Paid,122.68,Store Assigned
+1755,3/12/2025,6,Utilities,Water,IT,42028.27,50439.89,Paid,-8411.62,Store Assigned
+1756,12/8/2025,8,Marketing,Promotions,Operations,6572.33,6093.6,Pending,478.73,Store Assigned
+1757,28/5/2025,10,Administration,Software Subscriptions,IT,23538.44,23856.29,Paid,-317.85,Store Assigned
+1758,22/7/2025,11,People,Salaries,IT,39463.69,51465.8,Paid,-12002.11,Store Assigned
+1759,5/10/2025,7,Occupancy,Property Maintenance,Finance,10991.21,12398.72,Paid,-1407.51,Store Assigned
+1760,14/8/2025,1,Logistics,Warehousing,IT,15113.06,16565.45,Paid,-1452.39,Store Assigned
+1761,12/12/2025,3,Logistics,Delivery,Human Resources,12054.93,11760.87,Paid,294.06,Store Assigned
+1762,9/7/2025,10,People,Salaries,Administration,39869.2,34339.2,Paid,5530,Store Assigned
+1763,10/8/2025,12,Utilities,Water,Human Resources,93024.87,80495.94,Overdue,12528.93,Store Assigned
+1764,9/6/2025,4,Utilities,Electricity,IT,23346.45,19086.87,Paid,4259.58,Store Assigned
+1765,11/10/2025,2,Marketing,Promotions,IT,31120.44,28979.36,Paid,2141.08,Store Assigned
+1766,24/3/2025,5,Administration,Office Supplies,Operations,5555.82,4738.77,Paid,817.05,Store Assigned
+1767,24/2/2025,,Administration,Software Subscriptions,Marketing,5996.4,6065.96,Paid,-69.56,Unallocated
+1768,31/8/2025,13,People,Recruitment,IT,14083.48,19291.82,Overdue,-5208.34,Store Assigned
+1769,7/1/2025,13,Marketing,Digital Advertising,Operations,15971.91,19201.98,Paid,-3230.07,Store Assigned
+1770,10/3/2025,1,Administration,Software Subscriptions,Marketing,73544.27,82463.47,Paid,-8919.2,Store Assigned
+1771,21/2/2025,15,Occupancy,Service Charge,Human Resources,9777.52,5280.36,Paid,4497.16,Store Assigned
+1772,20/9/2025,13,Marketing,Print Advertising,Human Resources,86885.22,107245.95,Paid,-20360.73,Store Assigned
+1773,18/9/2025,15,Occupancy,Property Maintenance,Human Resources,49179.2,48452.29,Paid,726.91,Store Assigned
+1774,21/11/2025,7,Marketing,Print Advertising,Marketing,19334.07,15505.64,Pending,3828.43,Store Assigned
+1775,27/3/2025,9,Logistics,Delivery,Human Resources,10235.38,12139.92,Pending,-1904.54,Store Assigned
+1776,23/8/2025,13,Administration,Office Supplies,Human Resources,19948.5,23373.21,Paid,-3424.71,Store Assigned
+1777,21/6/2025,13,Marketing,Digital Advertising,Operations,3320.87,3691.4,Paid,-370.53,Store Assigned
+1778,8/6/2025,10,People,Recruitment,IT,11518.1,11843.2,Paid,-325.1,Store Assigned
+1779,31/5/2025,1,Occupancy,Property Maintenance,Operations,19785.53,18334.36,Paid,1451.17,Store Assigned
+1780,12/5/2025,11,People,Recruitment,Administration,15788.7,19174.94,Pending,-3386.24,Store Assigned
+1781,17/3/2025,8,People,Recruitment,Marketing,12689.84,8543.1,Pending,4146.74,Store Assigned
+1782,18/9/2025,4,Occupancy,Rent,IT,39271.34,49613.55,Paid,-10342.21,Store Assigned
+1783,19/4/2025,12,Administration,Professional Fees,Marketing,13172.12,15006.72,Paid,-1834.6,Store Assigned
+1784,17/3/2025,14,Administration,Office Supplies,Administration,12756.25,11065.77,Paid,1690.48,Store Assigned
+1785,1/5/2025,,Administration,Office Supplies,Operations,7255.72,7804.09,Paid,-548.37,Unallocated
+1786,2/3/2025,12,Logistics,Warehousing,Human Resources,52847.09,43939.88,Paid,8907.21,Store Assigned
+1787,30/10/2025,5,Occupancy,Rent,Operations,32330.12,32908.75,Paid,-578.63,Store Assigned
+1788,11/7/2025,4,Occupancy,Rent,Human Resources,45415.85,51460.56,Paid,-6044.71,Store Assigned
+1789,9/3/2025,9,Marketing,Digital Advertising,IT,23362.62,27225.58,Pending,-3862.96,Store Assigned
+1790,15/5/2025,1,People,Staff Training,Marketing,91454.22,78005.56,Paid,13448.66,Store Assigned
+1791,21/11/2025,3,Logistics,Fuel,Administration,105283.42,65983.98,Paid,39299.44,Store Assigned
+1792,21/6/2025,,Logistics,Fuel,Human Resources,8556.9,10030.83,Paid,-1473.93,Unallocated
+1793,19/2/2025,9,Occupancy,Service Charge,Administration,34846.28,41575,Paid,-6728.72,Store Assigned
+1794,8/2/2025,4,Occupancy,Property Maintenance,Operations,35262.32,30817.23,Paid,4445.09,Store Assigned
+1795,2/10/2025,7,Administration,Professional Fees,IT,20614.5,25407.65,Paid,-4793.15,Store Assigned
+1796,19/1/2025,8,Occupancy,Property Maintenance,IT,72037.95,95615.02,Pending,-23577.07,Store Assigned
+1797,31/7/2025,5,Occupancy,Property Maintenance,Operations,30279.92,23354.92,Paid,6925,Store Assigned
+1798,10/4/2025,15,Utilities,Internet,Operations,11014.6,11424.25,Paid,-409.65,Store Assigned
+1799,10/8/2025,15,Utilities,Internet,Human Resources,22569.9,18012.97,Overdue,4556.93,Store Assigned
+1800,28/2/2025,5,Marketing,Digital Advertising,Human Resources,47016.27,31388.83,Paid,15627.44,Store Assigned
+1801,14/3/2025,,Logistics,Fuel,Marketing,8371.04,8698.24,Paid,-327.2,Unallocated
+1802,23/7/2025,15,Administration,Office Supplies,Marketing,6208.79,5131.31,Paid,1077.48,Store Assigned
+1803,13/2/2025,6,People,Recruitment,Finance,13196.94,11514.08,Pending,1682.86,Store Assigned
+1804,29/7/2025,9,People,Recruitment,Marketing,17873.77,19290.64,Paid,-1416.87,Store Assigned
+1805,29/1/2025,,Marketing,Promotions,Administration,17208.93,18525.16,Paid,-1316.23,Unallocated
+1806,7/6/2025,,People,Staff Training,Administration,21873.49,20379.53,Paid,1493.96,Unallocated
+1807,17/10/2025,14,Administration,Professional Fees,Human Resources,23308.05,22010.28,Pending,1297.77,Store Assigned
+1808,3/5/2025,,Occupancy,Property Maintenance,IT,45345.34,41569.34,Paid,3776,Unallocated
+1809,25/6/2025,13,People,Salaries,Operations,25551.26,33284.47,Paid,-7733.21,Store Assigned
+1810,5/5/2025,3,Occupancy,Property Maintenance,IT,65256.35,63380.66,Pending,1875.69,Store Assigned
+1811,27/3/2025,,Logistics,Warehousing,IT,23154.41,28647.74,Paid,-5493.33,Unallocated
+1812,22/2/2025,14,Occupancy,Service Charge,Finance,15072.11,15715.06,Pending,-642.95,Store Assigned
+1813,26/7/2025,11,Administration,Professional Fees,Administration,17435.17,20937.23,Pending,-3502.06,Store Assigned
+1814,9/9/2025,,Utilities,Electricity,Marketing,37029.85,30382.55,Pending,6647.3,Unallocated
+1815,30/4/2025,8,Administration,Professional Fees,Finance,346909.02,328460.85,Paid,18448.17,Store Assigned
+1816,20/5/2025,1,People,Salaries,Finance,60354.55,43490.67,Paid,16863.88,Store Assigned
+1817,17/4/2025,3,Marketing,Promotions,Finance,50585.61,47046.48,Paid,3539.13,Store Assigned
+1818,11/11/2025,10,Occupancy,Rent,Administration,10338.73,9378.2,Pending,960.53,Store Assigned
+1819,17/6/2025,,Marketing,Digital Advertising,IT,100278.78,100559.51,Paid,-280.73,Unallocated
+1820,17/10/2025,2,Logistics,Warehousing,IT,101792.6,130256.24,Paid,-28463.64,Store Assigned
+1821,26/11/2025,9,Occupancy,Service Charge,Administration,3050.74,3520,Paid,-469.26,Store Assigned
+1822,5/10/2025,10,Occupancy,Service Charge,Operations,53931.64,56539.55,Paid,-2607.91,Store Assigned
+1823,1/3/2025,11,People,Recruitment,IT,12545.5,14270.76,Paid,-1725.26,Store Assigned
+1824,13/5/2025,2,Logistics,Fuel,Human Resources,11254.41,10082.5,Pending,1171.91,Store Assigned
+1825,1/12/2025,,People,Recruitment,Administration,41157.94,40486.68,Paid,671.26,Unallocated
+1826,29/7/2025,4,People,Salaries,Human Resources,26972.48,34664.5,Paid,-7692.02,Store Assigned
+1827,6/8/2025,6,Marketing,Digital Advertising,Finance,60556.05,61565.9,Paid,-1009.85,Store Assigned
+1828,22/9/2025,,Utilities,Water,Marketing,12041.91,12058.54,Pending,-16.63,Unallocated
+1829,17/7/2025,13,Utilities,Internet,Administration,28537.63,35898.38,Paid,-7360.75,Store Assigned
+1830,24/4/2025,6,Utilities,Internet,IT,29813.34,22382.92,Paid,7430.42,Store Assigned
+1831,14/2/2025,6,People,Recruitment,IT,29544.62,30795.36,Paid,-1250.74,Store Assigned
+1832,9/4/2025,3,Utilities,Water,Marketing,197781.46,269872.27,Paid,-72090.81,Store Assigned
+1833,21/4/2025,,People,Salaries,Human Resources,20872.35,23339.97,Paid,-2467.62,Unallocated
+1834,21/10/2025,11,People,Salaries,Administration,205875.49,238863.64,Paid,-32988.15,Store Assigned
+1835,12/6/2025,10,Administration,Professional Fees,Marketing,32653.49,36765.27,Paid,-4111.78,Store Assigned
+1836,1/4/2025,,Utilities,Water,Finance,37187.62,45310.96,Paid,-8123.34,Unallocated
+1837,15/2/2025,11,Administration,Professional Fees,Human Resources,28410.79,34077.27,Paid,-5666.48,Store Assigned
+1838,11/1/2025,5,Logistics,Fuel,Marketing,42276.45,38817.87,Paid,3458.58,Store Assigned
+1839,26/7/2025,11,Utilities,Water,Marketing,26516.21,27405.03,Paid,-888.82,Store Assigned
+1840,3/5/2025,12,Marketing,Digital Advertising,Finance,29642.11,30975.33,Paid,-1333.22,Store Assigned
+1841,16/10/2025,7,Administration,Professional Fees,Operations,61860.89,79880.94,Paid,-18020.05,Store Assigned
+1842,8/2/2025,13,Utilities,Electricity,IT,27118,29246.42,Paid,-2128.42,Store Assigned
+1843,2/7/2025,,People,Staff Training,Administration,30848.57,36783.23,Overdue,-5934.66,Unallocated
+1844,7/6/2025,,Administration,Office Supplies,Administration,15048.84,18300.48,Paid,-3251.64,Unallocated
+1845,2/3/2025,14,Occupancy,Rent,IT,48572.64,57705.37,Overdue,-9132.73,Store Assigned
+1846,17/8/2025,,Administration,Office Supplies,IT,17181.12,19187.53,Paid,-2006.41,Unallocated
+1847,16/9/2025,15,Marketing,Promotions,IT,172074.75,187449.26,Paid,-15374.51,Store Assigned
+1848,3/3/2025,12,People,Salaries,IT,8516.57,7284.6,Paid,1231.97,Store Assigned
+1849,24/9/2025,,Utilities,Internet,IT,38372.76,46753.66,Paid,-8380.9,Unallocated
+1850,22/6/2025,12,Logistics,Warehousing,Finance,6437.73,6433.54,Paid,4.19,Store Assigned
+1851,4/11/2025,12,Utilities,Water,Finance,10960.79,11187.91,Paid,-227.12,Store Assigned
+1852,19/3/2025,12,Marketing,Print Advertising,Human Resources,34563.48,40492.89,Pending,-5929.41,Store Assigned
+1853,24/9/2025,12,People,Staff Training,IT,10666.11,10816.16,Paid,-150.05,Store Assigned
+1854,7/5/2025,9,Marketing,Digital Advertising,Marketing,21555.3,20724.22,Overdue,831.08,Store Assigned
+1855,25/10/2025,10,Utilities,Internet,Operations,29936.3,34296.57,Paid,-4360.27,Store Assigned
+1856,16/10/2025,15,Administration,Office Supplies,IT,36205.99,40771.82,Paid,-4565.83,Store Assigned
+1857,16/3/2025,15,Administration,Office Supplies,IT,25138.79,29107.09,Paid,-3968.3,Store Assigned
+1858,18/2/2025,14,People,Staff Training,Finance,51081.2,51838.43,Paid,-757.23,Store Assigned
+1859,10/10/2025,,People,Recruitment,IT,6031.56,6539.13,Paid,-507.57,Unallocated
+1860,15/9/2025,8,Administration,Office Supplies,Administration,18427.06,20279.52,Paid,-1852.46,Store Assigned
+1861,6/4/2025,,Administration,Software Subscriptions,Human Resources,35132.52,29708.18,Pending,5424.34,Unallocated
+1862,6/10/2025,1,Occupancy,Rent,Marketing,16727.86,13252.89,Paid,3474.97,Store Assigned
+1863,12/8/2025,3,People,Salaries,Human Resources,23973.96,19815.81,Paid,4158.15,Store Assigned
+1864,23/3/2025,14,Utilities,Electricity,Operations,34807.63,46470.42,Paid,-11662.79,Store Assigned
+1865,8/5/2025,1,Administration,Office Supplies,IT,94863.89,84634.85,Pending,10229.04,Store Assigned
+1866,28/9/2025,,Utilities,Water,Marketing,49314.91,61311.17,Paid,-11996.26,Unallocated
+1867,23/12/2025,12,Logistics,Delivery,Operations,42542.03,49331.12,Paid,-6789.09,Store Assigned
+1868,2/5/2025,,Administration,Software Subscriptions,Operations,8715.24,10029.08,Paid,-1313.84,Unallocated
+1869,12/9/2025,13,Administration,Professional Fees,Administration,73064.68,95555.11,Pending,-22490.43,Store Assigned
+1870,13/5/2025,4,Utilities,Internet,Human Resources,56575.91,66554.97,Paid,-9979.06,Store Assigned
+1871,22/2/2025,11,Marketing,Print Advertising,IT,36532.97,43973.54,Paid,-7440.57,Store Assigned
+1872,7/3/2025,4,People,Staff Training,Administration,19250.51,20877.51,Paid,-1627,Store Assigned
+1873,20/8/2025,,Logistics,Fuel,IT,122564.63,152303.58,Paid,-29738.95,Unallocated
+1874,26/6/2025,7,Administration,Office Supplies,IT,38279.42,55898.03,Paid,-17618.61,Store Assigned
+1875,15/12/2025,12,Utilities,Water,Finance,43958.14,49064.23,Paid,-5106.09,Store Assigned
+1876,5/10/2025,1,Marketing,Promotions,Human Resources,57113.62,48431.05,Paid,8682.57,Store Assigned
+1877,13/7/2025,,Utilities,Water,Marketing,6550.82,6307.43,Paid,243.39,Unallocated
+1878,20/11/2025,9,Marketing,Digital Advertising,IT,8913.28,8349,Paid,564.28,Store Assigned
+1879,15/8/2025,10,People,Staff Training,Finance,81431.33,51095.82,Paid,30335.51,Store Assigned
+1880,28/7/2025,11,People,Salaries,IT,39596.09,33504.54,Paid,6091.55,Store Assigned
+1881,13/5/2025,,Administration,Software Subscriptions,Finance,46640.56,53117.38,Paid,-6476.82,Unallocated
+1882,30/12/2025,,People,Salaries,Finance,52040.17,67665.32,Paid,-15625.15,Unallocated
+1883,5/2/2025,9,Utilities,Internet,Administration,51342.41,61756.33,Paid,-10413.92,Store Assigned
+1884,1/10/2025,3,Occupancy,Property Maintenance,Finance,44315.29,50615.75,Overdue,-6300.46,Store Assigned
+1885,1/11/2025,12,Logistics,Fuel,Administration,82316.84,86619.82,Paid,-4302.98,Store Assigned
+1886,17/3/2025,2,Occupancy,Service Charge,Administration,46832.63,40928,Paid,5904.63,Store Assigned
+1887,4/2/2025,12,Logistics,Fuel,Finance,37485.64,38128.29,Paid,-642.65,Store Assigned
+1888,29/5/2025,15,Marketing,Digital Advertising,Administration,14684.86,15171.27,Paid,-486.41,Store Assigned
+1889,28/2/2025,15,Logistics,Delivery,Finance,17057.53,23649.94,Overdue,-6592.41,Store Assigned
+1890,9/2/2025,14,Occupancy,Rent,IT,17729.37,19951.07,Paid,-2221.7,Store Assigned
+1891,9/8/2025,3,Marketing,Digital Advertising,Finance,21937.51,26781.59,Paid,-4844.08,Store Assigned
+1892,21/4/2025,5,Administration,Professional Fees,Operations,16253.45,19200.66,Paid,-2947.21,Store Assigned
+1893,21/9/2025,,Marketing,Digital Advertising,Operations,12793.51,13305.31,Paid,-511.8,Unallocated
+1894,2/12/2025,,People,Staff Training,Finance,33852.49,39369.21,Overdue,-5516.72,Unallocated
+1895,30/3/2025,6,Marketing,Promotions,IT,19331.17,17248.6,Paid,2082.57,Store Assigned
+1896,27/9/2025,5,Marketing,Print Advertising,Operations,25987.66,25744.35,Paid,243.31,Store Assigned
+1897,5/1/2025,7,Administration,Professional Fees,Administration,20895,20184.99,Paid,710.01,Store Assigned
+1898,11/5/2025,10,Utilities,Electricity,Finance,6985.65,8830.17,Paid,-1844.52,Store Assigned
+1899,12/11/2025,15,Logistics,Warehousing,Marketing,85872.42,81645.08,Paid,4227.34,Store Assigned
+1900,30/9/2025,12,Logistics,Delivery,Finance,41637.23,53391.08,Paid,-11753.85,Store Assigned
+1901,13/3/2025,,Logistics,Warehousing,Finance,46634.81,154110.15,Paid,-107475.34,Unallocated
+1902,31/8/2025,8,Marketing,Digital Advertising,IT,25671.22,13007.32,Paid,12663.9,Store Assigned
+1903,2/6/2025,14,Administration,Professional Fees,Human Resources,180233.54,182400.15,Paid,-2166.61,Store Assigned
+1904,22/2/2025,7,People,Recruitment,Administration,38854.01,39860.49,Paid,-1006.48,Store Assigned
+1905,29/7/2025,,Utilities,Water,IT,14687.69,16823.28,Paid,-2135.59,Unallocated
+1906,24/8/2025,4,Marketing,Digital Advertising,Finance,11648.5,12593.29,Paid,-944.79,Store Assigned
+1907,11/2/2025,,Logistics,Fuel,Finance,34169.66,31777.21,Paid,2392.45,Unallocated
+1908,6/2/2025,4,Occupancy,Rent,Finance,16072.88,16336.55,Paid,-263.67,Store Assigned
+1909,5/12/2025,4,Marketing,Print Advertising,Administration,90618.67,115405.47,Paid,-24786.8,Store Assigned
+1910,24/12/2025,12,Logistics,Delivery,IT,53656.97,56937.9,Paid,-3280.93,Store Assigned
+1911,9/11/2025,5,Occupancy,Rent,Marketing,26981.41,22323.2,Paid,4658.21,Store Assigned
+1912,21/12/2025,3,Marketing,Print Advertising,Operations,4419.06,3527.62,Paid,891.44,Store Assigned
+1913,27/3/2025,12,Marketing,Print Advertising,Operations,23540.78,33241.08,Paid,-9700.3,Store Assigned
+1914,16/8/2025,5,Occupancy,Service Charge,Administration,68293.89,89144.47,Paid,-20850.58,Store Assigned
+1915,1/2/2025,11,People,Recruitment,IT,15421.24,21992.74,Paid,-6571.5,Store Assigned
+1916,26/11/2025,3,Occupancy,Property Maintenance,Administration,14560.68,11314.25,Pending,3246.43,Store Assigned
+1917,21/9/2025,8,Logistics,Warehousing,Marketing,28769.25,32736.66,Paid,-3967.41,Store Assigned
+1918,26/11/2025,11,Utilities,Electricity,Administration,20962.93,22406.01,Pending,-1443.08,Store Assigned
+1919,12/7/2025,10,Marketing,Promotions,Finance,49998.04,50097.17,Paid,-99.13,Store Assigned
+1920,13/10/2025,5,Logistics,Fuel,Human Resources,24053.79,27160.23,Paid,-3106.44,Store Assigned
+1921,18/5/2025,6,Marketing,Print Advertising,Administration,11124.95,11439.45,Overdue,-314.5,Store Assigned
+1922,23/10/2025,9,Marketing,Digital Advertising,Marketing,34392.79,29838.4,Paid,4554.39,Store Assigned
+1923,15/2/2025,9,People,Staff Training,Marketing,9689.7,10745.17,Paid,-1055.47,Store Assigned
+1924,24/12/2025,3,People,Salaries,Human Resources,15652.02,19716.92,Pending,-4064.9,Store Assigned
+1925,26/1/2025,4,Marketing,Print Advertising,Marketing,34518.29,30090.2,Paid,4428.09,Store Assigned
+1926,22/5/2025,9,Utilities,Electricity,Operations,15432.27,13758.11,Paid,1674.16,Store Assigned
+1927,28/12/2025,8,Administration,Professional Fees,Operations,25669.06,27145.67,Paid,-1476.61,Store Assigned
+1928,25/7/2025,11,Marketing,Print Advertising,Operations,6365.99,6161.38,Paid,204.61,Store Assigned
+1929,10/3/2025,3,Marketing,Digital Advertising,Marketing,15013.01,12881.08,Overdue,2131.93,Store Assigned
+1930,13/7/2025,15,Administration,Office Supplies,Administration,15951.94,14187.86,Paid,1764.08,Store Assigned
+1931,27/1/2025,7,Utilities,Water,Human Resources,13067.17,18531.28,Paid,-5464.11,Store Assigned
+1932,29/11/2025,,Occupancy,Rent,Marketing,7971.48,6608.61,Paid,1362.87,Unallocated
+1933,22/6/2025,1,Administration,Professional Fees,Human Resources,51498.87,58109.16,Paid,-6610.29,Store Assigned
+1934,27/2/2025,4,Utilities,Internet,Marketing,13020.06,15279.02,Paid,-2258.96,Store Assigned
+1935,31/1/2025,6,Marketing,Promotions,IT,7597.24,7456.47,Paid,140.77,Store Assigned
+1936,26/7/2025,8,Utilities,Internet,Marketing,28302.11,34705.16,Paid,-6403.05,Store Assigned
+1937,16/6/2025,1,People,Staff Training,IT,43480.54,47384.25,Paid,-3903.71,Store Assigned
+1938,19/7/2025,,Marketing,Promotions,Finance,11662.89,12211.78,Paid,-548.89,Unallocated
+1939,25/11/2025,14,Utilities,Internet,IT,10334.35,10084.14,Paid,250.21,Store Assigned
+1940,5/3/2025,2,Logistics,Fuel,Human Resources,17507.39,14074.52,Paid,3432.87,Store Assigned
+1941,8/6/2025,,Marketing,Promotions,Administration,36233.96,33972.75,Paid,2261.21,Unallocated
+1942,21/2/2025,1,Logistics,Warehousing,Finance,29850.69,40516.29,Paid,-10665.6,Store Assigned
+1943,6/10/2025,8,Administration,Office Supplies,Administration,100178.93,103135.46,Paid,-2956.53,Store Assigned
+1944,8/10/2025,10,People,Staff Training,Administration,17281.1,14056.21,Paid,3224.89,Store Assigned
+1945,2/2/2025,11,People,Salaries,Finance,12381.58,9980.15,Paid,2401.43,Store Assigned
+1946,14/6/2025,6,Marketing,Promotions,Human Resources,35680.95,35015.14,Paid,665.81,Store Assigned
+1947,12/10/2025,5,Marketing,Print Advertising,Administration,26841.23,31416.03,Paid,-4574.8,Store Assigned
+1948,19/8/2025,,Administration,Professional Fees,Operations,12525.52,14416.04,Paid,-1890.52,Unallocated
+1949,27/9/2025,13,People,Staff Training,Administration,48640.71,39728.65,Paid,8912.06,Store Assigned
+1950,4/3/2025,,Occupancy,Rent,Finance,35113.14,58494.46,Paid,-23381.32,Unallocated
+1951,3/10/2025,1,Logistics,Warehousing,Marketing,14777.87,15554.66,Pending,-776.79,Store Assigned
+1952,5/1/2025,11,Occupancy,Rent,Human Resources,8959.99,7638.55,Paid,1321.44,Store Assigned
+1953,26/5/2025,3,People,Staff Training,Operations,57795.69,53065.78,Paid,4729.91,Store Assigned
+1954,8/8/2025,11,Marketing,Digital Advertising,Administration,27444.81,25532.65,Paid,1912.16,Store Assigned
+1955,28/10/2025,15,Logistics,Fuel,IT,14232.86,15459.41,Pending,-1226.55,Store Assigned
+1956,9/12/2025,2,Administration,Professional Fees,Human Resources,11492.14,13801.91,Paid,-2309.77,Store Assigned
+1957,9/11/2025,12,Administration,Professional Fees,Operations,101470.55,86825.24,Paid,14645.31,Store Assigned
+1958,5/12/2025,10,People,Recruitment,Marketing,16627.77,16094.2,Pending,533.57,Store Assigned
+1959,13/9/2025,7,Logistics,Delivery,Finance,9814.89,11668.18,Paid,-1853.29,Store Assigned
+1960,16/10/2025,1,Administration,Professional Fees,Human Resources,29438.07,34412.03,Paid,-4973.96,Store Assigned
+1961,8/3/2025,14,People,Salaries,IT,4094.91,4089.92,Paid,4.99,Store Assigned
+1962,4/7/2025,14,Marketing,Print Advertising,Administration,5070.78,4632.05,Paid,438.73,Store Assigned
+1963,26/8/2025,3,People,Recruitment,Finance,40563.86,43968.83,Paid,-3404.97,Store Assigned
+1964,5/4/2025,4,Administration,Office Supplies,Human Resources,30564.53,31836.47,Paid,-1271.94,Store Assigned
+1965,1/6/2025,4,People,Recruitment,Operations,286603.82,262786.95,Paid,23816.87,Store Assigned
+1966,31/3/2025,15,People,Salaries,Human Resources,34665.33,43927,Paid,-9261.67,Store Assigned
+1967,23/5/2025,7,Logistics,Fuel,Administration,83378.92,82494.91,Paid,884.01,Store Assigned
+1968,4/1/2025,11,Logistics,Fuel,IT,30692.26,30409.14,Paid,283.12,Store Assigned
+1969,26/8/2025,10,People,Recruitment,Operations,29808.31,26767.6,Paid,3040.71,Store Assigned
+1970,1/3/2025,7,Administration,Professional Fees,Operations,26789.44,23737.72,Paid,3051.72,Store Assigned
+1971,4/5/2025,,Occupancy,Property Maintenance,Human Resources,43755.92,37479.92,Paid,6276,Unallocated
+1972,10/7/2025,8,Administration,Professional Fees,IT,21703.24,20641.35,Paid,1061.89,Store Assigned
+1973,19/10/2025,10,Utilities,Water,Human Resources,17882.01,19127.2,Paid,-1245.19,Store Assigned
+1974,28/12/2025,6,People,Recruitment,Finance,37986.65,46048.36,Paid,-8061.71,Store Assigned
+1975,10/3/2025,6,Logistics,Fuel,IT,9581.6,11381.69,Overdue,-1800.09,Store Assigned
+1976,25/10/2025,6,Occupancy,Service Charge,Finance,10011.95,10282.6,Paid,-270.65,Store Assigned
+1977,27/2/2025,14,Logistics,Warehousing,Operations,14008.56,13845.67,Paid,162.89,Store Assigned
+1978,24/2/2025,,Marketing,Digital Advertising,IT,32798.08,34823.72,Pending,-2025.64,Unallocated
+1979,27/6/2025,14,Utilities,Water,Operations,25827.88,24669.79,Paid,1158.09,Store Assigned
+1980,26/5/2025,11,Marketing,Promotions,IT,33311.81,28616.16,Paid,4695.65,Store Assigned
+1981,10/8/2025,9,Marketing,Promotions,Administration,19864.08,23611.76,Pending,-3747.68,Store Assigned
+1982,8/9/2025,14,Logistics,Fuel,IT,26802.52,25319.61,Paid,1482.91,Store Assigned
+1983,24/3/2025,11,Logistics,Delivery,Human Resources,21257.73,23316.43,Overdue,-2058.7,Store Assigned
+1984,4/2/2025,2,Logistics,Warehousing,Marketing,33798.13,24283.62,Paid,9514.51,Store Assigned
+1985,21/2/2025,7,Marketing,Digital Advertising,Marketing,18365.77,18897.48,Paid,-531.71,Store Assigned
+1986,12/1/2025,3,Occupancy,Service Charge,Operations,137205.6,118193.52,Paid,19012.08,Store Assigned
+1987,12/5/2025,11,Logistics,Warehousing,Finance,21037.6,24853.59,Paid,-3815.99,Store Assigned
+1988,6/8/2025,4,Administration,Professional Fees,Finance,37553.35,42620.72,Paid,-5067.37,Store Assigned
+1989,6/3/2025,15,Utilities,Water,Human Resources,75260.61,41960.14,Paid,33300.47,Store Assigned
+1990,10/8/2025,14,Marketing,Print Advertising,Operations,101962.72,88936.15,Overdue,13026.57,Store Assigned
+1991,6/8/2025,2,Administration,Software Subscriptions,Finance,67477,80436.83,Paid,-12959.83,Store Assigned
+1992,10/2/2025,11,Utilities,Electricity,Marketing,14073.87,16188.74,Paid,-2114.87,Store Assigned
+1993,24/12/2025,,Administration,Professional Fees,Human Resources,34114.69,35362.56,Paid,-1247.87,Unallocated
+1994,24/3/2025,3,Occupancy,Property Maintenance,Finance,9838.93,9419.81,Paid,419.12,Store Assigned
+1995,10/12/2025,11,Logistics,Fuel,Human Resources,7640.92,8000.93,Paid,-360.01,Store Assigned
+1996,22/4/2025,15,People,Recruitment,Human Resources,95813.84,115245.73,Paid,-19431.89,Store Assigned
+1997,6/12/2025,,People,Recruitment,Administration,6277.84,6286.26,Pending,-8.42,Unallocated
+1998,18/5/2025,3,People,Staff Training,Administration,27578.46,32550.44,Pending,-4971.98,Store Assigned
+1999,7/6/2025,3,People,Salaries,Administration,25457.95,20556.45,Paid,4901.5,Store Assigned
+2000,22/7/2025,4,People,Staff Training,Finance,57491.52,54423.79,Pending,3067.73,Store Assigned

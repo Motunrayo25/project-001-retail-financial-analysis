@@ -1,0 +1,101 @@
+Product_ID,Product_Name,Product_Category,Product_Subcategory,Brand,Unit_Cost,Standard_Selling_Price,Supplier_ID,Product_Launch_Date,Product_Status
+1,Mobile Phones Product 001,Electronics,Mobile Phones,Nova,116167.13,187274.19,18,30/4/2021,Active
+2,Accessories Product 002,Electronics,Accessories,PureLife,403828.32,512032.1,19,28/6/2023,Active
+3,Audio Product 003,Electronics,Audio,UrbanNest,435964.2,546723.2,18,15/2/2022,Active
+4,Mobile Phones Product 004,Electronics,Mobile Phones,Generic,307359.65,508492.14,11,15/4/2024,Active
+5,Mobile Phones Product 005,Electronics,Mobile Phones,Luma,142557.74,232161.96,20,15/5/2023,Active
+6,Mobile Phones Product 006,Electronics,Mobile Phones,Nova,355274.94,554580.52,17,4/2/2022,Active
+7,Mobile Phones Product 007,Electronics,Mobile Phones,PureLife,348479.51,417327.27,9,14/11/2021,Active
+8,Audio Product 008,Electronics,Audio,Generic,194484.37,262038.21,11,8/5/2023,Active
+9,Mobile Phones Product 009,Electronics,Mobile Phones,Generic,356644.03,425457.03,3,5/8/2019,Active
+10,Audio Product 010,Electronics,Audio,Generic,217530.96,312006.63,5,3/7/2021,Active
+11,Home Appliances Product 011,Electronics,Home Appliances,PureLife,290282.08,492867.33,13,7/8/2023,Active
+12,Home Appliances Product 012,Electronics,Home Appliances,Everyday,436684.2,539280.03,12,6/12/2024,Active
+13,Mobile Phones Product 013,Electronics,Mobile Phones,UrbanNest,105420.97,169976.15,13,23/9/2023,Active
+14,Home Appliances Product 014,Electronics,Home Appliances,Vertex,288997.42,347872,5,31/3/2022,Active
+15,Accessories Product 015,Electronics,Accessories,UrbanNest,80434.45,121552.93,12,12/4/2021,Active
+16,Audio Product 016,Electronics,Audio,Vertex,27851.27,40590.31,17,23/3/2022,Active
+17,Mobile Phones Product 017,Electronics,Mobile Phones,Apex,264986.52,378978.3,8,21/2/2019,Active
+18,Home Appliances Product 018,Electronics,Home Appliances,Apex,405141.45,543012.4,7,2/5/2023,Active
+19,Accessories Product 019,Electronics,Accessories,Vertex,350055.72,523776.44,14,9/6/2021,Active
+20,Accessories Product 020,Electronics,Accessories,Nova,367164.64,486823.63,25,24/2/2025,Active
+21,Lighting Product 021,Home & Living,Lighting,Generic,79729.73,134563.99,6,14/11/2024,Active
+22,Kitchenware Product 022,Home & Living,Kitchenware,Luma,139532.21,224042.69,10,21/9/2020,Active
+23,Kitchenware Product 023,Home & Living,Kitchenware,Generic,24289.53,36960.12,18,29/9/2024,Active
+24,Bedding Product 024,Home & Living,Bedding,Vertex,140489.36,166893.45,5,5/7/2020,Active
+25,Furniture Product 025,Home & Living,Furniture,Apex,24125.27,31215.01,22,13/4/2024,Active
+26,Kitchenware Product 026,Home & Living,Kitchenware,PureLife,25762.75,34819.41,4,18/3/2022,Active
+27,Bedding Product 027,Home & Living,Bedding,Apex,53344.21,82222.94,22,12/9/2019,Active
+28,Furniture Product 028,Home & Living,Furniture,Apex,174006.16,251683.82,16,27/2/2024,Discontinued
+29,Lighting Product 029,Home & Living,Lighting,Everyday,149723.58,228392.69,24,13/9/2024,Active
+30,Lighting Product 030,Home & Living,Lighting,Vertex,68917.67,99153.31,14,17/8/2020,Active
+31,Furniture Product 031,Home & Living,Furniture,Vertex,147440.96,186264.93,5,2/6/2024,Active
+32,Bedding Product 032,Home & Living,Bedding,PureLife,165972.26,206773.11,14,20/2/2019,Discontinued
+33,Bedding Product 033,Home & Living,Bedding,Apex,11975.29,16301.42,25,25/4/2022,Active
+34,Furniture Product 034,Home & Living,Furniture,Generic,10216.82,15382.47,24,26/9/2021,Discontinued
+35,Furniture Product 035,Home & Living,Furniture,UrbanNest,95466.15,162975.98,18,26/8/2019,Active
+36,Lighting Product 036,Home & Living,Lighting,Luma,176373.8,286435.98,19,19/11/2019,Active
+37,Bedding Product 037,Home & Living,Bedding,Generic,154719.06,206067.85,2,2/12/2019,Active
+38,Furniture Product 038,Home & Living,Furniture,Vertex,43781.16,61131.39,5,4/7/2023,Active
+39,Kitchenware Product 039,Home & Living,Kitchenware,PureLife,165151.77,274759.61,13,16/4/2023,Active
+40,Kitchenware Product 040,Home & Living,Kitchenware,Vertex,114842.88,180996.39,13,27/8/2024,Active
+41,Accessories Product 041,Fashion,Accessories,Everyday,69765.84,87787.93,24,20/4/2025,Active
+42,Clothing Product 042,Fashion,Clothing,PureLife,76150.57,115470.4,2,17/8/2019,Active
+43,Bags Product 043,Fashion,Bags,PureLife,55663.61,89921.02,24,2/4/2024,Active
+44,Accessories Product 044,Fashion,Accessories,Luma,14015.49,21793.84,19,1/10/2021,Active
+45,Accessories Product 045,Fashion,Accessories,UrbanNest,85649.72,118846.65,14,24/1/2021,Active
+46,Bags Product 046,Fashion,Bags,UrbanNest,43287.17,64723.24,24,24/2/2025,Active
+47,Footwear Product 047,Fashion,Footwear,Generic,93770.1,116981.27,7,3/8/2024,Active
+48,Bags Product 048,Fashion,Bags,Luma,66120.87,109131.02,11,9/12/2020,Active
+49,Accessories Product 049,Fashion,Accessories,Vertex,87496.65,152971.25,2,11/10/2024,Active
+50,Footwear Product 050,Fashion,Footwear,UrbanNest,94917.64,116895.93,18,22/11/2024,Discontinued
+51,Accessories Product 051,Fashion,Accessories,Apex,74462.65,115720.42,23,28/3/2019,Discontinued
+52,Clothing Product 052,Fashion,Clothing,Apex,76736.33,93052.18,17,6/4/2024,Active
+53,Footwear Product 053,Fashion,Footwear,UrbanNest,80094.18,100214.36,18,25/4/2022,Active
+54,Accessories Product 054,Fashion,Accessories,Apex,17279.6,23056.73,3,31/8/2023,Active
+55,Accessories Product 055,Fashion,Accessories,Luma,59700.43,94592.92,11,20/2/2020,Active
+56,Accessories Product 056,Fashion,Accessories,Generic,45187.58,68064.94,12,15/12/2019,Active
+57,Bags Product 057,Fashion,Bags,Generic,67379.39,85208.67,12,5/5/2022,Active
+58,Clothing Product 058,Fashion,Clothing,Apex,15336.7,21838,20,6/1/2023,Active
+59,Bags Product 059,Fashion,Bags,Vertex,23021.82,27638.94,8,1/10/2021,Active
+60,Clothing Product 060,Fashion,Clothing,Everyday,55051.01,85432.94,16,28/1/2021,Active
+61,Cosmetics Product 061,Beauty & Personal Care,Cosmetics,UrbanNest,15914.82,25462.47,14,28/10/2024,Active
+62,Cosmetics Product 062,Beauty & Personal Care,Cosmetics,Nova,14029.59,20506.5,2,6/10/2019,Discontinued
+63,Fragrance Product 063,Beauty & Personal Care,Fragrance,Generic,14832.51,20156.18,2,18/11/2023,Discontinued
+64,Haircare Product 064,Beauty & Personal Care,Haircare,Generic,7467.41,9320.92,13,25/5/2021,Active
+65,Skincare Product 065,Beauty & Personal Care,Skincare,Everyday,29256.73,40990.72,24,19/3/2023,Discontinued
+66,Haircare Product 066,Beauty & Personal Care,Haircare,UrbanNest,7969,13896.39,24,27/8/2022,Active
+67,Fragrance Product 067,Beauty & Personal Care,Fragrance,UrbanNest,17216.97,27728.59,2,7/11/2021,Active
+68,Skincare Product 068,Beauty & Personal Care,Skincare,Vertex,3021.68,4068.61,5,22/3/2022,Active
+69,Cosmetics Product 069,Beauty & Personal Care,Cosmetics,Nova,35618.41,55209.07,11,28/5/2023,Active
+70,Skincare Product 070,Beauty & Personal Care,Skincare,Vertex,15009.02,21839.12,14,19/1/2024,Active
+71,Fragrance Product 071,Beauty & Personal Care,Fragrance,PureLife,35891.19,52556.39,22,29/6/2022,Active
+72,Skincare Product 072,Beauty & Personal Care,Skincare,PureLife,8442.27,10883.89,7,1/3/2019,Active
+73,Skincare Product 073,Beauty & Personal Care,Skincare,Apex,1498.43,2368.61,14,2/3/2023,Active
+74,Cosmetics Product 074,Beauty & Personal Care,Cosmetics,Apex,38055.78,65799.6,16,20/2/2024,Active
+75,Haircare Product 075,Beauty & Personal Care,Haircare,UrbanNest,23766.64,41182.71,3,20/6/2025,Active
+76,Cosmetics Product 076,Beauty & Personal Care,Cosmetics,Generic,6253.89,10150.6,25,21/3/2022,Active
+77,Haircare Product 077,Beauty & Personal Care,Haircare,Everyday,33582.23,50259.61,14,8/4/2024,Active
+78,Cosmetics Product 078,Beauty & Personal Care,Cosmetics,PureLife,3186.9,4987.26,20,8/9/2023,Active
+79,Haircare Product 079,Beauty & Personal Care,Haircare,Everyday,3197.72,4906.84,6,21/8/2024,Discontinued
+80,Cosmetics Product 080,Beauty & Personal Care,Cosmetics,Vertex,17575.31,27467.03,7,24/7/2020,Active
+81,Snacks Product 081,Groceries,Snacks,Generic,7446.45,9953.3,14,28/10/2024,Active
+82,Snacks Product 082,Groceries,Snacks,Apex,17978.01,24251.01,20,6/9/2021,Active
+83,Beverages Product 083,Groceries,Beverages,PureLife,7366.46,12535.65,6,7/4/2022,Active
+84,Packaged Food Product 084,Groceries,Packaged Food,Vertex,8432.4,13000.13,23,3/4/2021,Active
+85,Packaged Food Product 085,Groceries,Packaged Food,Generic,16197.44,21283.52,15,19/2/2021,Active
+86,Beverages Product 086,Groceries,Beverages,PureLife,5739.21,7561.88,8,12/2/2021,Active
+87,Packaged Food Product 087,Groceries,Packaged Food,Apex,14216.92,20328.49,22,17/2/2022,Active
+88,Packaged Food Product 088,Groceries,Packaged Food,PureLife,3740.64,5612.6,8,2/9/2019,Active
+89,Packaged Food Product 089,Groceries,Packaged Food,Nova,17296.05,21424.82,8,9/4/2019,Active
+90,Household Essentials Product 090,Groceries,Household Essentials,Apex,1391.81,1730.87,16,11/7/2021,Discontinued
+91,Beverages Product 091,Groceries,Beverages,Everyday,7790.67,9200.37,8,26/9/2019,Active
+92,Snacks Product 092,Groceries,Snacks,PureLife,8048.22,13077.8,12,11/7/2024,Active
+93,Beverages Product 093,Groceries,Beverages,Northstar,4494.43,6150.71,7,10/2/2025,Discontinued
+94,Beverages Product 094,Groceries,Beverages,Northstar,2918.59,4972.49,3,23/1/2019,Active
+95,Snacks Product 095,Groceries,Snacks,PureLife,10461.21,15863.5,18,31/7/2024,Discontinued
+96,Packaged Food Product 096,Groceries,Packaged Food,Apex,15471.1,20498.13,7,14/1/2025,Active
+97,Snacks Product 097,Groceries,Snacks,Vertex,6071.98,9931.04,3,12/12/2022,Active
+98,Snacks Product 098,Groceries,Snacks,Luma,6563.38,7816,18,2/2/2020,Active
+99,Snacks Product 099,Groceries,Snacks,Nova,10892.03,13635.02,20,11/12/2019,Active
+100,Packaged Food Product 100,Groceries,Packaged Food,Nova,790.15,1379.65,15,4/11/2022,Active
