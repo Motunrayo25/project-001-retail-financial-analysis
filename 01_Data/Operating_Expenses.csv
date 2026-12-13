@@ -1,0 +1,2001 @@
+Expense_ID,Expense_Date,Store_ID,Expense_Category,Expense_Description,Department,Budgeted_Amount,Actual_Expense,Payment_Status,Potential_Outlier_Flag
+1,2025-10-08,,Logistics,Warehousing,Human Resources,10838.03,11166.95,Paid,False
+2,2025-06-30,4.0,Occupancy,Rent,Finance,21292.8,19684.93,Paid,False
+3,2025-06-04,3.0,People,Recruitment,Marketing,36773.58,37739.01,Paid,False
+4,2025-09-26,7.0,People,Staff Training,Finance,39310.55,36411.14,Paid,False
+5,2025-07-01,,Utilities,Water,Finance,48666.32,61251.02,Paid,False
+6,2025-05-10,15.0,Occupancy,Service Charge,IT,12610.76,11739.71,Pending,False
+7,2025-07-18,15.0,Occupancy,Rent,Administration,19788.89,19639.9,Paid,False
+8,2025-08-16,2.0,Marketing,Digital Advertising,Operations,15621.02,17969.75,Pending,False
+9,2025-02-11,14.0,People,Salaries,Marketing,22677.16,23760.78,Paid,False
+10,2025-11-24,15.0,Logistics,Fuel,Finance,36202.26,42844.52,Paid,False
+11,2025-01-24,2.0,Logistics,Delivery,Finance,21461.67,25623.63,Paid,False
+12,2025-10-31,10.0,Logistics,Delivery,Marketing,22128.35,27363.67,Paid,False
+13,2025-11-04,7.0,Utilities,Water,Human Resources,27462.89,20000.26,Paid,False
+14,2025-02-22,15.0,Logistics,Warehousing,Administration,14621.13,16304.55,Paid,False
+15,2025-03-22,1.0,Marketing,Print Advertising,Administration,14895.49,7797.84,Paid,False
+16,2025-02-11,10.0,Logistics,Delivery,Finance,16852.09,13665.12,Pending,False
+17,2025-01-19,8.0,Utilities,Electricity,Operations,10215.59,9752.19,Paid,False
+18,2025-03-20,12.0,Marketing,Print Advertising,IT,13427.81,12571.52,Paid,False
+19,2025-02-28,6.0,Occupancy,Property Maintenance,Human Resources,87428.64,83681.3,Overdue,False
+20,2025-03-10,7.0,Occupancy,Rent,IT,16813.32,19584.68,Paid,False
+21,2025-01-14,12.0,Logistics,Warehousing,IT,12023.74,11717.58,Paid,False
+22,2025-03-26,7.0,People,Salaries,IT,97900.48,97230.95,Paid,False
+23,2025-02-05,12.0,Occupancy,Rent,Operations,18049.41,22115.92,Paid,False
+24,2025-01-04,6.0,Marketing,Digital Advertising,Administration,163683.9,175133.79,Pending,False
+25,2025-10-21,11.0,People,Staff Training,Operations,21836.5,18741.75,Pending,False
+26,2025-11-16,3.0,Marketing,Digital Advertising,IT,17188.47,17584.57,Paid,False
+27,2025-09-17,,Marketing,Digital Advertising,IT,56735.84,60745.58,Paid,False
+28,2025-10-04,9.0,Occupancy,Service Charge,Administration,21879.87,20982.16,Pending,False
+29,2025-08-21,5.0,Marketing,Print Advertising,IT,41055.45,46180.36,Paid,False
+30,2025-03-07,8.0,Utilities,Water,Finance,31246.09,33182.0,Paid,False
+31,2025-07-22,13.0,Administration,Professional Fees,Human Resources,12194.24,14894.27,Pending,False
+32,2025-04-02,11.0,People,Staff Training,Marketing,29730.93,37262.86,Paid,False
+33,2025-08-18,2.0,People,Recruitment,Administration,66620.51,54075.84,Paid,False
+34,2025-10-30,7.0,Utilities,Water,Human Resources,39393.34,31462.78,Paid,False
+35,2025-06-15,9.0,Occupancy,Rent,Marketing,22307.29,29359.06,Paid,False
+36,2025-07-05,,Marketing,Print Advertising,Operations,84619.01,100231.03,Paid,False
+37,2025-07-20,3.0,Occupancy,Property Maintenance,Finance,113807.23,154056.16,Paid,False
+38,2025-07-02,,Marketing,Promotions,Finance,7285.53,8530.44,Paid,False
+39,2025-03-08,2.0,Utilities,Electricity,Finance,18399.19,19680.6,Paid,False
+40,2025-04-13,11.0,Utilities,Water,Finance,9794.79,9808.38,Paid,False
+41,2025-02-24,15.0,Logistics,Warehousing,Administration,7575.8,8011.23,Paid,False
+42,2025-11-10,2.0,Utilities,Internet,Administration,50502.16,54514.72,Paid,False
+43,2025-01-23,10.0,Marketing,Digital Advertising,Administration,44228.71,49129.0,Paid,False
+44,2025-12-27,5.0,Marketing,Promotions,Administration,18774.64,17515.82,Paid,False
+45,2025-12-06,14.0,Occupancy,Rent,Human Resources,38189.6,49113.39,Paid,False
+46,2025-04-25,3.0,Occupancy,Rent,Administration,4626.88,3776.05,Paid,False
+47,2025-09-22,9.0,Marketing,Digital Advertising,Human Resources,20711.59,24917.43,Pending,False
+48,2025-04-04,2.0,Utilities,Internet,Finance,21017.09,21610.9,Paid,False
+49,2025-02-21,11.0,Administration,Software Subscriptions,Finance,5429.31,5702.39,Paid,False
+50,2025-12-16,14.0,Administration,Professional Fees,Human Resources,159770.56,151246.02,Paid,False
+51,2025-03-21,10.0,Marketing,Promotions,Human Resources,38095.89,39062.74,Paid,False
+52,2025-12-08,12.0,Occupancy,Rent,Administration,5142.85,4405.86,Paid,False
+53,2025-02-08,8.0,Logistics,Fuel,Operations,39512.27,45697.33,Paid,False
+54,2025-11-18,9.0,Occupancy,Service Charge,Finance,22178.55,18274.73,Paid,False
+55,2025-01-26,,Administration,Software Subscriptions,Finance,20979.67,21806.7,Paid,False
+56,2025-04-01,6.0,Administration,Software Subscriptions,IT,61631.37,71222.81,Paid,False
+57,2025-07-15,8.0,Administration,Software Subscriptions,IT,51898.4,51070.87,Paid,False
+58,2025-03-19,7.0,Occupancy,Rent,Operations,7600.64,9288.09,Paid,False
+59,2025-07-08,10.0,Administration,Office Supplies,IT,22677.45,25841.18,Paid,False
+60,2025-09-20,10.0,Occupancy,Service Charge,IT,22940.2,22586.75,Paid,False
+61,2025-10-14,15.0,Marketing,Digital Advertising,Marketing,15194.85,15620.58,Paid,False
+62,2025-04-18,10.0,People,Salaries,Human Resources,49998.54,41908.57,Paid,False
+63,2025-07-17,11.0,Utilities,Electricity,Human Resources,36377.06,40472.13,Paid,False
+64,2025-12-29,1.0,People,Recruitment,Finance,37903.98,37251.35,Paid,False
+65,2025-07-03,6.0,Administration,Office Supplies,Human Resources,94098.15,125759.92,Paid,False
+66,2025-09-14,9.0,Marketing,Promotions,IT,9333.14,9542.12,Paid,False
+67,2025-06-24,5.0,Administration,Office Supplies,Finance,35119.39,41548.06,Overdue,False
+68,2025-07-11,4.0,People,Salaries,Marketing,46910.81,49197.07,Paid,False
+69,2025-11-25,15.0,Occupancy,Rent,Administration,37871.99,56527.46,Pending,False
+70,2025-08-14,6.0,Utilities,Water,Administration,18307.14,19983.47,Paid,False
+71,2025-08-22,3.0,Administration,Office Supplies,Human Resources,9088.61,9700.45,Paid,False
+72,2025-09-19,8.0,People,Recruitment,Operations,44215.21,40708.77,Overdue,False
+73,2025-04-23,5.0,Logistics,Delivery,Marketing,28304.54,28742.62,Paid,False
+74,2025-11-11,11.0,People,Salaries,Marketing,14726.24,11421.55,Paid,False
+75,2025-01-12,14.0,Utilities,Water,Finance,12387.68,16623.01,Paid,False
+76,2025-12-10,,People,Salaries,Administration,33451.14,40740.41,Paid,False
+77,2025-11-03,10.0,People,Staff Training,Human Resources,92577.51,85261.9,Paid,False
+78,2025-06-11,,Utilities,Electricity,Human Resources,26862.63,22195.88,Paid,False
+79,2025-02-28,,Utilities,Internet,IT,35117.83,48060.36,Paid,False
+80,2025-07-03,5.0,Logistics,Warehousing,IT,7420.2,7647.06,Paid,False
+81,2025-01-08,6.0,Utilities,Electricity,Operations,16231.16,20092.2,Paid,False
+82,2025-07-31,,Utilities,Electricity,IT,49158.53,47550.61,Paid,False
+83,2025-12-15,10.0,Utilities,Electricity,Operations,107760.87,109905.13,Paid,False
+84,2025-12-05,11.0,Marketing,Promotions,Human Resources,6270.96,7845.55,Paid,False
+85,2025-04-18,10.0,Administration,Software Subscriptions,Marketing,1855.98,1824.81,Paid,False
+86,2025-06-26,2.0,Marketing,Print Advertising,Operations,28481.25,25473.54,Paid,False
+87,2025-03-22,14.0,Logistics,Warehousing,Finance,6691.33,7070.44,Paid,False
+88,2025-10-02,,Utilities,Electricity,Administration,15076.66,14176.32,Paid,False
+89,2025-09-28,4.0,Logistics,Delivery,IT,21617.22,27153.14,Paid,False
+90,2025-10-16,10.0,Marketing,Print Advertising,Administration,158883.22,141977.78,Paid,False
+91,2025-02-13,1.0,Administration,Professional Fees,Administration,28277.34,29477.59,Paid,False
+92,2025-06-01,2.0,People,Staff Training,Marketing,25069.39,25604.87,Paid,False
+93,2025-11-12,12.0,Occupancy,Property Maintenance,Human Resources,78341.83,94256.61,Paid,False
+94,2025-02-19,11.0,Marketing,Promotions,Administration,38790.73,53380.34,Overdue,False
+95,2025-05-22,2.0,Occupancy,Property Maintenance,Human Resources,16317.28,15672.62,Paid,False
+96,2025-07-13,6.0,Marketing,Promotions,Administration,15447.76,16770.89,Pending,False
+97,2025-01-29,4.0,Logistics,Fuel,Marketing,29567.42,36863.87,Paid,False
+98,2025-02-17,4.0,Administration,Software Subscriptions,IT,41759.64,40868.1,Paid,False
+99,2025-06-14,3.0,People,Salaries,Marketing,8484.54,9890.04,Paid,False
+100,2025-07-20,5.0,Administration,Software Subscriptions,Administration,132525.06,127531.08,Paid,False
+101,2025-11-11,6.0,Administration,Office Supplies,IT,16261.63,13765.41,Paid,False
+102,2025-03-13,2.0,Marketing,Promotions,Marketing,45013.51,49130.8,Paid,False
+103,2025-01-17,15.0,Marketing,Digital Advertising,Human Resources,43828.89,49960.53,Pending,False
+104,2025-07-11,6.0,Utilities,Electricity,Marketing,9518.63,11280.9,Paid,False
+105,2025-08-30,,Marketing,Print Advertising,Administration,14784.59,13572.77,Paid,False
+106,2025-11-20,12.0,Utilities,Water,Marketing,6633.3,5898.59,Paid,False
+107,2025-09-03,9.0,Logistics,Warehousing,Finance,36175.85,26541.55,Paid,False
+108,2025-09-05,9.0,Marketing,Promotions,Administration,9514.07,9474.0,Paid,False
+109,2025-11-20,8.0,People,Recruitment,Operations,89410.27,68414.56,Paid,False
+110,2025-12-21,13.0,Utilities,Internet,Administration,11613.71,9823.17,Paid,False
+111,2025-05-21,10.0,Administration,Professional Fees,Human Resources,30927.83,31689.46,Pending,False
+112,2025-04-13,15.0,Occupancy,Rent,Administration,9385.05,9142.77,Paid,False
+113,2025-09-21,14.0,Utilities,Electricity,Finance,24174.31,29721.47,Paid,False
+114,2025-07-21,10.0,People,Salaries,Operations,35164.66,34819.52,Pending,False
+115,2025-07-17,3.0,People,Staff Training,IT,25341.62,18416.82,Paid,False
+116,2025-06-26,1.0,Occupancy,Service Charge,Marketing,32997.35,37259.33,Paid,False
+117,2025-06-20,,Administration,Professional Fees,Finance,19039.86,19039.39,Paid,False
+118,2025-02-03,,Administration,Professional Fees,Marketing,18675.26,15815.48,Paid,False
+119,2025-09-26,14.0,Logistics,Fuel,Finance,25035.2,27403.27,Pending,False
+120,2025-03-14,3.0,People,Recruitment,Administration,14690.71,15042.15,Paid,False
+121,2025-07-07,,Occupancy,Rent,Marketing,9096.64,8214.17,Paid,False
+122,2025-09-15,8.0,People,Salaries,Administration,57254.92,66296.76,Paid,False
+123,2025-08-02,9.0,Marketing,Promotions,Operations,17922.26,17836.11,Paid,False
+124,2025-12-31,9.0,Marketing,Digital Advertising,Operations,14897.83,20040.93,Paid,False
+125,2025-07-11,9.0,Logistics,Delivery,Marketing,36530.16,42221.35,Paid,False
+126,2025-11-08,,Administration,Professional Fees,IT,31826.61,31821.57,Paid,False
+127,2025-06-23,12.0,Marketing,Promotions,Marketing,31019.96,32203.63,Overdue,False
+128,2025-09-14,,Marketing,Print Advertising,IT,61172.06,69273.06,Paid,False
+129,2025-08-27,8.0,Logistics,Warehousing,Marketing,169845.45,168560.62,Paid,False
+130,2025-08-27,10.0,People,Recruitment,Marketing,19559.09,21032.56,Paid,False
+131,2025-10-24,8.0,Logistics,Fuel,Finance,44832.4,51646.19,Paid,False
+132,2025-02-02,7.0,Administration,Software Subscriptions,IT,12072.45,11390.62,Overdue,False
+133,2025-02-20,14.0,Logistics,Warehousing,Finance,11705.4,11685.32,Paid,False
+134,2025-07-27,8.0,Utilities,Water,Operations,33678.37,37136.2,Paid,False
+135,2025-06-06,1.0,Administration,Software Subscriptions,Finance,71542.23,70437.96,Overdue,False
+136,2025-12-04,13.0,Utilities,Water,Human Resources,12876.88,13765.14,Overdue,False
+137,2025-12-05,8.0,Marketing,Digital Advertising,Finance,63911.64,65032.13,Paid,False
+138,2025-04-07,13.0,People,Salaries,Marketing,6373.34,7954.25,Paid,False
+139,2025-12-18,,Administration,Office Supplies,Administration,6704.23,9755.53,Paid,False
+140,2025-04-14,6.0,People,Salaries,Marketing,11373.06,10951.53,Pending,False
+141,2025-12-15,14.0,Logistics,Fuel,IT,20499.63,17748.68,Paid,False
+142,2025-06-02,1.0,Logistics,Fuel,Operations,32804.58,30990.05,Paid,False
+143,2025-09-02,13.0,People,Staff Training,Marketing,58964.61,61283.72,Paid,False
+144,2025-03-18,9.0,Marketing,Print Advertising,Operations,13188.88,17538.85,Paid,False
+145,2025-10-04,2.0,Marketing,Promotions,Marketing,11043.46,12318.15,Paid,False
+146,2025-02-06,8.0,Occupancy,Service Charge,Human Resources,4399.96,4892.57,Paid,False
+147,2025-01-01,12.0,Logistics,Fuel,IT,27984.31,31990.01,Paid,False
+148,2025-10-15,4.0,Administration,Professional Fees,IT,10140.1,10718.26,Pending,False
+149,2025-02-02,9.0,Marketing,Digital Advertising,Marketing,23857.43,18443.37,Paid,False
+150,2025-04-08,,People,Staff Training,Marketing,30133.45,42454.6,Paid,False
+151,2025-05-09,5.0,Logistics,Delivery,Marketing,22380.67,18734.89,Paid,False
+152,2025-10-19,13.0,Utilities,Internet,Administration,54403.9,61297.33,Paid,False
+153,2025-10-07,10.0,Logistics,Warehousing,Finance,28334.7,32438.69,Paid,False
+154,2025-06-13,4.0,Logistics,Delivery,IT,39006.75,31458.72,Paid,False
+155,2025-06-04,4.0,Marketing,Digital Advertising,Marketing,28781.48,27822.26,Paid,False
+156,2025-08-01,2.0,Marketing,Print Advertising,Administration,17236.2,20603.31,Paid,False
+157,2025-01-18,14.0,Occupancy,Rent,Administration,36043.6,41319.21,Paid,False
+158,2025-05-30,9.0,Logistics,Delivery,Marketing,17862.48,20106.51,Overdue,False
+159,2025-11-18,3.0,People,Salaries,Human Resources,62568.65,62759.18,Paid,False
+160,2025-12-31,6.0,Logistics,Fuel,Finance,10795.62,10365.12,Pending,False
+161,2025-12-29,15.0,Logistics,Fuel,Human Resources,33348.33,36402.86,Pending,False
+162,2025-07-16,7.0,Logistics,Fuel,Marketing,11516.56,13431.71,Pending,False
+163,2025-07-26,4.0,Utilities,Electricity,Marketing,11735.08,13416.23,Paid,False
+164,2025-10-25,,Occupancy,Property Maintenance,IT,35888.26,31984.93,Paid,False
+165,2025-03-30,4.0,Occupancy,Service Charge,Finance,32920.03,24123.76,Paid,False
+166,2025-03-19,12.0,Administration,Office Supplies,Administration,29955.23,34382.84,Paid,False
+167,2025-01-27,12.0,Occupancy,Rent,Finance,64864.69,64727.25,Paid,False
+168,2025-03-31,14.0,People,Salaries,IT,22486.58,23503.14,Paid,False
+169,2025-06-02,,People,Salaries,Finance,11734.84,14947.09,Paid,False
+170,2025-11-11,15.0,Logistics,Warehousing,Operations,25973.57,26963.39,Paid,False
+171,2025-05-16,13.0,Marketing,Digital Advertising,Marketing,168737.71,171711.58,Overdue,False
+172,2025-05-17,1.0,Administration,Software Subscriptions,Human Resources,13110.65,13354.68,Paid,False
+173,2025-08-06,14.0,People,Recruitment,IT,5272.21,6048.14,Paid,False
+174,2025-02-02,13.0,Administration,Professional Fees,Operations,46677.93,53793.99,Paid,False
+175,2025-01-12,4.0,People,Staff Training,Operations,11289.34,10590.16,Paid,False
+176,2025-07-05,11.0,Marketing,Digital Advertising,Human Resources,9245.92,11136.0,Paid,False
+177,2025-12-18,4.0,Marketing,Print Advertising,Marketing,4513.12,4495.7,Paid,False
+178,2025-08-01,10.0,Logistics,Warehousing,Finance,36924.5,46065.94,Pending,False
+179,2025-12-18,9.0,Occupancy,Property Maintenance,Administration,29896.95,34173.02,Pending,False
+180,2025-03-23,5.0,Administration,Office Supplies,Operations,30533.51,131430.33000000002,Paid,True
+181,2025-10-14,15.0,Administration,Software Subscriptions,Administration,19719.57,17543.64,Paid,False
+182,2025-10-31,3.0,Marketing,Digital Advertising,IT,53708.85,62502.76,Paid,False
+183,2025-12-14,7.0,Occupancy,Service Charge,IT,6571.63,5569.47,Paid,False
+184,2025-01-13,9.0,Logistics,Warehousing,Human Resources,71642.72,70963.28,Paid,False
+185,2025-06-10,11.0,Occupancy,Property Maintenance,Administration,14197.36,15474.41,Paid,False
+186,2025-03-16,15.0,Utilities,Electricity,Marketing,23025.22,22367.91,Paid,False
+187,2025-08-24,13.0,Logistics,Delivery,Marketing,7891.77,7225.67,Paid,False
+188,2025-11-18,3.0,Utilities,Internet,Marketing,41950.33,42564.02,Paid,False
+189,2025-11-08,12.0,Administration,Office Supplies,Marketing,21560.91,21426.51,Paid,False
+190,2025-03-09,,People,Recruitment,IT,15483.88,17285.04,Pending,False
+191,2025-04-09,4.0,Administration,Software Subscriptions,IT,75689.02,90838.53,Pending,False
+192,2025-07-05,15.0,Marketing,Promotions,Marketing,17804.07,21840.17,Paid,False
+193,2025-08-08,10.0,Logistics,Warehousing,IT,35633.42,43965.83,Paid,False
+194,2025-09-29,5.0,Utilities,Water,Finance,23230.79,23661.23,Paid,False
+195,2025-06-02,,Occupancy,Service Charge,Marketing,21721.62,25289.23,Paid,False
+196,2025-01-19,1.0,People,Staff Training,IT,28930.79,22593.24,Paid,False
+197,2025-02-25,8.0,Marketing,Print Advertising,Marketing,29383.37,28424.53,Paid,False
+198,2025-03-03,12.0,Utilities,Electricity,Marketing,5679.16,5377.75,Paid,False
+199,2025-08-25,8.0,Utilities,Electricity,Marketing,19287.95,22444.28,Paid,False
+200,2025-02-24,11.0,People,Staff Training,Human Resources,6227.82,5965.3,Paid,False
+201,2025-06-08,,Utilities,Water,IT,40272.09,39030.13,Paid,False
+202,2025-12-15,9.0,Administration,Software Subscriptions,IT,25507.82,27423.19,Paid,False
+203,2025-12-26,,Occupancy,Property Maintenance,Finance,23763.51,23718.75,Paid,False
+204,2025-09-12,5.0,Occupancy,Rent,Administration,27870.75,29512.34,Paid,False
+205,2025-04-12,,Logistics,Fuel,IT,20140.51,18874.58,Paid,False
+206,2025-03-30,7.0,People,Recruitment,Marketing,69740.16,63902.24,Overdue,False
+207,2025-03-05,10.0,Administration,Professional Fees,Marketing,7127.86,5798.55,Paid,False
+208,2025-10-03,,Logistics,Delivery,Operations,13058.38,14766.63,Paid,False
+209,2025-06-24,4.0,Utilities,Electricity,Marketing,19932.12,22814.26,Paid,False
+210,2025-07-29,2.0,Administration,Office Supplies,Human Resources,5905.76,7998.41,Overdue,False
+211,2025-04-19,11.0,Administration,Professional Fees,Human Resources,13297.67,18277.6,Paid,False
+212,2025-07-28,2.0,Logistics,Warehousing,IT,5975.01,7896.54,Paid,False
+213,2025-03-13,10.0,Utilities,Water,Administration,5429.21,4685.81,Paid,False
+214,2025-05-12,13.0,Marketing,Promotions,Human Resources,32985.5,26761.43,Paid,False
+215,2025-04-09,6.0,Administration,Software Subscriptions,Human Resources,42511.73,40903.37,Paid,False
+216,2025-05-10,1.0,Utilities,Water,Finance,75413.11,72094.02,Paid,False
+217,2025-08-05,2.0,Occupancy,Property Maintenance,Finance,22693.65,22656.55,Paid,False
+218,2025-02-11,13.0,Utilities,Electricity,Administration,29016.03,35411.14,Paid,False
+219,2025-04-14,5.0,Marketing,Print Advertising,Finance,11764.4,11622.82,Paid,False
+220,2025-01-16,,People,Salaries,Administration,49950.42,46034.13,Paid,False
+221,2025-02-18,,Logistics,Fuel,Administration,9958.5,10253.53,Paid,False
+222,2025-08-29,13.0,Marketing,Print Advertising,IT,19021.61,19539.58,Paid,False
+223,2025-07-01,1.0,Utilities,Electricity,Finance,7709.06,7913.1,Paid,False
+224,2025-05-06,1.0,Utilities,Electricity,Human Resources,158383.41,146683.88,Paid,False
+225,2025-03-11,13.0,People,Staff Training,Operations,42083.3,48177.5,Paid,False
+226,2025-09-06,,Administration,Professional Fees,Finance,45741.81,43651.35,Paid,False
+227,2025-02-04,10.0,Utilities,Electricity,Operations,96403.21,106988.77,Paid,False
+228,2025-12-25,10.0,Marketing,Promotions,Administration,20510.34,25826.64,Paid,False
+229,2025-06-28,,People,Recruitment,Marketing,41610.6,38521.17,Pending,False
+230,2025-01-02,,Occupancy,Rent,IT,81796.67,75829.93,Paid,False
+231,2025-10-23,,Utilities,Water,Marketing,67519.32,63403.74,Paid,False
+232,2025-05-27,7.0,Logistics,Fuel,Finance,78785.26,93433.55,Paid,False
+233,2025-09-16,4.0,Occupancy,Service Charge,Marketing,18904.89,16849.87,Paid,False
+234,2025-07-31,11.0,Occupancy,Rent,Marketing,13992.4,10703.32,Pending,False
+235,2025-10-25,13.0,Logistics,Delivery,IT,4953.34,3896.84,Paid,False
+236,2025-01-21,10.0,Administration,Professional Fees,Operations,49863.3,53314.49,Paid,False
+237,2025-06-24,15.0,People,Salaries,IT,20239.55,22570.76,Paid,False
+238,2025-12-24,11.0,Utilities,Electricity,Finance,20892.28,19146.0,Paid,False
+239,2025-07-23,13.0,Occupancy,Property Maintenance,Marketing,8193.15,7767.8,Overdue,False
+240,2025-01-30,1.0,Marketing,Print Advertising,IT,76803.05,72384.93,Paid,False
+241,2025-03-14,1.0,People,Recruitment,Marketing,34085.4,28246.09,Paid,False
+242,2025-09-09,10.0,Logistics,Fuel,Human Resources,17219.07,19079.23,Paid,False
+243,2025-06-19,9.0,Marketing,Promotions,Human Resources,196278.34,182413.4,Paid,False
+244,2025-04-29,8.0,Marketing,Print Advertising,Operations,20383.86,21371.21,Pending,False
+245,2025-07-30,,Marketing,Print Advertising,Operations,12823.94,12455.63,Paid,False
+246,2025-04-15,14.0,People,Recruitment,Finance,21851.81,27107.51,Paid,False
+247,2025-04-07,6.0,Utilities,Internet,Operations,46700.83,48907.72,Paid,False
+248,2025-10-10,1.0,People,Salaries,Finance,136961.19,138852.12,Paid,False
+249,2025-12-25,9.0,Marketing,Digital Advertising,Finance,7963.14,8562.6,Paid,False
+250,2025-06-23,6.0,Occupancy,Service Charge,Marketing,49439.26,56964.16,Paid,False
+251,2025-12-23,12.0,Administration,Professional Fees,Marketing,5779.2,7457.12,Paid,False
+252,2025-08-15,11.0,Utilities,Electricity,Finance,30838.29,32798.25,Paid,False
+253,2025-04-21,,Utilities,Internet,Human Resources,10110.28,11568.46,Paid,False
+254,2025-04-15,,Administration,Software Subscriptions,Operations,10285.27,9632.55,Paid,False
+255,2025-08-31,,Administration,Office Supplies,Human Resources,10309.48,13281.43,Paid,False
+256,2025-08-15,11.0,Administration,Professional Fees,Administration,147536.08,149616.33,Paid,False
+257,2025-09-12,,People,Staff Training,Operations,22123.81,21497.31,Paid,False
+258,2025-08-24,6.0,Marketing,Digital Advertising,Administration,50653.76,50803.47,Paid,False
+259,2025-04-02,5.0,People,Staff Training,Finance,6301.56,7351.84,Pending,False
+260,2025-03-10,8.0,Occupancy,Rent,Finance,17291.65,15532.46,Paid,False
+261,2025-03-14,1.0,Utilities,Internet,Administration,31357.65,39417.73,Paid,False
+262,2025-05-23,4.0,Marketing,Promotions,Marketing,12311.91,10902.64,Paid,False
+263,2025-07-18,2.0,Occupancy,Service Charge,Administration,43741.34,55869.63,Paid,False
+264,2025-09-18,13.0,Utilities,Internet,Marketing,6128.24,3650.75,Paid,False
+265,2025-09-13,12.0,Utilities,Internet,IT,4032.62,4822.48,Paid,False
+266,2025-04-14,4.0,Logistics,,Operations,5286.69,6404.03,Paid,False
+267,2025-02-06,13.0,Marketing,Digital Advertising,Marketing,21282.37,34112.3,Paid,False
+268,2025-12-07,13.0,Administration,Software Subscriptions,IT,8576.4,8075.9,Pending,False
+269,2025-07-13,3.0,Utilities,Electricity,Operations,72409.32,83450.15,Paid,False
+270,2025-05-07,,People,Recruitment,IT,27010.46,38011.19,Paid,False
+271,2025-03-10,,Marketing,Digital Advertising,Administration,118203.8,118036.51,Paid,False
+272,2025-02-24,,Utilities,Internet,Operations,22199.79,26253.01,Paid,False
+273,2025-07-11,8.0,People,Staff Training,IT,23681.64,25129.05,Paid,False
+274,2025-10-09,4.0,Administration,Software Subscriptions,Human Resources,65203.83,73727.52,Paid,False
+275,2025-08-02,5.0,People,Recruitment,Marketing,7207.7,10506.09,Paid,False
+276,2025-11-20,15.0,Administration,Software Subscriptions,Operations,14674.39,21906.89,Pending,False
+277,2025-05-03,9.0,Logistics,Fuel,Marketing,102350.77,103368.08,Paid,False
+278,2025-09-01,13.0,Utilities,Water,Administration,9370.63,10169.53,Paid,False
+279,2025-12-01,14.0,Occupancy,Rent,Human Resources,42750.65,49496.22,Paid,False
+280,2025-09-05,,Logistics,Warehousing,Marketing,38090.89,26000.5,Paid,False
+281,2025-03-12,10.0,Utilities,Internet,Marketing,55941.32,63308.45,Paid,False
+282,2025-01-16,4.0,Marketing,Digital Advertising,Marketing,21802.92,23489.77,Paid,False
+283,2025-01-01,10.0,Occupancy,Service Charge,Human Resources,33843.14,44047.53,Paid,False
+284,2025-04-05,5.0,Utilities,Electricity,Marketing,54742.56,69554.55,Paid,False
+285,2025-10-19,13.0,Marketing,Digital Advertising,Administration,18223.97,14348.2,Pending,False
+286,2025-12-14,9.0,Marketing,Promotions,Marketing,22176.32,30837.03,Paid,False
+287,2025-06-17,3.0,Occupancy,Rent,IT,43246.18,38784.66,Paid,False
+288,2025-06-30,5.0,Utilities,Internet,Marketing,44579.73,33676.31,Paid,False
+289,2025-01-07,15.0,Administration,Software Subscriptions,Operations,19012.2,27863.49,Paid,False
+290,2025-01-29,,People,Staff Training,IT,19813.59,25172.59,Paid,False
+291,2025-04-27,13.0,People,Staff Training,Marketing,30029.66,25536.6,Paid,False
+292,2025-01-03,14.0,Administration,Software Subscriptions,Operations,10609.81,12415.09,Paid,False
+293,2025-06-16,11.0,Occupancy,Property Maintenance,IT,28486.85,120770.05500000001,Paid,True
+294,2025-03-17,1.0,People,Recruitment,Finance,24568.21,26497.05,Pending,False
+295,2025-11-05,7.0,Utilities,Internet,Operations,22441.37,25316.5,Paid,False
+296,2025-09-04,9.0,Marketing,Promotions,Operations,44851.65,47661.2,Paid,False
+297,2025-02-14,11.0,people,Salaries,Marketing,39348.35,51888.38,Paid,False
+298,2025-06-28,12.0,Occupancy,Property Maintenance,Finance,46743.99,50718.85,Paid,False
+299,2025-09-30,14.0,Logistics,Warehousing,Human Resources,36524.64,35633.21,Paid,False
+300,2025-01-11,11.0,Marketing,Print Advertising,Human Resources,25764.27,35640.38,Paid,False
+301,2025-02-01,12.0,Logistics,Fuel,Marketing,88368.05,94679.38,Paid,False
+302,2025-11-19,7.0,People,Staff Training,IT,22961.92,27858.36,Overdue,False
+303,2025-07-23,1.0,People,Staff Training,Finance,39283.16,53738.99,Overdue,False
+304,2025-06-21,7.0,Marketing,Print Advertising,Administration,43956.86,53640.95,Paid,False
+305,2025-11-18,14.0,People,Salaries,Human Resources,32714.72,24106.12,Paid,False
+306,2025-01-15,7.0,Logistics,Fuel,IT,101766.61,80071.99,Pending,False
+307,2025-07-31,13.0,Utilities,Electricity,Human Resources,19955.0,25887.73,Paid,False
+308,2025-01-03,1.0,Administration,Software Subscriptions,IT,52127.65,61991.9,Paid,False
+309,2025-02-10,4.0,Marketing,Print Advertising,Marketing,28121.28,25873.88,Paid,False
+310,2025-11-30,3.0,People,Staff Training,IT,29360.77,32329.36,Paid,False
+311,2025-01-10,4.0,Logistics,Fuel,Human Resources,20258.09,19022.02,Paid,False
+312,2025-09-20,11.0,Marketing,Print Advertising,Marketing,16868.25,14110.71,Paid,False
+313,2025-04-30,1.0,Logistics,Fuel,Finance,12269.97,9818.77,Pending,False
+314,2025-08-11,3.0,Administration,,IT,36063.56,36397.19,Paid,False
+315,2025-05-30,10.0,Logistics,Delivery,Marketing,29632.1,19171.46,Paid,False
+316,2025-06-23,9.0,Occupancy,Service Charge,Administration,95951.36,65229.75,Paid,False
+317,2025-02-17,4.0,Logistics,Warehousing,Marketing,330098.73,330449.47,Paid,False
+318,2025-03-26,2.0,Logistics,Warehousing,Administration,24434.49,22521.5,Paid,False
+319,2025-07-04,15.0,People,Staff Training,Operations,15273.94,16537.5,Paid,False
+320,2025-05-22,14.0,People,Recruitment,IT,10950.36,12063.73,Paid,False
+321,2025-08-05,5.0,Utilities,Electricity,Marketing,11806.77,15076.94,Paid,False
+322,2025-10-30,10.0,Occupancy,Property Maintenance,Marketing,9194.87,10194.34,Paid,False
+323,2025-10-28,2.0,Occupancy,Property Maintenance,Finance,13480.54,15165.28,Paid,False
+324,2025-05-07,14.0,Logistics,Warehousing,Finance,10208.95,12071.45,Paid,False
+325,2025-10-03,8.0,Occupancy,Service Charge,Human Resources,138730.99,181361.03,Pending,False
+326,2025-02-13,11.0,Utilities,Internet,Administration,47767.3,45166.37,Paid,False
+327,2025-02-23,13.0,Logistics,Warehousing,Operations,16222.53,13807.98,Pending,False
+328,2025-04-30,3.0,Utilities,Internet,IT,50091.81,47869.0,Pending,False
+329,2025-05-09,15.0,Logistics,Fuel,Administration,22345.36,21120.66,Paid,False
+330,2025-07-19,4.0,Administration,Software Subscriptions,IT,43499.56,56718.08,Paid,False
+331,2025-05-14,2.0,Occupancy,Property Maintenance,Operations,32205.31,48319.19,Paid,False
+332,2025-06-18,,People,Recruitment,Administration,32825.52,46560.84,Paid,False
+333,2025-05-22,8.0,Utilities,Electricity,Administration,17321.86,16853.45,Paid,False
+334,2025-05-18,4.0,Occupancy,Service Charge,Operations,129255.71,147356.73,Paid,False
+335,2025-08-12,6.0,Administration,Professional Fees,Operations,12321.38,15491.58,Paid,False
+336,2025-06-07,1.0,Logistics,Delivery,Administration,107502.48,107590.1,Paid,False
+337,2025-07-26,11.0,Utilities,Electricity,Operations,67602.35,72676.5,Paid,False
+338,2025-09-04,9.0,Utilities,Electricity,Human Resources,7541.99,6161.25,Pending,False
+339,2025-06-22,13.0,Utilities,Water,Marketing,23344.47,18246.7,Paid,False
+340,2025-12-10,,People,Salaries,IT,171907.54,145753.74,Paid,False
+341,2025-05-12,9.0,Logistics,Warehousing,Administration,12793.2,12031.33,Paid,False
+342,2025-07-24,5.0,People,Salaries,Finance,292273.54,281016.62,Pending,False
+343,2025-01-28,7.0,Occupancy,Property Maintenance,Marketing,29224.3,25545.17,Paid,False
+344,2025-11-02,13.0,Marketing,Print Advertising,Finance,21643.38,23954.73,Paid,False
+345,2025-04-07,2.0,Logistics,Warehousing,Finance,30117.43,37065.69,Pending,False
+346,2025-03-31,14.0,People,Staff Training,Administration,9141.15,10456.73,Paid,False
+347,2025-12-09,15.0,Utilities,Water,Human Resources,21570.91,20372.82,Paid,False
+348,2025-12-23,1.0,Administration,Office Supplies,Marketing,31334.35,35436.04,Paid,False
+349,2025-06-13,,Utilities,Internet,IT,15088.58,17757.9,Paid,False
+350,2025-09-11,11.0,People,Salaries,Marketing,11664.73,13042.47,Paid,False
+351,2025-04-09,,Utilities,Internet,Human Resources,29278.53,33047.89,Paid,False
+352,2025-07-02,10.0,Administration,Software Subscriptions,Administration,40272.11,42478.68,Paid,False
+353,2025-01-06,15.0,Utilities,Water,Human Resources,82679.93,72168.51,Paid,False
+354,2025-10-25,13.0,People,Staff Training,Marketing,50341.59,39271.08,Paid,False
+355,2025-07-03,13.0,Occupancy,Rent,Marketing,17054.12,19061.93,Paid,False
+356,2025-01-12,3.0,Marketing,Promotions,IT,44074.64,45758.95,Paid,False
+357,2025-11-29,,Utilities,Internet,Human Resources,35325.76,46980.56,Paid,False
+358,2025-09-25,4.0,Occupancy,Property Maintenance,Marketing,11863.23,11439.22,Paid,False
+359,2025-07-26,,Utilities,Electricity,IT,21289.26,21432.21,Paid,False
+360,2025-12-01,11.0,Administration,Professional Fees,Operations,19901.25,21313.92,Paid,False
+361,2025-04-14,9.0,Marketing,Print Advertising,Marketing,82829.71,63862.14,Paid,False
+362,2025-11-04,14.0,Utilities,Electricity,IT,20662.34,24551.59,Overdue,False
+363,2025-03-08,8.0,Utilities,Electricity,Administration,57863.95,43195.89,Pending,False
+364,2025-11-23,,People,Recruitment,Human Resources,7977.9,8656.92,Paid,False
+365,2025-02-22,11.0,Administration,Professional Fees,Administration,35605.74,27550.33,Paid,False
+366,2025-04-22,11.0,Administration,Office Supplies,Administration,76613.82,92063.36,Paid,False
+367,2025-10-04,,Occupancy,Property Maintenance,Administration,42405.77,24886.23,Paid,False
+368,2025-11-27,10.0,Occupancy,Service Charge,Marketing,67054.01,91169.87,Paid,False
+369,2025-03-04,,Occupancy,Property Maintenance,Human Resources,11028.47,9248.04,Paid,False
+370,2025-09-23,,Administration,Office Supplies,Operations,6638.71,5894.17,Paid,False
+371,2025-01-08,2.0,Utilities,Water,Administration,14297.26,14133.22,Paid,False
+372,2025-11-10,14.0,Logistics,Delivery,Finance,7227.04,7925.07,Paid,False
+373,2025-07-01,,People,Recruitment,Human Resources,20876.03,19522.73,Paid,False
+374,2025-06-17,,Marketing,Print Advertising,Human Resources,66628.63,101380.4,Paid,False
+375,2025-12-01,14.0,People,Staff Training,Marketing,37792.01,40687.85,Paid,False
+376,2025-04-05,,Utilities,Internet,Human Resources,4345.02,5408.35,Paid,False
+377,2025-07-07,,Occupancy,Service Charge,Operations,9450.61,10525.01,Paid,False
+378,2025-12-22,12.0,People,Salaries,Administration,77869.06,65756.42,Paid,False
+379,2025-10-16,7.0,Administration,Professional Fees,Marketing,23643.53,26213.46,Paid,False
+380,2025-10-26,10.0,Marketing,Promotions,Operations,45239.34,33872.77,Paid,False
+381,2025-11-29,,Logistics,Delivery,Human Resources,24531.51,24968.31,Paid,False
+382,2025-04-20,7.0,Marketing,Digital Advertising,Marketing,16424.49,23025.11,Overdue,False
+383,2025-08-20,10.0,Utilities,Internet,Administration,24006.22,30971.7,Paid,False
+384,2025-05-20,2.0,Administration,Software Subscriptions,IT,26642.78,21213.43,Paid,False
+385,2025-06-11,,Logistics,Warehousing,Human Resources,49189.3,42992.07,Paid,False
+386,2025-08-18,,Occupancy,Property Maintenance,Finance,28676.65,38227.9,Paid,False
+387,2025-04-23,,Logistics,Delivery,IT,50536.48,51024.67,Paid,False
+388,2025-11-30,9.0,Marketing,Promotions,IT,25323.9,26714.44,Overdue,False
+389,2025-06-01,1.0,People,Recruitment,Operations,15883.58,17999.1,Paid,False
+390,2025-07-11,14.0,Administration,Software Subscriptions,Administration,8687.61,10065.87,Paid,False
+391,2025-01-28,2.0,Utilities,Internet,Marketing,84327.58,106231.77,Paid,False
+392,2025-10-22,10.0,Occupancy,Rent,Operations,29824.05,25565.09,Paid,False
+393,2025-03-24,5.0,Occupancy,Service Charge,Marketing,12979.86,12933.14,Paid,False
+394,2025-11-04,,Occupancy,Rent,Finance,63047.28,63378.6,Paid,False
+395,2025-06-15,,Marketing,Digital Advertising,Marketing,13497.75,15719.8,Paid,False
+396,2025-11-17,4.0,Logistics,Fuel,Administration,29500.71,31023.66,Paid,False
+397,2025-09-25,8.0,Administration,Professional Fees,IT,20707.31,21699.76,Paid,False
+398,2025-12-25,14.0,Logistics,Warehousing,Administration,23719.06,29662.26,Paid,False
+399,2025-11-19,6.0,Administration,Office Supplies,Marketing,24613.23,29346.2,Overdue,False
+400,2025-07-24,,Administration,Office Supplies,Marketing,79278.48,71940.03,Paid,False
+401,2025-04-05,8.0,Marketing,Promotions,Human Resources,69469.95,85851.35,Paid,False
+402,2025-04-04,14.0,Occupancy,Property Maintenance,Human Resources,29096.8,33798.7,Paid,False
+403,2025-04-16,,People,Staff Training,Marketing,14889.85,19981.08,Paid,False
+404,2025-06-10,13.0,People,Staff Training,Operations,12974.81,12803.5,Paid,False
+405,2025-05-15,1.0,Administration,Software Subscriptions,IT,31882.27,30812.01,Pending,False
+406,2025-06-29,,Administration,Software Subscriptions,Operations,3433.28,3723.09,Paid,False
+407,2025-05-26,1.0,Logistics,Fuel,Finance,13108.31,16284.59,Paid,False
+408,2025-07-05,,Occupancy,Service Charge,Operations,22866.17,24907.29,Paid,False
+409,2025-01-07,13.0,Administration,Office Supplies,Administration,8273.28,12652.34,Paid,False
+410,2025-01-31,13.0,Administration,Professional Fees,Operations,56252.23,47511.8,Paid,False
+411,2025-04-06,1.0,Occupancy,Service Charge,Finance,32779.49,47646.72,Overdue,False
+412,2025-03-10,13.0,People,Recruitment,Finance,66796.3,61125.68,Paid,False
+413,2025-03-03,15.0,Occupancy,Property Maintenance,Finance,37119.11,30479.03,Paid,False
+414,2025-03-13,12.0,Marketing,Digital Advertising,Finance,36463.73,35776.46,Paid,False
+415,2025-04-22,,Utilities,Electricity,IT,157811.02,213130.02,Paid,False
+416,2025-12-23,3.0,Occupancy,Service Charge,Finance,46827.54,44452.94,Paid,False
+417,2025-06-10,3.0,People,Recruitment,Human Resources,141867.78,151255.83,Paid,False
+418,2025-06-13,5.0,People,Salaries,Administration,40395.24,43418.58,Overdue,False
+419,2025-09-13,14.0,Occupancy,Rent,Operations,113769.05,118870.88,Paid,False
+420,2025-06-04,3.0,Utilities,Electricity,IT,13433.75,14457.52,Paid,False
+421,2025-04-03,13.0,Utilities,Electricity,Finance,4083.98,4128.34,Paid,False
+422,2025-09-13,15.0,Utilities,Electricity,Finance,44491.64,46411.53,Paid,False
+423,2025-08-15,,Administration,Software Subscriptions,IT,60382.5,79717.98,Paid,False
+424,2025-12-31,,Occupancy,Property Maintenance,Operations,24611.57,29523.75,Paid,False
+425,2025-06-21,14.0,Logistics,Fuel,Human Resources,10687.22,14513.94,Overdue,False
+426,2025-04-03,6.0,Marketing,Print Advertising,Operations,23465.75,19535.85,Paid,False
+427,2025-06-17,8.0,Logistics,Warehousing,Finance,31960.2,29305.16,Paid,False
+428,2025-09-21,8.0,Marketing,Digital Advertising,Administration,10802.81,13278.11,Paid,False
+429,2025-03-15,11.0,Administration,Professional Fees,Human Resources,6709.31,7260.17,Paid,False
+430,2025-02-04,13.0,Logistics,Warehousing,Operations,15824.11,11480.08,Paid,False
+431,2025-10-29,12.0,Occupancy,Service Charge,Marketing,8231.92,8482.52,Paid,False
+432,2025-09-13,4.0,Logistics,Warehousing,Operations,153167.58,179201.03,Paid,False
+433,2025-04-30,12.0,Logistics,Warehousing,Marketing,19653.87,19223.43,Paid,False
+434,2025-09-11,9.0,Occupancy,Rent,Human Resources,27012.13,18570.18,Paid,False
+435,2025-11-03,9.0,Marketing,Digital Advertising,Operations,45449.78,42617.6,Paid,False
+436,2025-10-11,10.0,People,Staff Training,IT,27399.56,33915.74,Paid,False
+437,2025-05-22,10.0,Administration,Professional Fees,IT,46491.34,63159.69,Paid,False
+438,2025-02-11,10.0,Administration,Software Subscriptions,Marketing,12477.04,16316.73,Paid,False
+439,2025-11-26,3.0,Marketing,Print Advertising,Human Resources,13665.91,8511.59,Paid,False
+440,2025-05-15,4.0,Logistics,Warehousing,IT,13082.03,13120.09,Paid,False
+441,2025-10-25,7.0,Logistics,Delivery,Administration,49786.29,56139.12,Pending,False
+442,2025-08-30,,Occupancy,Property Maintenance,Administration,26595.61,22080.4,Paid,False
+443,2025-11-15,2.0,Marketing,Print Advertising,Finance,71108.82,75816.63,Paid,False
+444,2025-01-06,15.0,Logistics,Fuel,Finance,151933.27,160059.87,Paid,False
+445,2025-04-06,3.0,Logistics,Fuel,Marketing,21819.75,21969.92,Pending,False
+446,2025-10-07,6.0,Logistics,Fuel,Administration,106545.1,117101.81,Paid,False
+447,2025-10-04,5.0,Occupancy,Service Charge,Marketing,12766.24,9464.96,Paid,False
+448,2025-08-25,12.0,Utilities,Internet,Human Resources,66345.48,73310.1,Paid,False
+449,2025-10-08,8.0,Utilities,Electricity,Administration,20008.97,20941.37,Paid,False
+450,2025-12-29,6.0,Logistics,Delivery,Operations,18172.68,16127.08,Paid,False
+451,2025-05-22,2.0,Occupancy,Rent,Marketing,34422.97,40030.6,Overdue,False
+452,2025-08-02,13.0,Occupancy,Property Maintenance,Administration,68247.03,78797.56,Paid,False
+453,2025-03-06,8.0,Utilities,Electricity,IT,8043.27,9628.08,Paid,False
+454,2025-07-13,11.0,Occupancy,Property Maintenance,IT,68609.31,85416.95,Paid,False
+455,2025-02-15,4.0,Marketing,Promotions,Administration,20284.34,12808.24,Paid,False
+456,2025-09-18,12.0,Occupancy,Service Charge,Human Resources,13162.3,13011.04,Paid,False
+457,2025-10-17,,Administration,Software Subscriptions,Administration,25491.35,25807.57,Paid,False
+458,2025-06-02,7.0,Occupancy,Service Charge,IT,111913.15,116053.85,Paid,False
+459,2025-02-21,2.0,Utilities,Water,Operations,13729.06,13764.97,Paid,False
+460,2025-02-10,1.0,Marketing,Print Advertising,Finance,8222.66,8294.75,Paid,False
+461,2025-10-14,4.0,People,Recruitment,Marketing,18907.78,23272.69,Paid,False
+462,2025-08-15,11.0,People,Salaries,Human Resources,94938.56,92171.74,Paid,False
+463,2025-04-19,5.0,Marketing,Promotions,Operations,24179.92,25595.0,Pending,False
+464,2025-02-13,4.0,Utilities,Internet,Finance,14306.93,11289.92,Paid,False
+465,2025-04-10,13.0,Logistics,Warehousing,IT,51941.27,55729.69,Pending,False
+466,2025-12-16,10.0,Marketing,Print Advertising,Administration,8168.34,7470.25,Paid,False
+467,2025-05-12,13.0,Marketing,Digital Advertising,IT,28960.24,24863.67,Paid,False
+468,2025-12-26,1.0,Administration,Professional Fees,Human Resources,16218.15,13629.61,Paid,False
+469,2025-01-05,5.0,Occupancy,Rent,Human Resources,27968.34,31434.56,Paid,False
+470,2025-06-15,13.0,Administration,Software Subscriptions,Human Resources,17682.17,18398.5,Paid,False
+471,2025-04-01,6.0,Utilities,Electricity,Finance,8142.14,4523.08,Paid,False
+472,2025-01-06,5.0,People,Recruitment,Administration,25781.94,27133.25,Paid,False
+473,2025-11-10,15.0,Logistics,Delivery,Finance,31992.4,37521.29,Paid,False
+474,2025-04-15,6.0,Administration,Professional Fees,Operations,6862.36,7756.66,Paid,False
+475,2025-08-31,9.0,Occupancy,Property Maintenance,IT,41298.83,42945.48,Paid,False
+476,2025-01-13,11.0,People,Staff Training,Marketing,7587.16,7483.73,Overdue,False
+477,2025-10-08,9.0,Logistics,Fuel,Finance,5465.87,3469.25,Paid,False
+478,2025-11-25,,Utilities,Water,Administration,25602.85,36128.81,Overdue,False
+479,2025-08-15,,Utilities,Internet,IT,35276.29,42279.28,Paid,False
+480,2025-02-19,15.0,Occupancy,Rent,Finance,20480.72,17162.48,Pending,False
+481,2025-05-14,5.0,People,Recruitment,Operations,36567.83,38484.83,Paid,False
+482,2025-06-19,2.0,Administration,Office Supplies,Human Resources,23215.36,22835.39,Paid,False
+483,2025-01-01,11.0,Logistics,Warehousing,Marketing,9830.72,12568.88,Paid,False
+484,2025-06-06,4.0,Logistics,Warehousing,Marketing,45842.33,45760.61,Paid,False
+485,2025-02-22,6.0,Logistics,Fuel,Finance,21627.28,24290.01,Paid,False
+486,2025-12-21,15.0,Marketing,Digital Advertising,Human Resources,21363.65,18316.69,Paid,False
+487,2025-10-17,10.0,Logistics,Delivery,Human Resources,53501.85,39369.91,Paid,False
+488,2025-03-05,10.0,Administration,Professional Fees,IT,18538.22,22509.88,Paid,False
+489,2025-05-31,,Logistics,Warehousing,Administration,7005.8,6790.44,Paid,False
+490,2025-03-11,4.0,Utilities,Electricity,Finance,7443.64,9842.62,Paid,False
+491,2025-01-23,8.0,Logistics,Warehousing,Operations,143029.0,136781.29,Overdue,False
+492,2025-03-27,15.0,Occupancy,Rent,Human Resources,12119.58,14127.65,Paid,False
+493,2025-05-29,4.0,People,Salaries,Human Resources,19040.87,21264.28,Paid,False
+494,2025-01-02,15.0,Utilities,Water,Operations,6422.52,5942.67,Paid,False
+495,2025-05-10,9.0,Occupancy,Service Charge,Administration,19362.46,14493.26,Paid,False
+496,2025-01-08,,Logistics,Delivery,Finance,28577.53,25467.56,Paid,False
+497,2025-05-30,13.0,Logistics,Warehousing,Administration,16174.11,22652.74,Paid,False
+498,2025-09-10,2.0,People,Recruitment,IT,10072.96,11809.06,Paid,False
+499,2025-04-10,2.0,Administration,Software Subscriptions,Operations,13040.98,15170.36,Paid,False
+500,2025-02-16,5.0,Logistics,Warehousing,Operations,80359.67,77518.42,Paid,False
+501,2025-09-09,,Logistics,Delivery,Marketing,69225.41,44399.35,Paid,False
+502,2025-03-21,2.0,Occupancy,Service Charge,IT,17926.34,18000.62,Paid,False
+503,2025-03-24,8.0,Logistics,Warehousing,Marketing,29305.82,26313.92,Overdue,False
+504,2025-11-24,4.0,Administration,Professional Fees,Marketing,38420.37,42966.18,Paid,False
+505,2025-05-18,,Utilities,Electricity,Marketing,110996.64,123756.24,Paid,False
+506,2025-10-23,,Occupancy,Service Charge,Finance,18849.23,25131.25,Paid,False
+507,2025-01-17,14.0,Marketing,Promotions,Administration,5763.32,4382.71,Paid,False
+508,2025-05-04,4.0,Utilities,Electricity,Marketing,41937.04,45537.22,Paid,False
+509,2025-11-24,6.0,Occupancy,Rent,Marketing,24963.81,28535.79,Paid,False
+510,2025-01-23,3.0,Marketing,Promotions,IT,11462.45,13133.45,Paid,False
+511,2025-10-12,10.0,Occupancy,Service Charge,Human Resources,19145.95,21448.06,Paid,False
+512,2025-01-23,15.0,Administration,Software Subscriptions,Finance,7537.3,8228.41,Paid,False
+513,2025-05-19,2.0,Utilities,Electricity,Operations,4342.65,4632.07,Paid,False
+514,2025-11-17,3.0,Marketing,Print Advertising,Operations,15655.81,15729.83,Paid,False
+515,2025-02-11,5.0,Marketing,Print Advertising,Finance,31903.01,40440.52,Paid,False
+516,2025-05-17,1.0,Utilities,Water,Administration,41928.84,39118.7,Overdue,False
+517,2025-08-18,2.0,Administration,Office Supplies,Finance,42782.67,41601.5,Paid,False
+518,2025-04-23,,Occupancy,Rent,Human Resources,14694.15,17213.27,Paid,False
+519,2025-05-31,12.0,People,Salaries,IT,68059.44,67748.33,Paid,False
+520,2025-12-04,8.0,People,Recruitment,Operations,7858.29,7578.11,Overdue,False
+521,2025-05-07,13.0,People,Recruitment,Marketing,18022.59,22340.31,Paid,False
+522,2025-07-24,,Logistics,Warehousing,IT,48419.39,50745.46,Pending,False
+523,2025-01-02,6.0,Logistics,Warehousing,IT,36897.42,53957.56,Pending,False
+524,2025-03-31,3.0,Administration,Professional Fees,IT,27330.02,24419.39,Paid,False
+525,2025-07-02,7.0,Utilities,Internet,Human Resources,29453.11,31609.95,Paid,False
+526,2025-07-13,2.0,People,Staff Training,Operations,33909.88,18894.66,Paid,False
+527,2025-09-02,6.0,Logistics,Fuel,Administration,24254.84,27251.78,Paid,False
+528,2025-02-24,8.0,Utilities,Water,IT,67143.93,58235.01,Overdue,False
+529,2025-10-23,8.0,Occupancy,Service Charge,IT,34041.53,34236.33,Paid,False
+530,2025-10-08,10.0,Occupancy,Service Charge,Marketing,28915.36,27963.61,Paid,False
+531,2025-12-04,7.0,Logistics,Delivery,Operations,2994.41,2331.83,Paid,False
+532,2025-03-03,,Utilities,Water,Operations,50934.36,56413.78,Paid,False
+533,2025-02-21,,Administration,Office Supplies,IT,15828.37,15992.12,Paid,False
+534,2025-12-20,,Marketing,Print Advertising,Marketing,32091.36,32876.51,Pending,False
+535,2025-08-25,12.0,Logistics,Warehousing,IT,70749.75,45213.45,Paid,False
+536,2025-10-07,,Administration,Office Supplies,Marketing,7276.46,8992.64,Paid,False
+537,2025-07-01,,Marketing,Print Advertising,Finance,10958.35,11641.82,Paid,False
+538,2025-06-07,8.0,Utilities,Internet,Marketing,12164.92,15473.8,Paid,False
+539,2025-12-05,2.0,Marketing,Digital Advertising,Operations,53829.17,28200.97,Paid,False
+540,2025-08-02,2.0,Logistics,Delivery,Human Resources,36009.38,39974.78,Paid,False
+541,2025-06-29,12.0,Administration,Office Supplies,IT,34335.34,34902.22,Paid,False
+542,2025-06-12,11.0,Administration,Office Supplies,Operations,55005.82,62262.8,Paid,False
+543,2025-12-28,9.0,People,Recruitment,Marketing,4214.04,5335.64,Paid,False
+544,2025-11-11,4.0,Logistics,Warehousing,IT,36457.95,43930.47,Paid,False
+545,2025-10-11,1.0,Marketing,Digital Advertising,Human Resources,30611.65,32018.15,Paid,False
+546,2025-06-01,9.0,Utilities,Water,Marketing,50444.8,61112.21,Paid,False
+547,2025-05-17,10.0,Logistics,Fuel,Administration,6824.09,6165.24,Paid,False
+548,2025-04-24,2.0,Marketing,Digital Advertising,Administration,16897.66,19208.53,Paid,False
+549,2025-02-14,,Administration,Software Subscriptions,Operations,13452.62,14692.18,Paid,False
+550,2025-03-14,7.0,Utilities,Electricity,IT,41937.32,58110.14,Paid,False
+551,2025-02-28,12.0,Administration,Software Subscriptions,Human Resources,9716.88,10504.55,Paid,False
+552,2025-12-14,6.0,Utilities,Internet,Administration,8549.28,7928.45,Paid,False
+553,2025-12-07,,Marketing,Digital Advertising,Human Resources,24989.2,23650.85,Paid,False
+554,2025-01-22,10.0,Occupancy,Property Maintenance,Administration,11608.02,12251.17,Paid,False
+555,2025-04-18,10.0,People,Staff Training,Human Resources,14865.49,11256.31,Paid,False
+556,2025-05-24,,Administration,Professional Fees,Administration,17446.31,20940.27,Paid,False
+557,2025-09-01,12.0,Logistics,Delivery,IT,46330.23,60827.98,Pending,False
+558,2025-09-29,11.0,Administration,Office Supplies,Human Resources,5541.9,3600.89,Paid,False
+559,2025-04-09,7.0,Marketing,Promotions,Administration,33171.3,33763.64,Paid,False
+560,2025-02-23,6.0,Utilities,Electricity,Administration,47495.77,63288.39,Paid,False
+561,2025-03-07,12.0,Administration,Professional Fees,Administration,20467.07,22441.24,Paid,False
+562,2025-03-28,4.0,Marketing,Digital Advertising,Administration,25060.03,26154.05,Paid,False
+563,2025-03-12,1.0,Administration,Software Subscriptions,IT,18578.62,20239.66,Paid,False
+564,2025-07-14,,Utilities,Electricity,Human Resources,24386.54,26231.34,Paid,False
+565,2025-08-27,15.0,Utilities,Electricity,Finance,26122.05,23058.52,Paid,False
+566,2025-04-07,13.0,Utilities,Water,Finance,22140.13,25389.26,Paid,False
+567,2025-09-08,13.0,People,Salaries,Finance,11007.95,11298.19,Pending,False
+568,2025-10-01,1.0,Occupancy,Service Charge,Operations,27577.66,27753.44,Paid,False
+569,2025-04-04,4.0,Marketing,Print Advertising,Administration,37003.33,40686.61,Paid,False
+570,2025-10-25,,Marketing,Digital Advertising,Administration,40568.61,42615.2,Paid,False
+571,2025-08-19,13.0,Utilities,Internet,Finance,129837.37,171165.69,Paid,False
+572,2025-10-07,,Marketing,Promotions,Finance,10761.03,10392.72,Overdue,False
+573,2025-09-02,7.0,People,Salaries,Administration,20849.83,24025.64,Paid,False
+574,2025-09-05,14.0,Marketing,Digital Advertising,Administration,14982.66,15595.01,Overdue,False
+575,2025-09-09,15.0,Logistics,Delivery,Marketing,23095.62,21469.58,Paid,False
+576,2025-05-06,14.0,Utilities,Internet,Administration,52589.19,40384.43,Overdue,False
+577,2025-05-09,12.0,People,Staff Training,IT,18485.76,18211.28,Paid,False
+578,2025-08-28,11.0,Utilities,Internet,Marketing,100421.18,124953.12,Paid,False
+579,2025-11-19,7.0,People,Recruitment,Finance,32308.62,31214.89,Paid,False
+580,2025-11-19,5.0,Utilities,Water,Finance,12323.91,8230.18,Paid,False
+581,2025-02-02,,Utilities,Internet,IT,10192.9,5766.85,Paid,False
+582,2025-09-24,5.0,Logistics,Fuel,Human Resources,5058.46,6084.38,Paid,False
+583,2025-02-28,11.0,Logistics,Warehousing,IT,19490.88,22912.51,Paid,False
+584,2025-03-12,11.0,Logistics,Delivery,Finance,18025.42,24692.77,Pending,False
+585,2025-11-10,1.0,Marketing,Digital Advertising,Human Resources,29068.4,35747.27,Overdue,False
+586,2025-03-18,13.0,Occupancy,Property Maintenance,Marketing,17162.52,19614.07,Paid,False
+587,2025-07-17,1.0,Utilities,Internet,Operations,18675.23,21020.8,Paid,False
+588,2025-05-05,10.0,Administration,Professional Fees,Operations,7301.21,8043.38,Paid,False
+589,2025-01-06,15.0,Utilities,Electricity,Finance,19859.29,20878.64,Paid,False
+590,2025-12-25,,Utilities,Water,IT,19569.79,19227.9,Paid,False
+591,2025-05-04,7.0,People,Staff Training,Operations,9185.31,6640.7,Paid,False
+592,2025-01-01,12.0,People,Staff Training,Human Resources,11055.16,7276.81,Paid,False
+593,2025-07-13,6.0,Occupancy,Service Charge,Operations,22484.54,15524.73,Paid,False
+594,2025-03-18,15.0,Logistics,Warehousing,Human Resources,18264.99,21415.19,Pending,False
+595,2025-09-20,7.0,People,Staff Training,Operations,31967.8,29653.84,Paid,False
+596,2025-08-23,9.0,Utilities,Electricity,Operations,20035.77,18979.17,Paid,False
+597,2025-01-01,9.0,Utilities,Electricity,Administration,19442.93,10802.8,Pending,False
+598,2025-10-16,12.0,Administration,Software Subscriptions,Finance,45607.24,46283.02,Paid,False
+599,2025-05-08,10.0,People,Salaries,Human Resources,28118.34,33087.29,Paid,False
+600,2025-02-01,7.0,Logistics,Warehousing,Finance,4085.53,4641.04,Paid,False
+601,2025-11-06,5.0,Administration,Software Subscriptions,Marketing,8180.79,11505.07,Pending,False
+602,2025-10-22,9.0,Marketing,Digital Advertising,Operations,27554.62,34036.02,Pending,False
+603,2025-04-09,1.0,Occupancy,Service Charge,Finance,12228.13,17416.59,Paid,False
+604,2025-07-31,6.0,People,Recruitment,Administration,4625.24,6161.28,Paid,False
+605,2025-07-04,10.0,Marketing,Print Advertising,Marketing,7505.49,7353.25,Paid,False
+606,2025-08-26,,Occupancy,Service Charge,Finance,6857.28,8063.25,Paid,False
+607,2025-05-30,2.0,Utilities,Electricity,Operations,65440.44,84369.82,Paid,False
+608,2025-09-10,3.0,People,Staff Training,Administration,10530.54,13009.62,Paid,False
+609,2025-08-14,15.0,Marketing,Promotions,Operations,18980.52,22517.59,Paid,False
+610,2025-01-06,,Occupancy,Service Charge,IT,12999.99,10992.68,Paid,False
+611,2025-08-07,12.0,Marketing,Digital Advertising,Administration,20901.82,21741.1,Pending,False
+612,2025-06-12,,Marketing,Print Advertising,Finance,44728.15,54141.59,Paid,False
+613,2025-04-12,3.0,Administration,Office Supplies,Human Resources,16256.23,20269.68,Paid,False
+614,2025-04-20,1.0,Logistics,Delivery,IT,19173.09,15644.13,Paid,False
+615,2025-02-15,10.0,Utilities,Electricity,IT,31534.2,41685.18,Paid,False
+616,2025-07-31,,Logistics,Delivery,Administration,14584.1,18133.18,Paid,False
+617,2025-12-11,7.0,Administration,Office Supplies,IT,6383.29,4139.35,Paid,False
+618,2025-02-02,7.0,Utilities,Electricity,IT,10495.74,11016.95,Paid,False
+619,2025-09-18,4.0,Marketing,Print Advertising,IT,61426.7,70301.65,Paid,False
+620,2025-11-14,2.0,Marketing,Digital Advertising,Marketing,36078.14,36975.66,Paid,False
+621,2025-07-05,15.0,Logistics,Delivery,Administration,9538.88,10112.96,Paid,False
+622,2025-07-29,10.0,Logistics,Fuel,Human Resources,12891.55,14975.68,Paid,False
+623,2025-09-02,9.0,Administration,Office Supplies,Human Resources,24324.29,19664.16,Paid,False
+624,2025-04-29,10.0,Occupancy,Service Charge,Finance,125071.83,123640.02,Paid,False
+625,2025-03-04,13.0,Administration,Professional Fees,Administration,13230.47,14465.09,Paid,False
+626,2025-04-17,6.0,Occupancy,Property Maintenance,Administration,81216.6,109065.64,Paid,False
+627,2025-01-05,4.0,Utilities,Electricity,Operations,23403.74,22015.27,Paid,False
+628,2025-05-12,11.0,Utilities,Internet,Human Resources,25518.04,20722.19,Paid,False
+629,2025-11-26,7.0,Administration,Office Supplies,Administration,14221.54,13715.11,Paid,False
+630,2025-09-10,,Logistics,Warehousing,Marketing,2821.09,3597.18,Paid,False
+631,2025-12-30,10.0,Administration,Office Supplies,Finance,12014.48,12316.0,Paid,False
+632,2025-08-04,8.0,Occupancy,Property Maintenance,Marketing,36276.59,34764.91,Paid,False
+633,2025-06-23,,Occupancy,Service Charge,Finance,10861.17,12783.59,Paid,False
+634,2025-10-10,5.0,Occupancy,Rent,Operations,20805.72,18924.28,Paid,False
+635,2025-06-25,15.0,Utilities,Water,IT,20892.31,18509.0,Paid,False
+636,2025-01-10,14.0,Logistics,Warehousing,Marketing,38095.11,41337.31,Paid,False
+637,2025-07-20,,Utilities,Electricity,Administration,12754.92,17340.58,Paid,False
+638,2025-04-09,,People,Staff Training,Human Resources,32095.3,44948.73,Paid,False
+639,2025-01-22,7.0,Occupancy,Property Maintenance,Human Resources,197722.07,226994.43,Pending,False
+640,2025-12-09,14.0,Utilities,Electricity,Human Resources,28588.86,18491.64,Paid,False
+641,2025-07-14,5.0,Logistics,Fuel,Administration,49872.45,35344.56,Paid,False
+642,2025-07-19,6.0,Logistics,Fuel,Human Resources,21660.72,24897.25,Paid,False
+643,2025-10-13,,People,Staff Training,Administration,8045.98,8423.93,Paid,False
+644,2025-12-14,13.0,Logistics,Fuel,IT,46394.18,35015.12,Paid,False
+645,2025-03-01,6.0,Utilities,Electricity,Administration,39727.76,38258.03,Paid,False
+646,2025-05-19,14.0,Logistics,Delivery,Marketing,18250.61,20279.33,Paid,False
+647,2025-11-30,8.0,Marketing,Digital Advertising,IT,37525.27,35211.22,Overdue,False
+648,2025-07-10,10.0,Utilities,Water,Operations,19051.01,27900.4,Paid,False
+649,2025-11-30,14.0,Occupancy,Service Charge,Administration,17426.79,21320.17,Paid,False
+650,2025-12-17,8.0,Utilities,Water,Marketing,39715.11,36191.03,Overdue,False
+651,2025-09-30,,Marketing,Print Advertising,Marketing,31720.83,37305.53,Paid,False
+652,2025-03-11,5.0,People,Recruitment,Marketing,11564.72,10359.22,Paid,False
+653,2025-12-28,15.0,Utilities,Water,Operations,128883.83,86947.78,Paid,False
+654,2025-11-20,8.0,Administration,Software Subscriptions,IT,15944.42,11190.6,Paid,False
+655,2025-11-08,8.0,Logistics,Fuel,Administration,118201.44,177058.79,Paid,False
+656,2025-07-08,,Occupancy,Rent,Administration,7262.51,6711.77,Paid,False
+657,2025-03-19,9.0,Administration,Software Subscriptions,Human Resources,33588.71,40402.05,Paid,False
+658,2025-05-22,5.0,Marketing,Print Advertising,Administration,27906.11,24174.64,Paid,False
+659,2025-03-02,10.0,People,Salaries,Finance,76181.06,73252.32,Pending,False
+660,2025-06-19,5.0,Marketing,Print Advertising,Marketing,7003.57,4204.2,Paid,False
+661,2025-03-20,12.0,Occupancy,Rent,Operations,22577.7,22510.27,Paid,False
+662,2025-05-05,,People,Recruitment,Human Resources,101488.41,116045.23,Paid,False
+663,2025-03-30,7.0,Utilities,,IT,29125.4,33610.29,Paid,False
+664,2025-05-02,11.0,Occupancy,Property Maintenance,Finance,26781.93,33379.75,Paid,False
+665,2025-11-19,1.0,Administration,Software Subscriptions,Human Resources,29613.29,34836.49,Paid,False
+666,2025-07-01,6.0,Utilities,Water,Operations,21449.93,17494.55,Paid,False
+667,2025-10-05,8.0,Marketing,Digital Advertising,IT,66485.3,93025.97,Paid,False
+668,2025-01-05,4.0,Utilities,Water,Human Resources,9405.07,9965.27,Pending,False
+669,2025-10-11,,Administration,Software Subscriptions,Finance,15873.13,15154.34,Pending,False
+670,2025-02-14,2.0,Occupancy,Rent,Administration,31567.43,31180.97,Paid,False
+671,2025-01-23,10.0,People,Staff Training,IT,50478.91,60551.52,Paid,False
+672,2025-09-10,11.0,Logistics,Warehousing,Operations,50998.93,46378.6,Paid,False
+673,2025-11-19,8.0,Utilities,Water,Administration,56020.57,55504.4,Paid,False
+674,2025-11-26,14.0,Logistics,Delivery,IT,19918.98,13736.71,Paid,False
+675,2025-12-08,9.0,Utilities,Internet,Marketing,8255.6,9237.3,Paid,False
+676,2025-10-25,,People,Salaries,Finance,17101.18,12140.97,Paid,False
+677,2025-09-18,7.0,Occupancy,Service Charge,Finance,14006.06,12146.94,Paid,False
+678,2025-10-11,5.0,Administration,Software Subscriptions,Operations,42139.59,40701.35,Paid,False
+679,2025-04-15,,Administration,Software Subscriptions,Administration,38196.06,26269.83,Paid,False
+680,2025-06-11,7.0,Utilities,Internet,Operations,44285.23,51028.79,Paid,False
+681,2025-07-20,9.0,Marketing,Print Advertising,Human Resources,16431.0,11877.58,Paid,False
+682,2025-12-17,8.0,Utilities,Electricity,Administration,73344.6,76803.66,Paid,False
+683,2025-12-07,5.0,Administration,Professional Fees,Administration,21435.15,25061.45,Pending,False
+684,2025-10-10,8.0,People,Staff Training,IT,26822.37,29177.95,Paid,False
+685,2025-02-11,7.0,People,Salaries,Finance,124889.2,145937.25,Paid,False
+686,2025-09-30,,People,Salaries,Marketing,80583.29,74551.51,Paid,False
+687,2025-04-22,4.0,Occupancy,Service Charge,IT,4306.04,4372.74,Paid,False
+688,2025-05-28,5.0,Marketing,Promotions,Marketing,38813.53,28749.64,Paid,False
+689,2025-04-23,12.0,Marketing,Digital Advertising,IT,3763.57,4593.18,Paid,False
+690,2025-02-07,,Occupancy,Rent,Human Resources,153335.55,149019.86,Pending,False
+691,2025-09-23,5.0,Logistics,Warehousing,Administration,50891.66,40507.79,Paid,False
+692,2025-11-09,,Logistics,Warehousing,Marketing,9383.8,8533.89,Paid,False
+693,2025-08-03,,Logistics,Warehousing,Operations,17057.29,19248.79,Paid,False
+694,2025-11-12,1.0,People,Staff Training,Administration,19342.06,22615.5,Pending,False
+695,2025-03-10,8.0,Occupancy,Service Charge,Marketing,16384.69,15364.98,Paid,False
+696,2025-01-15,2.0,Administration,Professional Fees,Human Resources,45006.04,44318.65,Paid,False
+697,2025-02-28,10.0,People,Recruitment,Administration,13552.79,14430.72,Pending,False
+698,2025-10-05,14.0,Marketing,Digital Advertising,Finance,151642.56,162766.23,Paid,False
+699,2025-08-26,14.0,Logistics,Warehousing,Operations,15514.3,14134.11,Overdue,False
+700,2025-02-11,1.0,Occupancy,Property Maintenance,Finance,27987.69,34525.75,Paid,False
+701,2025-11-05,10.0,Utilities,Electricity,Finance,8667.81,7721.22,Paid,False
+702,2025-05-04,15.0,Utilities,Internet,Finance,29504.72,25861.35,Paid,False
+703,2025-04-25,4.0,Utilities,Internet,Human Resources,9814.49,13666.58,Paid,False
+704,2025-02-04,10.0,Occupancy,Service Charge,Finance,88254.8,103711.53,Paid,False
+705,2025-03-04,6.0,Administration,Professional Fees,Human Resources,20311.45,23245.3,Paid,False
+706,2025-05-12,2.0,People,Recruitment,Human Resources,49767.01,55890.75,Overdue,False
+707,2025-08-05,8.0,Marketing,Print Advertising,Operations,56315.46,44160.63,Overdue,False
+708,2025-02-01,3.0,Marketing,Print Advertising,Finance,8440.06,8361.1,Pending,False
+709,2025-02-09,5.0,Marketing,Print Advertising,Finance,31624.23,33433.73,Paid,False
+710,2025-01-13,9.0,People,Recruitment,IT,19776.76,19179.1,Pending,False
+711,2025-07-22,,Administration,Professional Fees,Human Resources,61051.62,76562.19,Paid,False
+712,2025-01-07,3.0,Marketing,Digital Advertising,Operations,26003.34,26291.33,Paid,False
+713,2025-07-13,3.0,Occupancy,Rent,Administration,75543.14,70664.35,Paid,False
+714,2025-01-13,13.0,Marketing,Promotions,Administration,14180.21,13147.35,Paid,False
+715,2025-05-21,5.0,People,Recruitment,Marketing,5076.37,3945.73,Paid,False
+716,2025-01-15,4.0,Marketing,Print Advertising,Operations,14068.53,15814.01,Overdue,False
+717,2025-08-04,4.0,Logistics,Warehousing,IT,43686.13,42569.24,Overdue,False
+718,2025-02-24,14.0,Utilities,Internet,Human Resources,54809.3,48757.77,Paid,False
+719,2025-09-27,6.0,Logistics,Delivery,Administration,57799.29,78234.92,Pending,False
+720,2025-04-17,9.0,Logistics,Fuel,Marketing,8020.09,10002.57,Paid,False
+721,2025-10-19,,Occupancy,Property Maintenance,Operations,34097.0,37322.84,Paid,False
+722,2025-01-27,8.0,People,Staff Training,Marketing,38583.33,36854.51,Paid,False
+723,2025-03-11,1.0,Logistics,Fuel,Finance,24623.35,38427.55,Paid,False
+724,2025-11-30,7.0,Utilities,Internet,Finance,77125.35,79393.38,Paid,False
+725,2025-11-13,11.0,Utilities,Internet,Human Resources,18890.84,22853.48,Paid,False
+726,2025-09-07,,Administration,Software Subscriptions,Marketing,22729.55,26145.92,Paid,False
+727,2025-06-18,5.0,People,Staff Training,IT,13857.73,13636.92,Paid,False
+728,2025-03-05,14.0,Marketing,Digital Advertising,Human Resources,100059.07,110198.28,Paid,False
+729,2025-07-16,4.0,People,Staff Training,Operations,8252.9,6836.51,Paid,False
+730,2025-12-21,9.0,Utilities,Water,Finance,16050.65,16704.54,Paid,False
+731,2025-04-23,7.0,People,Salaries,Operations,52536.79,72735.44,Overdue,False
+732,2025-05-09,5.0,Utilities,Water,IT,7498.81,9346.89,Paid,False
+733,2025-01-15,3.0,Logistics,Delivery,Finance,66202.12,38961.69,Paid,False
+734,2025-01-27,10.0,Utilities,Internet,Administration,6516.41,6631.68,Overdue,False
+735,2025-07-19,,Utilities,Electricity,Finance,27166.79,27354.57,Paid,False
+736,2025-12-15,8.0,Logistics,Warehousing,Marketing,76307.69,60932.3,Paid,False
+737,2025-03-09,6.0,Logistics,Fuel,Marketing,11149.64,9762.18,Paid,False
+738,2025-06-15,2.0,Occupancy,Rent,Marketing,38242.27,43854.36,Paid,False
+739,2025-03-27,7.0,Marketing,Promotions,Finance,27791.33,25046.1,Paid,False
+740,2025-06-10,,People,Recruitment,Human Resources,164043.66,145598.22,Overdue,False
+741,2025-02-25,8.0,Occupancy,Rent,Human Resources,240368.38,263998.59,Pending,False
+742,2025-11-17,8.0,Logistics,Warehousing,Administration,38429.89,44800.03,Paid,False
+743,2025-08-15,3.0,Administration,Software Subscriptions,Human Resources,12502.03,14045.07,Paid,False
+744,2025-02-09,,Marketing,Digital Advertising,Operations,16655.78,21855.58,Paid,False
+745,2025-11-19,12.0,Logistics,Delivery,Human Resources,5847.57,5512.47,Pending,False
+746,2025-08-27,1.0,Administration,Software Subscriptions,Marketing,44431.24,37358.69,Paid,False
+747,2025-02-02,11.0,Utilities,Electricity,Marketing,15327.48,21955.13,Paid,False
+748,2025-05-19,11.0,Occupancy,Property Maintenance,IT,22174.83,23668.4,Paid,False
+749,2025-06-24,,People,Staff Training,IT,9414.67,9487.32,Paid,False
+750,2025-06-12,11.0,Utilities,Electricity,Marketing,28567.04,30484.05,Paid,False
+751,2025-08-02,7.0,Marketing,Promotions,IT,11139.31,10086.55,Pending,False
+752,2025-09-27,,Utilities,Internet,Administration,16470.6,21886.01,Paid,False
+753,2025-08-08,,Marketing,Digital Advertising,Finance,24782.82,22181.98,Paid,False
+754,2025-12-16,12.0,Occupancy,Service Charge,Human Resources,66240.73,57282.56,Paid,False
+755,2025-08-20,13.0,Utilities,Internet,Human Resources,6687.66,7379.95,Paid,False
+756,2025-06-13,6.0,People,Salaries,IT,16458.83,17160.01,Paid,False
+757,2025-05-19,15.0,Marketing,Promotions,IT,32528.53,35590.18,Paid,False
+758,2025-09-14,,Occupancy,Rent,Operations,37772.42,39244.35,Paid,False
+759,2025-06-04,1.0,People,Recruitment,Human Resources,26452.74,30144.01,Pending,False
+760,2025-12-11,14.0,Logistics,Warehousing,Marketing,14764.08,18223.38,Paid,False
+761,2025-07-31,8.0,People,Recruitment,IT,43691.52,47837.59,Paid,False
+762,2025-06-27,7.0,People,Staff Training,IT,9059.19,8977.38,Paid,False
+763,2025-11-04,2.0,Utilities,Electricity,Marketing,27553.33,29382.47,Paid,False
+764,2025-12-07,5.0,Marketing,Print Advertising,Human Resources,41136.68,36836.85,Paid,False
+765,2025-07-29,,Marketing,Promotions,IT,15429.94,12974.24,Paid,False
+766,2025-10-29,3.0,Marketing,Print Advertising,Marketing,38791.89,42905.41,Paid,False
+767,2025-07-03,2.0,Administration,Professional Fees,Human Resources,9617.7,11901.52,Overdue,False
+768,2025-09-25,9.0,Logistics,Delivery,Human Resources,29562.18,37981.94,Pending,False
+769,2025-01-19,,Utilities,Internet,Operations,11741.43,12877.54,Paid,False
+770,2025-06-19,15.0,Logistics,Warehousing,Human Resources,250960.7,210976.03,Paid,False
+771,2025-04-13,7.0,Administration,Professional Fees,Administration,8458.75,10128.11,Paid,False
+772,2025-09-26,9.0,Occupancy,Property Maintenance,Marketing,11483.67,9698.43,Paid,False
+773,2025-06-17,,Utilities,Internet,IT,36854.1,25571.17,Paid,False
+774,2025-02-27,2.0,Marketing,Digital Advertising,Administration,26118.21,22840.15,Paid,False
+775,2025-06-04,13.0,Occupancy,Property Maintenance,Marketing,28971.34,32068.22,Paid,False
+776,2025-07-07,1.0,People,Recruitment,Administration,34653.83,39985.03,Paid,False
+777,2025-10-24,14.0,Administration,Professional Fees,Marketing,76981.92,46907.05,Paid,False
+778,2025-04-23,9.0,People,Recruitment,Finance,26408.51,31238.79,Overdue,False
+779,2025-03-31,,Occupancy,Property Maintenance,Administration,25409.7,30452.21,Paid,False
+780,2025-08-08,7.0,Occupancy,Rent,Operations,179676.91,173480.03,Paid,False
+781,2025-04-15,8.0,Logistics,Fuel,Marketing,16192.48,18026.84,Paid,False
+782,2025-10-18,12.0,People,Staff Training,Administration,54119.63,53419.94,Paid,False
+783,2025-09-15,12.0,People,Staff Training,IT,14824.88,19514.38,Paid,False
+784,2025-07-17,10.0,Marketing,Promotions,Administration,29503.48,32122.03,Overdue,False
+785,2025-05-27,9.0,Administration,Office Supplies,Administration,10916.76,10775.57,Paid,False
+786,2025-09-26,8.0,People,Recruitment,Finance,50530.48,59319.18,Paid,False
+787,2025-07-18,4.0,Marketing,Promotions,Administration,30395.66,30160.72,Paid,False
+788,2025-08-23,11.0,Logistics,Warehousing,Marketing,28155.18,27597.84,Paid,False
+789,2025-10-09,5.0,Utilities,Electricity,Marketing,31827.59,38596.7,Pending,False
+790,2025-01-01,6.0,Marketing,Promotions,IT,20266.22,23768.59,Paid,False
+791,2025-02-04,5.0,Utilities,Internet,Administration,159318.62,192127.76,Overdue,False
+792,2025-11-11,15.0,Administration,Professional Fees,Administration,6379.16,5836.48,Pending,False
+793,2025-05-27,5.0,Utilities,Internet,Marketing,14615.91,16219.65,Paid,False
+794,2025-07-12,12.0,People,,Human Resources,16660.42,13491.79,Overdue,False
+795,2025-04-01,1.0,Marketing,Promotions,Finance,9828.75,9383.14,Paid,False
+796,2025-01-03,,Utilities,Water,Administration,15554.98,14129.66,Paid,False
+797,2025-01-15,5.0,People,Recruitment,Administration,11204.02,10020.91,Pending,False
+798,2025-03-27,11.0,Logistics,Fuel,Marketing,17056.22,19558.18,Paid,False
+799,2025-03-09,5.0,Utilities,Internet,Administration,6193.17,7311.4,Paid,False
+800,2025-08-08,9.0,Utilities,Water,Operations,14302.26,17382.45,Paid,False
+801,2025-02-27,,Marketing,Print Advertising,IT,40558.09,38336.38,Overdue,False
+802,2025-10-21,9.0,Logistics,Fuel,Human Resources,23622.7,31913.44,Paid,False
+803,2025-03-03,,People,Staff Training,Operations,66312.31,78991.65,Paid,False
+804,2025-10-25,9.0,Utilities,Internet,Operations,24175.96,20809.24,Paid,False
+805,2025-03-28,14.0,Utilities,Water,Administration,54681.61,40993.3,Paid,False
+806,2025-11-14,1.0,Utilities,Internet,Marketing,26912.69,25996.36,Pending,False
+807,2025-03-07,2.0,People,Salaries,IT,49609.71,50572.64,Paid,False
+808,2025-07-15,5.0,Utilities,Internet,Administration,63571.98,54403.15,Paid,False
+809,2025-11-22,6.0,Utilities,Electricity,Operations,17502.26,19554.56,Paid,False
+810,2025-08-15,13.0,Marketing,Print Advertising,IT,7993.64,8643.08,Paid,False
+811,2025-12-05,,People,Salaries,Operations,15889.46,19405.4,Paid,False
+812,2025-07-16,,Administration,Professional Fees,Finance,14521.45,14816.31,Overdue,False
+813,2025-01-19,12.0,Administration,Office Supplies,Operations,11744.1,17349.95,Paid,False
+814,2025-05-22,1.0,Occupancy,Service Charge,Human Resources,16856.14,15976.02,Overdue,False
+815,2025-07-31,3.0,Administration,Software Subscriptions,Operations,57415.08,53342.57,Paid,False
+816,2025-12-19,,Administration,Office Supplies,Operations,49649.64,50629.2,Paid,False
+817,2025-05-31,4.0,Marketing,Digital Advertising,Marketing,39415.83,41466.54,Paid,False
+818,2025-12-05,4.0,Administration,Software Subscriptions,Marketing,41777.22,35966.19,Paid,False
+819,2025-10-02,3.0,Administration,Office Supplies,Human Resources,8012.43,8108.62,Paid,False
+820,2025-06-17,13.0,Utilities,Water,Administration,16969.91,24016.84,Paid,False
+821,2025-07-23,,Occupancy,Rent,Administration,25301.19,23374.61,Paid,False
+822,2025-02-12,10.0,Marketing,Digital Advertising,IT,35522.61,39723.8,Paid,False
+823,2025-07-28,4.0,Administration,Professional Fees,Operations,15375.12,19831.29,Paid,False
+824,2025-06-13,7.0,People,Staff Training,Finance,38895.13,46696.53,Paid,False
+825,2025-07-18,,Occupancy,Service Charge,Marketing,22479.89,23829.99,Paid,False
+826,2025-09-16,3.0,People,Recruitment,Human Resources,107348.82,106424.07,Paid,False
+827,2025-07-31,8.0,Occupancy,Rent,Human Resources,15755.77,18742.69,Paid,False
+828,2025-03-20,4.0,Marketing,Print Advertising,Operations,27402.85,23797.22,Paid,False
+829,2025-02-17,7.0,Utilities,Water,Marketing,17009.03,22068.62,Paid,False
+830,2025-07-08,12.0,Administration,Professional Fees,IT,9098.74,11209.07,Paid,False
+831,2025-05-10,,Logistics,Delivery,IT,16702.88,18264.97,Paid,False
+832,2025-05-06,8.0,Logistics,Fuel,Finance,4622.02,4398.3,Paid,False
+833,2025-06-20,11.0,Occupancy,Service Charge,Finance,14041.76,18205.56,Pending,False
+834,2025-08-23,13.0,Administration,Software Subscriptions,Administration,12322.45,12880.13,Paid,False
+835,2025-08-14,2.0,Utilities,Internet,Finance,3338.83,3337.08,Paid,False
+836,2025-10-13,11.0,Occupancy,Property Maintenance,Human Resources,11629.09,12768.87,Paid,False
+837,2025-06-16,,Utilities,Internet,Administration,27789.92,32393.38,Paid,False
+838,2025-09-19,,People,Salaries,IT,58184.68,80440.68,Paid,False
+839,2025-04-11,1.0,Administration,Software Subscriptions,Marketing,36325.18,35982.59,Paid,False
+840,2025-04-11,13.0,Marketing,Promotions,Operations,20339.82,25227.98,Overdue,False
+841,2025-11-26,4.0,Logistics,Warehousing,Operations,24975.09,23797.28,Paid,False
+842,2025-10-25,14.0,People,Salaries,Marketing,26248.74,23065.22,Paid,False
+843,2025-12-03,6.0,Utilities,Electricity,Operations,9578.48,9935.32,Paid,False
+844,2025-03-17,9.0,Utilities,Water,Finance,43030.34,51505.68,Paid,False
+845,2025-11-18,13.0,Logistics,Fuel,Human Resources,29515.17,28262.12,Paid,False
+846,2025-12-02,,Utilities,Internet,Administration,39390.49,46514.73,Paid,False
+847,2025-02-23,5.0,Marketing,Digital Advertising,Human Resources,14270.14,16792.96,Paid,False
+848,2025-12-09,6.0,Administration,Software Subscriptions,Administration,10392.26,9974.85,Paid,False
+849,2025-10-29,2.0,People,Salaries,Administration,24879.34,22386.69,Paid,False
+850,2025-03-06,8.0,Occupancy,Service Charge,Human Resources,26465.74,22811.6,Paid,False
+851,2025-01-27,9.0,People,Staff Training,Administration,81892.56,103741.14,Paid,False
+852,2025-02-16,,Marketing,Print Advertising,Human Resources,24067.25,16199.43,Paid,False
+853,2025-08-29,2.0,Administration,Office Supplies,Administration,14596.33,17304.05,Pending,False
+854,2025-10-15,,Utilities,Water,IT,10705.44,12469.23,Paid,False
+855,2025-02-20,7.0,People,Salaries,Finance,67775.71,68411.83,Paid,False
+856,2025-08-21,,Logistics,Delivery,Marketing,21345.41,19325.83,Paid,False
+857,2025-06-29,14.0,Administration,Professional Fees,Human Resources,20615.95,14190.11,Paid,False
+858,2025-08-10,13.0,Logistics,Warehousing,IT,5949.17,7376.91,Paid,False
+859,2025-02-16,1.0,Logistics,Warehousing,Administration,199704.58,222289.11,Paid,False
+860,2025-01-19,6.0,People,Salaries,Administration,35825.33,37931.91,Paid,False
+861,2025-05-17,7.0,Marketing,Digital Advertising,IT,21450.17,16467.39,Paid,False
+862,2025-08-17,3.0,Logistics,Warehousing,Administration,24614.25,29193.15,Paid,False
+863,2025-01-25,5.0,Utilities,Electricity,IT,50541.33,52307.26,Paid,False
+864,2025-07-07,9.0,Occupancy,Rent,IT,6639.13,8228.42,Paid,False
+865,2025-01-13,,Marketing,Digital Advertising,IT,16506.35,17634.96,Paid,False
+866,2025-11-10,9.0,Marketing,Digital Advertising,Finance,91997.53,90962.06,Paid,False
+867,2025-08-15,,Utilities,Internet,Marketing,11153.54,10294.0,Paid,False
+868,2025-02-04,9.0,Occupancy,Property Maintenance,Finance,37767.17,34688.19,Paid,False
+869,2025-11-15,15.0,Administration,Professional Fees,Marketing,16359.1,13790.93,Paid,False
+870,2025-08-18,13.0,Occupancy,Property Maintenance,Marketing,8213.73,7569.43,Paid,False
+871,2025-12-23,3.0,Occupancy,Service Charge,Finance,40265.72,32144.35,Paid,False
+872,2025-03-06,13.0,Marketing,Promotions,Marketing,12875.6,10538.04,Paid,False
+873,2025-09-24,5.0,Marketing,Digital Advertising,IT,12043.94,14640.09,Paid,False
+874,2025-09-20,13.0,Logistics,Warehousing,Human Resources,27873.82,23306.92,Paid,False
+875,2025-04-24,9.0,Administration,Office Supplies,Marketing,11768.43,10798.22,Paid,False
+876,2025-08-04,10.0,Utilities,Electricity,Administration,18310.05,11885.61,Paid,False
+877,2025-05-27,6.0,People,Recruitment,Operations,14681.4,18299.76,Paid,False
+878,2025-10-02,10.0,Occupancy,Service Charge,Human Resources,15420.09,20473.79,Paid,False
+879,2025-04-02,,Administration,Office Supplies,IT,9022.14,7781.02,Pending,False
+880,2025-12-01,12.0,Occupancy,Rent,Marketing,29426.87,35345.92,Paid,False
+881,2025-09-15,11.0,Occupancy,Service Charge,Marketing,41557.41,37761.52,Paid,False
+882,2025-11-20,,People,Salaries,Administration,84147.85,96646.26,Paid,False
+883,2025-10-26,10.0,Administration,Professional Fees,Marketing,129646.48,94184.42,Paid,False
+884,2025-08-20,1.0,Utilities,Water,Marketing,31238.89,36729.17,Paid,False
+885,2025-08-12,5.0,Logistics,Fuel,Operations,33854.6,46303.49,Paid,False
+886,2025-08-14,8.0,Administration,Professional Fees,IT,21537.32,17412.95,Paid,False
+887,2025-09-28,12.0,People,Recruitment,Human Resources,49659.71,61299.77,Paid,False
+888,2025-07-27,7.0,Occupancy,Rent,IT,18118.19,21472.11,Paid,False
+889,2025-12-08,5.0,Logistics,Warehousing,Finance,21054.34,24321.6,Paid,False
+890,2025-10-07,,Administration,Office Supplies,Operations,8961.43,9070.87,Paid,False
+891,2025-02-14,6.0,Occupancy,Service Charge,Marketing,37931.39,34266.48,Paid,False
+892,2025-12-21,,Administration,Professional Fees,IT,79951.69,84587.7,Paid,False
+893,2025-03-26,5.0,Logistics,Warehousing,Marketing,41906.77,43518.69,Paid,False
+894,2025-08-19,14.0,People,Salaries,Marketing,61788.92,69554.9,Paid,False
+895,2025-11-02,11.0,Utilities,Electricity,Human Resources,17064.31,16383.7,Paid,False
+896,2025-02-14,6.0,People,Recruitment,Operations,25286.3,22599.79,Pending,False
+897,2025-12-13,9.0,Occupancy,Property Maintenance,Marketing,10413.03,13666.03,Pending,False
+898,2025-12-30,15.0,Marketing,Digital Advertising,Finance,48235.81,48781.73,Pending,False
+899,2025-04-05,13.0,People,Salaries,Operations,30438.38,31500.35,Paid,False
+900,2025-08-01,13.0,Marketing,Digital Advertising,Marketing,55701.71,74625.11,Paid,False
+901,2025-12-08,5.0,Marketing,Print Advertising,Administration,7626.99,5797.29,Paid,False
+902,2025-12-27,5.0,Occupancy,Rent,Administration,30205.15,33717.1,Paid,False
+903,2025-09-01,4.0,Occupancy,Service Charge,Marketing,7477.26,7445.18,Paid,False
+904,2025-08-04,8.0,People,Recruitment,Finance,19021.88,22208.18,Paid,False
+905,2025-04-17,9.0,Occupancy,Rent,IT,33566.91,40908.99,Paid,False
+906,2025-02-07,,Utilities,,Administration,27530.6,32784.44,Paid,False
+907,2025-03-29,15.0,Marketing,Promotions,IT,88044.5,92786.21,Paid,False
+908,2025-07-09,2.0,Marketing,Print Advertising,Human Resources,30937.42,35133.03,Paid,False
+909,2025-05-11,11.0,People,Staff Training,Finance,6363.49,6535.22,Overdue,False
+910,2025-01-10,8.0,Administration,Professional Fees,Finance,14618.2,15367.98,Paid,False
+911,2025-04-03,14.0,Logistics,Fuel,Human Resources,13041.96,12628.34,Paid,False
+912,2025-03-24,10.0,Occupancy,Property Maintenance,IT,26577.94,30234.7,Paid,False
+913,2025-11-05,2.0,Administration,Office Supplies,Administration,14666.06,17649.42,Pending,False
+914,2025-02-03,14.0,Administration,Software Subscriptions,IT,51554.88,44932.52,Paid,False
+915,2025-10-25,5.0,Logistics,Delivery,Human Resources,120153.74,147467.99,Paid,False
+916,2025-06-09,6.0,Administration,Professional Fees,Marketing,27351.31,26857.0,Paid,False
+917,2025-07-06,7.0,Marketing,Promotions,Administration,8145.26,9388.85,Paid,False
+918,2025-11-26,2.0,Logistics,Fuel,Finance,31920.64,42848.45,Paid,False
+919,2025-03-15,14.0,Utilities,Water,Finance,28075.2,30384.57,Paid,False
+920,2025-12-06,,Marketing,Promotions,Finance,21186.06,21323.13,Overdue,False
+921,2025-03-14,12.0,People,Staff Training,Administration,39845.28,44290.74,Paid,False
+922,2025-09-20,,People,Staff Training,Operations,28497.25,33207.52,Paid,False
+923,2025-02-11,,Marketing,Promotions,Marketing,21278.9,22939.23,Paid,False
+924,2025-11-13,13.0,Marketing,Print Advertising,Finance,9029.06,12289.06,Paid,False
+925,2025-04-28,5.0,Logistics,Delivery,Human Resources,209715.94,259475.38,Paid,False
+926,2025-02-25,4.0,People,Staff Training,Administration,62386.51,56047.92,Paid,False
+927,2025-01-19,1.0,Occupancy,Service Charge,Human Resources,23010.51,24737.21,Paid,False
+928,2025-06-21,8.0,Occupancy,Property Maintenance,Administration,12434.09,11972.31,Paid,False
+929,2025-11-28,2.0,People,Salaries,Human Resources,6952.09,5947.73,Paid,False
+930,2025-08-25,4.0,Logistics,Warehousing,IT,8687.14,7441.0,Paid,False
+931,2025-12-21,,Marketing,Digital Advertising,Operations,23020.8,22920.29,Paid,False
+932,2025-04-16,14.0,People,Recruitment,Administration,47457.2,42666.4,Paid,False
+933,2025-12-06,13.0,Administration,Professional Fees,Finance,11034.5,12544.82,Paid,False
+934,2025-01-18,5.0,Logistics,Delivery,Human Resources,6939.08,6929.45,Pending,False
+935,2025-09-18,15.0,Utilities,Electricity,Finance,34770.42,49482.85,Paid,False
+936,2025-06-03,13.0,People,Recruitment,Operations,84153.3,103804.37,Pending,False
+937,2025-05-23,4.0,Administration,Software Subscriptions,Finance,242417.66,261329.07,Paid,False
+938,2025-10-05,6.0,Administration,Professional Fees,Administration,33404.87,30408.4,Paid,False
+939,2025-01-28,,People,Staff Training,Finance,60818.28,79301.02,Paid,False
+940,2025-09-06,4.0,Marketing,Promotions,Human Resources,63027.1,70649.95,Paid,False
+941,2025-01-20,3.0,Logistics,Fuel,IT,26485.38,31413.93,Paid,False
+942,2025-07-28,6.0,Administration,Software Subscriptions,Human Resources,9118.94,8994.68,Paid,False
+943,2025-08-22,5.0,Utilities,Water,IT,49282.44,61532.76,Paid,False
+944,2025-04-17,4.0,Logistics,Fuel,Operations,22960.49,24411.09,Paid,False
+945,2025-01-07,13.0,Administration,Software Subscriptions,Human Resources,4319.72,4123.81,Paid,False
+946,2025-08-19,,People,Staff Training,Human Resources,8819.06,9158.86,Paid,False
+947,2025-07-15,,Logistics,Delivery,IT,17605.86,18845.2,Paid,False
+948,2025-09-23,1.0,People,Recruitment,Finance,28788.38,29105.18,Paid,False
+949,2025-06-15,,Occupancy,Service Charge,IT,14414.81,12462.69,Paid,False
+950,2025-09-25,5.0,Marketing,Print Advertising,Administration,27868.31,23942.56,Paid,False
+951,2025-06-15,10.0,Logistics,Fuel,Finance,53847.0,58545.34,Paid,False
+952,2025-04-25,8.0,People,Staff Training,Finance,44170.11,46233.03,Paid,False
+953,2025-10-07,14.0,Logistics,Warehousing,Finance,11835.43,11775.88,Paid,False
+954,2025-09-23,14.0,Logistics,Warehousing,Administration,5755.12,6894.28,Paid,False
+955,2025-05-11,8.0,Administration,Software Subscriptions,Human Resources,6335.24,8067.44,Paid,False
+956,2025-09-11,10.0,Logistics,Warehousing,Administration,44930.9,53349.14,Paid,False
+957,2025-10-25,9.0,Administration,Software Subscriptions,Marketing,24051.39,22906.07,Paid,False
+958,2025-06-08,4.0,People,Recruitment,Human Resources,14142.88,10979.24,Pending,False
+959,2025-01-27,,People,Salaries,Administration,12686.34,14064.44,Paid,False
+960,2025-08-12,14.0,Marketing,Promotions,Finance,31443.34,41676.67,Paid,False
+961,2025-11-20,7.0,Marketing,Print Advertising,Operations,34642.53,41884.21,Paid,False
+962,2025-03-06,10.0,Marketing,Digital Advertising,Operations,88142.34,97960.51,Paid,False
+963,2025-02-27,13.0,Administration,Office Supplies,Operations,27903.95,31775.97,Paid,False
+964,2025-07-23,5.0,Logistics,Delivery,Administration,36735.99,28531.55,Paid,False
+965,2025-05-19,,People,Salaries,Administration,159486.78,151689.24,Paid,False
+966,2025-07-11,7.0,People,Salaries,Finance,21000.05,20340.65,Paid,False
+967,2025-10-19,,Marketing,Promotions,Human Resources,51503.69,60550.21,Paid,False
+968,2025-12-11,5.0,Occupancy,Property Maintenance,Administration,48022.6,61109.23,Paid,False
+969,2025-11-17,15.0,Administration,Professional Fees,Marketing,19723.36,24505.86,Paid,False
+970,2025-01-01,1.0,Administration,Software Subscriptions,Operations,6266.76,6218.49,Paid,False
+971,2025-10-24,,Occupancy,Property Maintenance,IT,12258.69,9598.82,Paid,False
+972,2025-05-26,15.0,Logistics,Delivery,Operations,14526.5,15543.21,Paid,False
+973,2025-09-25,10.0,Marketing,Print Advertising,Human Resources,40232.84,43820.18,Paid,False
+974,2025-04-22,8.0,Marketing,Promotions,Operations,16771.87,15572.28,Paid,False
+975,2025-07-31,4.0,Marketing,Print Advertising,Administration,25724.29,25573.22,Paid,False
+976,2025-03-16,,Logistics,Delivery,Operations,8515.17,8681.62,Paid,False
+977,2025-06-22,10.0,Occupancy,Property Maintenance,Finance,13534.66,13861.47,Paid,False
+978,2025-02-18,4.0,People,Salaries,IT,14926.67,17424.54,Paid,False
+979,2025-12-23,,Marketing,Promotions,Human Resources,63453.02,74908.29,Paid,False
+980,2025-08-07,10.0,Utilities,Water,Operations,56526.01,46645.48,Paid,False
+981,2025-03-10,12.0,Utilities,Water,Marketing,92517.56,104964.05,Paid,False
+982,2025-11-01,6.0,Marketing,Digital Advertising,Administration,5262.63,4451.07,Paid,False
+983,2025-03-05,,People,Staff Training,Administration,23172.08,35250.47,Pending,False
+984,2025-07-19,13.0,Occupancy,Property Maintenance,Administration,36672.82,41271.59,Paid,False
+985,2025-01-01,10.0,Occupancy,Rent,Marketing,22096.59,21158.27,Paid,False
+986,2025-01-23,14.0,Logistics,Fuel,IT,8480.74,9222.46,Paid,False
+987,2025-07-17,13.0,Logistics,Delivery,Administration,13791.92,13824.73,Paid,False
+988,2025-04-06,4.0,Occupancy,Property Maintenance,Finance,58954.48,62570.71,Paid,False
+989,2025-06-04,11.0,Occupancy,Service Charge,Marketing,16010.96,24036.25,Paid,False
+990,2025-03-18,,Administration,Software Subscriptions,IT,22592.01,21501.76,Overdue,False
+991,2025-12-19,,Occupancy,Property Maintenance,Operations,10769.01,11620.1,Paid,False
+992,2025-03-30,,People,Salaries,Administration,32552.8,34740.94,Paid,False
+993,2025-02-18,12.0,Marketing,Promotions,Human Resources,4325.89,4559.11,Paid,False
+994,2025-03-03,9.0,Occupancy,Rent,Administration,28050.78,33809.9,Paid,False
+995,2025-05-06,6.0,Utilities,Internet,IT,7522.82,8194.0,Paid,False
+996,2025-11-08,2.0,Administration,Office Supplies,Finance,7268.6,7693.54,Paid,False
+997,2025-12-27,11.0,Utilities,Electricity,Finance,9334.8,9587.97,Paid,False
+998,2025-06-13,15.0,Marketing,Digital Advertising,Administration,19092.09,20225.26,Paid,False
+999,2025-06-01,12.0,Logistics,Delivery,Human Resources,19352.5,21069.61,Paid,False
+1000,2025-08-08,,People,Recruitment,Finance,86804.91,87258.75,Paid,False
+1001,2025-02-05,8.0,Marketing,Promotions,Administration,56144.91,53056.31,Paid,False
+1002,2025-10-05,12.0,Marketing,Promotions,Marketing,15032.81,11970.32,Paid,False
+1003,2025-03-07,12.0,Administration,Office Supplies,Administration,29582.76,29078.74,Paid,False
+1004,2025-12-08,11.0,Administration,Office Supplies,IT,22057.78,22773.28,Paid,False
+1005,2025-11-22,,Administration,Software Subscriptions,Operations,10548.2,12611.99,Paid,False
+1006,2025-11-29,1.0,Occupancy,Service Charge,Finance,9078.55,10046.43,Pending,False
+1007,2025-10-04,5.0,Occupancy,Service Charge,IT,10214.65,10307.99,Paid,False
+1008,2025-06-16,9.0,Marketing,Print Advertising,Marketing,25125.39,33300.27,Paid,False
+1009,2025-08-15,15.0,Utilities,Electricity,Administration,5030.83,5644.75,Paid,False
+1010,2025-01-02,14.0,Utilities,Water,Marketing,27101.1,25281.09,Paid,False
+1011,2025-02-02,15.0,People,Staff Training,IT,38799.7,44705.28,Paid,False
+1012,2025-01-04,4.0,Logistics,Fuel,Finance,14744.36,18033.47,Paid,False
+1013,2025-12-04,10.0,Administration,Professional Fees,Administration,22440.35,23163.63,Paid,False
+1014,2025-07-16,,Logistics,Delivery,IT,88619.32,78123.54,Paid,False
+1015,2025-07-27,9.0,Utilities,Electricity,Administration,50375.02,40564.29,Paid,False
+1016,2025-07-01,,Occupancy,Rent,Human Resources,8953.15,9205.88,Paid,False
+1017,2025-05-27,10.0,People,Staff Training,Administration,9471.92,11476.82,Paid,False
+1018,2025-05-21,3.0,Administration,Office Supplies,Administration,14436.88,11263.33,Paid,False
+1019,2025-04-15,4.0,Logistics,Fuel,Human Resources,90433.89,111887.06,Paid,False
+1020,2025-05-12,1.0,Occupancy,Rent,Operations,7338.01,4674.47,Paid,False
+1021,2025-10-27,8.0,Utilities,Water,Human Resources,19905.15,17379.96,Paid,False
+1022,2025-04-24,14.0,Utilities,Electricity,Finance,22741.33,12562.24,Paid,False
+1023,2025-04-22,,Occupancy,Rent,Marketing,55215.56,63441.39,Pending,False
+1024,2025-11-12,,Logistics,Warehousing,IT,52282.97,47278.03,Paid,False
+1025,2025-07-04,14.0,Marketing,Promotions,Operations,28256.35,35833.79,Paid,False
+1026,2025-05-30,4.0,Occupancy,Rent,Human Resources,21304.35,25757.29,Paid,False
+1027,2025-12-21,11.0,Marketing,Digital Advertising,IT,16617.82,14588.2,Paid,False
+1028,2025-05-22,,Marketing,Promotions,Marketing,7247.88,9296.46,Paid,False
+1029,2025-05-05,14.0,Occupancy,Service Charge,Marketing,12945.32,9119.47,Paid,False
+1030,2025-01-28,13.0,Logistics,Delivery,Administration,22184.45,23134.2,Paid,False
+1031,2025-11-16,13.0,Marketing,Digital Advertising,IT,28540.94,29044.8,Paid,False
+1032,2025-01-15,3.0,Marketing,Digital Advertising,Administration,63365.18,76901.37,Paid,False
+1033,2025-01-25,15.0,Logistics,Delivery,Finance,49910.82,38331.69,Paid,False
+1034,2025-03-12,,Utilities,Water,Human Resources,20195.18,26638.66,Overdue,False
+1035,2025-05-28,,Logistics,Delivery,Operations,22558.24,16815.02,Paid,False
+1036,2025-09-08,,People,Staff Training,Human Resources,20991.81,17901.43,Overdue,False
+1037,2025-12-21,,Logistics,Fuel,Marketing,9938.45,13367.29,Paid,False
+1038,2025-11-25,1.0,Occupancy,Service Charge,Human Resources,21292.36,17338.74,Paid,False
+1039,2025-12-14,1.0,People,Recruitment,Administration,46047.93,50239.57,Paid,False
+1040,2025-10-06,4.0,Logistics,Warehousing,IT,11857.45,11892.26,Paid,False
+1041,2025-07-30,12.0,People,Staff Training,Operations,12641.2,14428.1,Paid,False
+1042,2025-08-26,9.0,People,Staff Training,Operations,11740.58,12379.1,Paid,False
+1043,2025-08-04,2.0,Logistics,Fuel,IT,16637.38,19533.46,Paid,False
+1044,2025-11-07,13.0,Logistics,Fuel,Marketing,49590.65,56520.75,Paid,False
+1045,2025-06-10,,Utilities,Water,Administration,37494.93,34592.51,Paid,False
+1046,2025-07-23,11.0,Marketing,Digital Advertising,Human Resources,29670.28,24753.05,Paid,False
+1047,2025-10-25,14.0,Utilities,Internet,Administration,69931.16,78397.92,Paid,False
+1048,2025-01-06,5.0,People,Staff Training,Human Resources,41361.48,36475.98,Paid,False
+1049,2025-03-22,1.0,People,Staff Training,Human Resources,29166.75,31896.39,Paid,False
+1050,2025-04-30,9.0,Utilities,Internet,Administration,16141.04,16369.63,Paid,False
+1051,2025-07-12,7.0,Administration,Software Subscriptions,IT,18803.52,22861.74,Paid,False
+1052,2025-12-28,6.0,People,Staff Training,Marketing,27006.89,27111.03,Paid,False
+1053,2025-05-21,2.0,Utilities,Water,Human Resources,14463.21,17031.66,Paid,False
+1054,2025-02-25,7.0,occupancy,Property Maintenance,Finance,11042.3,12109.16,Paid,False
+1055,2025-10-20,12.0,Marketing,Print Advertising,Finance,58687.29,57685.98,Paid,False
+1056,2025-03-15,10.0,Administration,Professional Fees,Operations,55354.51,55955.67,Paid,False
+1057,2025-12-04,3.0,Administration,Software Subscriptions,Administration,35839.12,36886.56,Paid,False
+1058,2025-04-26,7.0,People,Staff Training,Human Resources,109206.8,133359.87,Paid,False
+1059,2025-11-26,1.0,Administration,Office Supplies,Marketing,10863.73,11449.07,Paid,False
+1060,2025-08-24,8.0,Administration,Software Subscriptions,Finance,25625.94,28161.38,Paid,False
+1061,2025-05-22,9.0,Administration,Software Subscriptions,Finance,14850.71,21135.9,Paid,False
+1062,2025-04-11,5.0,Utilities,Internet,Finance,33149.37,40652.15,Paid,False
+1063,2025-10-08,10.0,Administration,Software Subscriptions,Marketing,8991.28,12080.84,Pending,False
+1064,2025-12-09,,Occupancy,Service Charge,IT,14550.79,18009.96,Paid,False
+1065,2025-08-24,6.0,Logistics,Warehousing,Marketing,5845.07,6244.7,Overdue,False
+1066,2025-10-09,3.0,Marketing,Print Advertising,Administration,21603.11,21799.41,Paid,False
+1067,2025-08-27,6.0,Logistics,Warehousing,Operations,38184.73,43440.42,Pending,False
+1068,2025-05-07,8.0,Utilities,Internet,IT,21319.37,21596.06,Paid,False
+1069,2025-04-04,7.0,Marketing,Print Advertising,Operations,28411.64,26100.1,Paid,False
+1070,2025-04-19,11.0,Occupancy,Rent,Administration,24159.96,24364.58,Pending,False
+1071,2025-12-06,,Administration,Software Subscriptions,Finance,60004.45,68495.23,Paid,False
+1072,2025-04-28,12.0,Administration,Professional Fees,Operations,21269.27,24458.43,Paid,False
+1073,2025-07-31,13.0,Marketing,Print Advertising,Administration,11341.91,9051.1,Paid,False
+1074,2025-09-21,15.0,Administration,Software Subscriptions,Human Resources,29453.24,28422.59,Paid,False
+1075,2025-09-02,,Logistics,Delivery,Operations,10506.74,10283.52,Paid,False
+1076,2025-03-28,4.0,Occupancy,Service Charge,Finance,55196.52,55339.11,Paid,False
+1077,2025-01-16,9.0,Marketing,Print Advertising,IT,15218.92,20065.6,Paid,False
+1078,2025-03-14,6.0,Marketing,Print Advertising,Administration,15733.51,15688.06,Paid,False
+1079,2025-05-26,,Marketing,Digital Advertising,Marketing,36187.03,40521.79,Overdue,False
+1080,2025-12-28,4.0,Utilities,Water,Marketing,36430.47,46314.35,Paid,False
+1081,2025-10-20,6.0,Administration,Professional Fees,Administration,71002.33,102673.04,Paid,False
+1082,2025-11-26,5.0,Marketing,Digital Advertising,Human Resources,30228.96,34811.73,Paid,False
+1083,2025-02-13,3.0,Occupancy,Service Charge,Operations,36029.23,33380.58,Paid,False
+1084,2025-05-15,7.0,Utilities,Water,Operations,11763.33,15736.14,Paid,False
+1085,2025-07-01,9.0,Occupancy,Property Maintenance,Finance,41146.85,36772.57,Paid,False
+1086,2025-12-22,11.0,Utilities,Water,Human Resources,42281.22,52208.65,Overdue,False
+1087,2025-10-25,6.0,Logistics,Delivery,IT,34238.93,34500.15,Paid,False
+1088,2025-10-16,7.0,Logistics,Fuel,Marketing,105113.4,100699.07,Pending,False
+1089,2025-10-27,14.0,Occupancy,Service Charge,Administration,13788.66,12025.63,Pending,False
+1090,2025-10-29,10.0,Administration,Software Subscriptions,Human Resources,31199.33,28115.54,Paid,False
+1091,2025-02-18,7.0,Occupancy,Service Charge,Operations,13009.38,10751.56,Paid,False
+1092,2025-10-03,,Administration,Office Supplies,Operations,11582.22,11857.04,Overdue,False
+1093,2025-11-29,10.0,Utilities,Internet,Operations,7885.47,7798.77,Overdue,False
+1094,2025-10-26,4.0,Administration,Office Supplies,Administration,28733.46,26109.2,Paid,False
+1095,2025-11-26,3.0,People,Recruitment,Finance,16029.82,17045.48,Paid,False
+1096,2025-01-06,14.0,Marketing,Digital Advertising,Human Resources,34917.48,45383.98,Paid,False
+1097,2025-07-11,1.0,Marketing,Promotions,Marketing,8308.89,10665.0,Paid,False
+1098,2025-09-29,6.0,People,Staff Training,Administration,50277.48,48520.34,Paid,False
+1099,2025-07-12,,People,Salaries,Administration,51338.44,40745.69,Paid,False
+1100,2025-07-29,,Administration,Software Subscriptions,Marketing,14193.75,19123.58,Pending,False
+1101,2025-07-31,,Occupancy,Property Maintenance,IT,35565.58,35180.74,Paid,False
+1102,2025-01-25,9.0,People,Staff Training,IT,35000.05,38103.76,Paid,False
+1103,2025-08-01,2.0,Logistics,Fuel,Operations,32418.14,13332.44,Paid,False
+1104,2025-12-14,11.0,Administration,Office Supplies,Finance,54598.41,60241.74,Paid,False
+1105,2025-11-18,15.0,Utilities,Internet,Operations,22939.27,24973.72,Paid,False
+1106,2025-11-09,5.0,Marketing,Digital Advertising,IT,43227.1,44856.92,Paid,False
+1107,2025-10-02,2.0,People,Staff Training,Human Resources,37755.31,30710.9,Paid,False
+1108,2025-06-11,,People,Staff Training,Operations,13879.99,13010.74,Overdue,False
+1109,2025-10-12,5.0,Utilities,Internet,Marketing,42567.1,40248.02,Paid,False
+1110,2025-09-29,9.0,Marketing,Print Advertising,Human Resources,7390.25,6599.75,Paid,False
+1111,2025-12-31,9.0,Marketing,Promotions,IT,67316.61,64384.87,Overdue,False
+1112,2025-08-23,,Logistics,Warehousing,Operations,6581.0,7694.55,Paid,False
+1113,2025-07-09,6.0,Utilities,Water,Marketing,14921.8,15364.41,Pending,False
+1114,2025-06-14,6.0,Marketing,Digital Advertising,Administration,13376.85,8719.58,Paid,False
+1115,2025-02-19,7.0,Administration,Software Subscriptions,IT,5867.29,8070.27,Paid,False
+1116,2025-09-24,11.0,Marketing,Digital Advertising,Administration,105671.05,81888.68,Paid,False
+1117,2025-03-16,9.0,People,Staff Training,Operations,19538.71,15104.7,Paid,False
+1118,2025-05-17,4.0,People,Staff Training,Operations,12484.1,12922.25,Paid,False
+1119,2025-01-17,9.0,People,Staff Training,Administration,36564.45,52053.57,Paid,False
+1120,2025-02-17,15.0,People,Recruitment,Marketing,10080.2,8790.75,Paid,False
+1121,2025-07-03,7.0,Logistics,Warehousing,Finance,90468.23,103563.05,Paid,False
+1122,2025-11-28,7.0,Marketing,Promotions,Marketing,10536.91,14364.79,Paid,False
+1123,2025-09-27,,People,Staff Training,Administration,97421.91,107000.78,Pending,False
+1124,2025-09-30,5.0,Marketing,Print Advertising,Administration,10374.58,10048.14,Paid,False
+1125,2025-05-25,2.0,People,Recruitment,Finance,34631.71,22529.33,Paid,False
+1126,2025-10-15,15.0,Logistics,Fuel,Finance,30028.63,30046.33,Pending,False
+1127,2025-08-06,1.0,People,Staff Training,Marketing,18312.72,24373.58,Paid,False
+1128,2025-01-10,,Marketing,Digital Advertising,Human Resources,5108.83,4534.46,Paid,False
+1129,2025-07-25,2.0,Occupancy,Service Charge,Finance,5089.73,5499.97,Paid,False
+1130,2025-12-30,2.0,People,Staff Training,IT,27424.65,27110.25,Pending,False
+1131,2025-11-11,,Marketing,Print Advertising,Marketing,34204.15,29949.27,Paid,False
+1132,2025-11-07,1.0,Logistics,Warehousing,Marketing,13653.35,11067.91,Pending,False
+1133,2025-12-08,,Logistics,Warehousing,Marketing,18088.48,22463.17,Paid,False
+1134,2025-08-01,14.0,Logistics,Delivery,Operations,6718.0,7277.85,Paid,False
+1135,2025-09-04,9.0,Marketing,Digital Advertising,Finance,8577.43,8669.95,Paid,False
+1136,2025-09-18,13.0,Utilities,Electricity,Human Resources,13995.96,17938.74,Paid,False
+1137,2025-10-09,2.0,People,Recruitment,Human Resources,9505.81,9592.64,Paid,False
+1138,2025-05-21,10.0,People,,IT,95480.68,89921.95,Paid,False
+1139,2025-03-07,13.0,Administration,Software Subscriptions,IT,51120.99,50299.79,Paid,False
+1140,2025-01-26,10.0,Marketing,Digital Advertising,IT,92233.03,95583.12,Paid,False
+1141,2025-11-09,12.0,Occupancy,Service Charge,IT,19891.78,18569.13,Paid,False
+1142,2025-06-08,12.0,Utilities,Internet,Operations,3947.34,3632.3,Paid,False
+1143,2025-10-31,7.0,Administration,Software Subscriptions,IT,15489.18,18651.89,Pending,False
+1144,2025-07-24,13.0,People,Staff Training,Operations,80009.18,70767.61,Paid,False
+1145,2025-02-25,,Administration,Professional Fees,Finance,39597.25,55677.77,Paid,False
+1146,2025-06-06,9.0,Utilities,Electricity,Marketing,17330.61,17991.05,Paid,False
+1147,2025-04-04,3.0,Utilities,Water,Operations,30538.96,33873.68,Paid,False
+1148,2025-01-05,14.0,Logistics,Delivery,Finance,26495.59,33884.48,Paid,False
+1149,2025-10-07,,People,Recruitment,IT,16037.72,18045.41,Paid,False
+1150,2025-05-11,,Administration,Software Subscriptions,Administration,22524.92,24817.95,Paid,False
+1151,2025-12-30,,Marketing,Print Advertising,Marketing,23532.95,23653.81,Paid,False
+1152,2025-10-26,,People,Recruitment,Finance,14505.93,13972.17,Paid,False
+1153,2025-12-06,12.0,People,Salaries,Operations,14208.97,13147.57,Paid,False
+1154,2025-12-10,9.0,Marketing,Promotions,IT,20425.99,25894.08,Paid,False
+1155,2025-07-19,14.0,Utilities,Internet,IT,24868.96,27724.03,Paid,False
+1156,2025-10-21,13.0,People,Staff Training,Administration,22327.01,21215.15,Pending,False
+1157,2025-12-03,2.0,Utilities,Water,IT,36999.24,49703.68,Paid,False
+1158,2025-03-15,2.0,Utilities,Internet,Administration,45837.21,33064.52,Paid,False
+1159,2025-03-28,1.0,Occupancy,Rent,Marketing,25413.24,27031.16,Paid,False
+1160,2025-05-06,,Occupancy,Service Charge,Administration,35023.52,23568.6,Paid,False
+1161,2025-11-09,14.0,People,Recruitment,Finance,20959.23,18665.07,Paid,False
+1162,2025-06-16,,People,Salaries,Administration,41891.25,48454.96,Pending,False
+1163,2025-03-25,,Utilities,Electricity,Administration,25503.46,22449.27,Paid,False
+1164,2025-02-25,4.0,Logistics,Fuel,Finance,29611.76,30425.9,Paid,False
+1165,2025-03-03,15.0,Marketing,Print Advertising,Human Resources,73774.87,63463.19,Paid,False
+1166,2025-02-03,,Administration,Software Subscriptions,Marketing,4374.96,3567.84,Paid,False
+1167,2025-12-18,,Logistics,Delivery,Administration,29822.6,26169.67,Pending,False
+1168,2025-08-19,,Occupancy,Service Charge,IT,51739.26,72451.74,Paid,False
+1169,2025-04-25,3.0,Administration,Software Subscriptions,Administration,62932.08,54982.84,Paid,False
+1170,2025-02-26,2.0,Utilities,Water,Marketing,27478.76,29676.51,Paid,False
+1171,2025-06-13,13.0,Utilities,Internet,Operations,62212.15,86446.57,Paid,False
+1172,2025-01-16,15.0,Administration,Office Supplies,Administration,119514.69,101852.56,Paid,False
+1173,2025-08-06,7.0,Logistics,Warehousing,Administration,16626.43,20085.54,Paid,False
+1174,2025-05-01,4.0,Administration,Software Subscriptions,Operations,35474.36,33034.31,Paid,False
+1175,2025-03-10,,Marketing,Promotions,Finance,6700.33,8162.3,Pending,False
+1176,2025-05-21,12.0,Logistics,Delivery,Marketing,6210.5,7066.8,Paid,False
+1177,2025-03-23,3.0,Utilities,Water,Human Resources,40001.99,45456.41,Paid,False
+1178,2025-04-18,,Utilities,Internet,IT,33833.08,31272.12,Paid,False
+1179,2025-06-25,9.0,People,Recruitment,Marketing,27581.92,25452.93,Paid,False
+1180,2025-03-09,2.0,Utilities,Internet,Operations,16430.11,18232.57,Paid,False
+1181,2025-01-23,5.0,Occupancy,Rent,Administration,31056.44,29474.39,Pending,False
+1182,2025-11-13,5.0,Logistics,Delivery,Operations,1128.72,1492.91,Overdue,False
+1183,2025-02-13,13.0,People,Staff Training,Marketing,4633.39,5312.97,Paid,False
+1184,2025-12-14,14.0,Occupancy,Service Charge,Finance,32455.72,35585.72,Pending,False
+1185,2025-11-27,9.0,Administration,Office Supplies,Administration,14061.74,17903.64,Paid,False
+1186,2025-01-27,10.0,Utilities,Electricity,Human Resources,51224.26,61494.22,Paid,False
+1187,2025-11-21,6.0,Occupancy,Property Maintenance,Human Resources,58737.17,69519.7,Paid,False
+1188,2025-07-14,1.0,Utilities,Electricity,Human Resources,15264.96,18186.76,Paid,False
+1189,2025-11-01,7.0,Administration,Professional Fees,Finance,75966.77,72354.45,Paid,False
+1190,2025-12-04,3.0,Occupancy,Service Charge,Administration,9260.44,11206.07,Pending,False
+1191,2025-11-20,,Utilities,Internet,Administration,61057.14,55678.88,Paid,False
+1192,2025-03-21,12.0,People,Staff Training,Administration,7224.72,9814.28,Paid,False
+1193,2025-02-15,3.0,Occupancy,Property Maintenance,Operations,3302.75,4009.91,Paid,False
+1194,2025-07-26,,Occupancy,Rent,Marketing,12556.34,12599.98,Paid,False
+1195,2025-05-27,11.0,Occupancy,Rent,IT,27598.71,27387.11,Paid,False
+1196,2025-08-30,5.0,People,Recruitment,Administration,18422.21,25780.24,Paid,False
+1197,2025-04-13,15.0,Logistics,Delivery,Operations,146194.6,173860.99,Overdue,False
+1198,2025-09-14,,Administration,Software Subscriptions,Operations,20361.5,15523.26,Paid,False
+1199,2025-11-29,5.0,Logistics,Warehousing,Finance,24659.35,25462.05,Paid,False
+1200,2025-02-12,,Logistics,Delivery,Finance,9245.69,11258.16,Paid,False
+1201,2025-10-25,9.0,Logistics,Delivery,Administration,9637.16,7085.86,Paid,False
+1202,2025-02-11,10.0,Occupancy,Rent,Human Resources,11895.13,14278.63,Paid,False
+1203,2025-09-21,7.0,Utilities,Water,Finance,11007.83,11725.27,Overdue,False
+1204,2025-06-23,13.0,Logistics,Delivery,Administration,24764.08,19657.18,Paid,False
+1205,2025-03-13,4.0,Administration,Office Supplies,Operations,15821.77,20136.88,Paid,False
+1206,2025-04-09,1.0,Marketing,Print Advertising,Operations,10475.94,15257.02,Paid,False
+1207,2025-10-31,3.0,Marketing,Print Advertising,Finance,6251.26,6868.11,Paid,False
+1208,2025-12-12,9.0,Logistics,Fuel,Administration,5982.64,6583.7,Paid,False
+1209,2025-08-03,2.0,People,Recruitment,Administration,19677.5,17296.39,Overdue,False
+1210,2025-07-24,14.0,people,Staff Training,IT,20137.96,20909.28,Paid,False
+1211,2025-07-24,5.0,Administration,Software Subscriptions,Finance,38319.47,34589.94,Paid,False
+1212,2025-03-02,11.0,Occupancy,Rent,Finance,21739.48,25431.83,Paid,False
+1213,2025-10-29,10.0,Occupancy,Property Maintenance,Administration,58128.85,58386.68,Paid,False
+1214,2025-11-03,1.0,Logistics,Fuel,Marketing,8697.65,8222.56,Paid,False
+1215,2025-12-24,6.0,Utilities,Electricity,Finance,160976.76,178935.64,Paid,False
+1216,2025-09-18,12.0,Utilities,Internet,Operations,3063.19,3176.12,Pending,False
+1217,2025-06-24,9.0,People,Recruitment,IT,40457.8,33306.49,Paid,False
+1218,2025-11-03,3.0,Marketing,Print Advertising,IT,18773.23,25050.54,Paid,False
+1219,2025-05-12,8.0,Utilities,Internet,Operations,4283.2,4737.91,Overdue,False
+1220,2025-03-27,14.0,Administration,Software Subscriptions,Finance,5721.64,5270.71,Paid,False
+1221,2025-07-30,8.0,Marketing,Print Advertising,IT,27530.46,22720.44,Paid,False
+1222,2025-07-08,1.0,People,Recruitment,Marketing,39941.83,39200.76,Paid,False
+1223,2025-07-02,3.0,Utilities,Internet,Operations,9521.93,8865.52,Paid,False
+1224,2025-02-19,,People,Staff Training,Marketing,12771.62,13501.2,Paid,False
+1225,2025-02-15,8.0,Occupancy,Rent,Marketing,16462.04,17689.48,Paid,False
+1226,2025-08-02,6.0,Administration,Professional Fees,Operations,72228.23,86846.24,Paid,False
+1227,2025-02-22,4.0,Marketing,Digital Advertising,Human Resources,35675.31,45362.7,Paid,False
+1228,2025-08-07,9.0,Utilities,Electricity,Marketing,3948.47,4717.11,Paid,False
+1229,2025-03-06,3.0,Marketing,Promotions,Human Resources,12582.44,12157.27,Paid,False
+1230,2025-01-12,1.0,Marketing,Print Advertising,Finance,8711.01,10391.94,Paid,False
+1231,2025-02-19,7.0,Logistics,Delivery,Operations,19200.41,16847.07,Paid,False
+1232,2025-03-21,3.0,Marketing,Digital Advertising,Operations,10389.1,8042.06,Paid,False
+1233,2025-11-06,10.0,Utilities,Electricity,Operations,4713.88,4142.76,Paid,False
+1234,2025-06-19,1.0,Occupancy,Service Charge,IT,7162.7,8462.89,Paid,False
+1235,2025-10-23,3.0,Utilities,Internet,Administration,123569.92,136711.07,Pending,False
+1236,2025-05-29,,Marketing,Promotions,Marketing,35511.8,39151.54,Paid,False
+1237,2025-11-26,,Administration,Software Subscriptions,Operations,15584.32,17541.9,Paid,False
+1238,2025-07-30,14.0,Administration,Professional Fees,IT,25146.93,21106.23,Paid,False
+1239,2025-12-03,,Marketing,Digital Advertising,Human Resources,39177.68,35396.94,Paid,False
+1240,2025-12-27,,Occupancy,Service Charge,Operations,15066.71,15274.29,Paid,False
+1241,2025-05-11,,Marketing,Digital Advertising,Finance,29800.54,32639.3,Paid,False
+1242,2025-04-20,3.0,Marketing,Promotions,Marketing,32645.62,29953.01,Paid,False
+1243,2025-09-10,15.0,Marketing,Print Advertising,Administration,28533.83,29696.31,Paid,False
+1244,2025-09-06,1.0,Administration,Professional Fees,Operations,53913.39,48721.7,Paid,False
+1245,2025-05-07,13.0,Utilities,Internet,Marketing,30449.85,28800.42,Pending,False
+1246,2025-09-08,9.0,Administration,Office Supplies,Operations,17366.11,22612.5,Paid,False
+1247,2025-10-14,2.0,People,Salaries,Marketing,21184.3,25713.91,Paid,False
+1248,2025-05-24,5.0,Occupancy,Service Charge,IT,7759.81,8555.81,Paid,False
+1249,2025-05-22,15.0,Marketing,Digital Advertising,Human Resources,39891.74,41310.16,Overdue,False
+1250,2025-06-12,8.0,Administration,Professional Fees,Administration,5994.66,5452.2,Paid,False
+1251,2025-12-14,12.0,Administration,Office Supplies,Operations,2588.74,3204.26,Paid,False
+1252,2025-06-08,,Occupancy,Property Maintenance,Finance,18800.61,19865.71,Paid,False
+1253,2025-03-20,11.0,Administration,Office Supplies,Finance,45455.86,39952.63,Paid,False
+1254,2025-03-10,11.0,Logistics,Fuel,IT,22941.59,27231.18,Paid,False
+1255,2025-03-02,,Marketing,Print Advertising,Human Resources,52998.01,62865.5,Paid,False
+1256,2025-10-28,,People,Staff Training,Finance,13907.78,7805.42,Paid,False
+1257,2025-03-31,4.0,Administration,Software Subscriptions,Administration,47466.69,51496.25,Paid,False
+1258,2025-11-07,11.0,Occupancy,Rent,Human Resources,46531.02,66702.44,Paid,False
+1259,2025-03-31,10.0,Logistics,Fuel,IT,28346.49,24883.97,Paid,False
+1260,2025-08-30,,Occupancy,Service Charge,Administration,30417.65,29575.93,Pending,False
+1261,2025-07-20,15.0,Marketing,Print Advertising,Operations,42008.34,43898.08,Paid,False
+1262,2025-03-04,13.0,Logistics,Fuel,IT,5692.14,6506.34,Paid,False
+1263,2025-06-30,7.0,Utilities,Electricity,Marketing,8675.91,8061.44,Pending,False
+1264,2025-10-04,11.0,Marketing,Digital Advertising,Human Resources,7356.99,7994.98,Paid,False
+1265,2025-09-13,7.0,People,Staff Training,Operations,16663.26,20183.42,Paid,False
+1266,2025-12-16,,Marketing,Print Advertising,Administration,48147.47,51954.05,Paid,False
+1267,2025-04-02,10.0,Occupancy,Rent,Administration,21245.03,24481.53,Paid,False
+1268,2025-09-25,11.0,Marketing,Digital Advertising,Operations,16693.29,12683.76,Paid,False
+1269,2025-03-01,6.0,Occupancy,Rent,Operations,168302.4,177629.55,Paid,False
+1270,2025-03-02,6.0,Logistics,Fuel,Marketing,38437.25,36446.14,Paid,False
+1271,2025-04-01,13.0,People,Salaries,Operations,17515.36,17898.38,Paid,False
+1272,2025-10-04,12.0,Marketing,Print Advertising,Administration,118537.5,82143.06,Paid,False
+1273,2025-04-18,5.0,Administration,Software Subscriptions,Finance,60713.24,57445.08,Paid,False
+1274,2025-11-13,11.0,Utilities,Electricity,Marketing,26190.36,30552.88,Paid,False
+1275,2025-10-08,9.0,Administration,Software Subscriptions,Human Resources,45122.12,54389.57,Paid,False
+1276,2025-03-04,1.0,Occupancy,Property Maintenance,Human Resources,58631.12,68037.38,Paid,False
+1277,2025-03-19,7.0,Occupancy,Property Maintenance,Administration,15194.27,15692.26,Paid,False
+1278,2025-08-01,,Occupancy,Rent,Finance,12393.59,11087.59,Paid,False
+1279,2025-10-02,12.0,Marketing,Digital Advertising,Marketing,21489.62,28595.8,Paid,False
+1280,2025-02-05,14.0,Occupancy,Service Charge,Human Resources,11458.61,13164.21,Paid,False
+1281,2025-04-16,8.0,Utilities,Water,Operations,25894.38,28291.62,Paid,False
+1282,2025-01-12,11.0,Marketing,Promotions,Operations,27281.12,23595.53,Paid,False
+1283,2025-10-10,11.0,Utilities,Electricity,Human Resources,18997.05,21612.07,Paid,False
+1284,2025-02-04,,Marketing,Promotions,Administration,51216.25,51038.21,Paid,False
+1285,2025-01-19,2.0,Marketing,Digital Advertising,Marketing,131828.38,121670.64,Paid,False
+1286,2025-04-23,11.0,Utilities,Internet,Marketing,6518.75,5932.19,Paid,False
+1287,2025-05-22,4.0,People,Recruitment,IT,5485.22,4838.87,Paid,False
+1288,2025-01-04,6.0,People,Salaries,Operations,18753.25,16220.31,Paid,False
+1289,2025-06-25,,Logistics,Delivery,Finance,18834.9,20151.81,Paid,False
+1290,2025-12-15,5.0,Marketing,Promotions,Administration,65852.52,77814.49,Pending,False
+1291,2025-07-04,4.0,Administration,Office Supplies,Human Resources,46057.32,53978.69,Paid,False
+1292,2025-02-12,4.0,Occupancy,Property Maintenance,Marketing,132437.84,123686.14,Paid,False
+1293,2025-08-22,14.0,Administration,Professional Fees,Human Resources,32286.36,29325.35,Paid,False
+1294,2025-08-09,5.0,Occupancy,Rent,IT,12333.89,11555.96,Paid,False
+1295,2025-05-26,13.0,People,Staff Training,Marketing,48133.14,55974.0,Paid,False
+1296,2025-08-24,3.0,Occupancy,Rent,Administration,15854.89,10613.66,Paid,False
+1297,2025-01-14,12.0,Utilities,Electricity,Operations,170569.54,140527.56,Paid,False
+1298,2025-02-24,4.0,People,Recruitment,Marketing,51996.12,54391.76,Pending,False
+1299,2025-12-01,2.0,Administration,Software Subscriptions,Marketing,8782.67,10339.57,Overdue,False
+1300,2025-12-02,4.0,administration,Office Supplies,IT,15036.77,11018.84,Paid,False
+1301,2025-02-28,2.0,Occupancy,Property Maintenance,Finance,46225.08,50385.22,Paid,False
+1302,2025-04-16,14.0,Administration,Software Subscriptions,Operations,5410.78,7089.29,Paid,False
+1303,2025-02-09,3.0,Marketing,Print Advertising,Operations,104727.5,107947.01,Pending,False
+1304,2025-06-24,,Logistics,Warehousing,Finance,16557.9,15066.56,Paid,False
+1305,2025-01-08,11.0,People,Staff Training,Human Resources,14036.39,19251.22,Paid,False
+1306,2025-11-30,,Utilities,Water,Administration,9048.02,9490.75,Paid,False
+1307,2025-09-03,10.0,Administration,Software Subscriptions,Human Resources,14093.17,13799.0,Paid,False
+1308,2025-06-23,2.0,Logistics,Fuel,Finance,21298.88,22854.89,Paid,False
+1309,2025-09-19,11.0,Occupancy,Rent,Finance,23148.89,19259.03,Overdue,False
+1310,2025-12-28,13.0,Marketing,Digital Advertising,Finance,26181.79,28391.32,Pending,False
+1311,2025-01-14,10.0,Occupancy,Rent,Marketing,6695.37,6384.22,Paid,False
+1312,2025-03-30,6.0,Logistics,Fuel,Marketing,8722.99,7193.15,Pending,False
+1313,2025-02-07,,Occupancy,Property Maintenance,Human Resources,22924.13,24816.46,Paid,False
+1314,2025-04-12,10.0,People,Staff Training,Human Resources,7583.68,8519.44,Paid,False
+1315,2025-11-30,15.0,Logistics,Fuel,Operations,9103.95,9395.28,Paid,False
+1316,2025-12-23,15.0,Occupancy,Rent,Administration,55852.32,50434.67,Pending,False
+1317,2025-12-18,3.0,Utilities,Internet,Administration,31199.12,34702.36,Paid,False
+1318,2025-08-26,8.0,Marketing,Digital Advertising,Finance,27163.21,24379.7,Paid,False
+1319,2025-07-29,8.0,Utilities,Electricity,Operations,174203.18,182472.41,Paid,False
+1320,2025-12-23,14.0,Administration,Office Supplies,Human Resources,7275.12,6037.88,Pending,False
+1321,2025-12-09,13.0,Logistics,Warehousing,Operations,7902.7,9101.34,Paid,False
+1322,2025-01-25,9.0,Administration,Software Subscriptions,Human Resources,72242.77,84619.72,Paid,False
+1323,2025-02-13,1.0,People,Salaries,Marketing,6665.77,8267.98,Paid,False
+1324,2025-08-05,7.0,Logistics,Warehousing,Administration,53767.32,64236.28,Overdue,False
+1325,2025-12-16,3.0,Marketing,Digital Advertising,Operations,47109.32,40941.81,Overdue,False
+1326,2025-05-03,5.0,Logistics,Delivery,Finance,16835.58,19592.53,Paid,False
+1327,2025-09-10,12.0,Occupancy,Rent,Operations,37182.66,30957.53,Paid,False
+1328,2025-05-07,12.0,People,Salaries,Finance,18317.6,21916.94,Paid,False
+1329,2025-01-07,,Logistics,Fuel,Administration,53924.2,58613.62,Paid,False
+1330,2025-07-29,1.0,Administration,Professional Fees,Operations,48054.77,56668.3,Pending,False
+1331,2025-09-27,7.0,Marketing,Print Advertising,Human Resources,19847.24,17869.6,Paid,False
+1332,2025-04-23,15.0,Occupancy,Rent,Operations,30048.14,28765.3,Overdue,False
+1333,2025-11-12,9.0,People,Recruitment,Marketing,80036.75,76948.61,Pending,False
+1334,2025-02-02,2.0,People,Salaries,Human Resources,9312.57,7477.51,Overdue,False
+1335,2025-04-04,,Occupancy,Rent,Marketing,14613.06,17785.02,Paid,False
+1336,2025-05-05,8.0,Occupancy,Rent,IT,64045.93,59988.93,Paid,False
+1337,2025-03-04,7.0,Logistics,Warehousing,Marketing,52421.57,44002.37,Pending,False
+1338,2025-05-14,11.0,Logistics,Delivery,Marketing,38511.09,36031.95,Paid,False
+1339,2025-10-18,,Administration,Software Subscriptions,Finance,8826.66,7730.34,Paid,False
+1340,2025-07-29,10.0,Utilities,Electricity,Finance,126837.61,129995.38,Paid,False
+1341,2025-04-13,6.0,Utilities,Water,Marketing,11224.9,12536.13,Paid,False
+1342,2025-09-13,11.0,People,Salaries,IT,41716.08,42100.98,Paid,False
+1343,2025-09-07,,Marketing,Print Advertising,Finance,29367.93,31330.95,Paid,False
+1344,2025-06-22,4.0,Administration,Software Subscriptions,Marketing,65214.2,60123.32,Paid,False
+1345,2025-06-09,9.0,Logistics,Warehousing,Marketing,10690.48,10468.35,Paid,False
+1346,2025-12-25,8.0,Occupancy,Rent,Human Resources,20609.37,21218.11,Paid,False
+1347,2025-09-11,12.0,Logistics,Delivery,Marketing,20845.19,19046.18,Paid,False
+1348,2025-10-05,4.0,People,Recruitment,IT,87459.35,72224.77,Paid,False
+1349,2025-02-06,,People,Recruitment,IT,36198.07,44452.34,Overdue,False
+1350,2025-03-11,,Occupancy,Service Charge,Administration,18291.38,14841.75,Paid,False
+1351,2025-12-31,5.0,Utilities,Water,IT,46431.76,45485.4,Paid,False
+1352,2025-06-10,10.0,Logistics,Fuel,IT,40748.24,38527.27,Pending,False
+1353,2025-11-07,,Marketing,Promotions,Marketing,55687.25,43016.08,Paid,False
+1354,2025-11-26,2.0,Utilities,Electricity,Operations,69065.32,73918.16,Overdue,False
+1355,2025-07-30,8.0,Utilities,Internet,Finance,23827.55,21851.81,Paid,False
+1356,2025-12-15,1.0,Occupancy,Service Charge,Operations,71241.19,76846.18,Paid,False
+1357,2025-11-23,15.0,Logistics,Warehousing,Human Resources,3941.49,4375.92,Paid,False
+1358,2025-09-14,12.0,Marketing,Digital Advertising,Finance,119177.35,146301.79,Paid,False
+1359,2025-04-12,12.0,Occupancy,Rent,Administration,6433.06,7457.37,Paid,False
+1360,2025-01-31,15.0,People,Staff Training,IT,7368.81,9909.55,Paid,False
+1361,2025-11-22,12.0,Administration,Office Supplies,Finance,7161.02,7804.7,Paid,False
+1362,2025-04-29,8.0,Marketing,Promotions,Human Resources,8100.74,10577.31,Paid,False
+1363,2025-04-25,6.0,People,Salaries,Finance,80121.47,84395.82,Paid,False
+1364,2025-04-05,3.0,Marketing,Promotions,Administration,63043.73,68500.73,Paid,False
+1365,2025-05-02,,Administration,Software Subscriptions,IT,38861.14,41476.21,Paid,False
+1366,2025-04-25,2.0,Occupancy,Property Maintenance,Administration,43729.72,31955.24,Paid,False
+1367,2025-09-01,9.0,Utilities,Internet,IT,30457.36,36443.62,Pending,False
+1368,2025-04-18,12.0,People,Recruitment,Finance,10915.18,9312.75,Paid,False
+1369,2025-03-09,11.0,Logistics,Warehousing,Human Resources,9673.95,12502.01,Paid,False
+1370,2025-06-20,3.0,People,Staff Training,Operations,13551.05,12386.46,Paid,False
+1371,2025-12-13,12.0,Occupancy,Rent,Finance,42149.02,43187.77,Paid,False
+1372,2025-06-09,11.0,Marketing,Digital Advertising,Operations,155664.84,147909.15,Paid,False
+1373,2025-05-25,,Marketing,Promotions,Operations,116912.68,121767.22,Paid,False
+1374,2025-07-23,7.0,Utilities,Internet,Finance,19865.42,13805.34,Paid,False
+1375,2025-05-20,8.0,People,Staff Training,Administration,6734.65,5869.49,Paid,False
+1376,2025-02-11,2.0,People,Staff Training,Operations,14707.71,15549.3,Paid,False
+1377,2025-01-30,13.0,Occupancy,Rent,IT,10224.04,10306.25,Paid,False
+1378,2025-10-01,,Administration,Office Supplies,Operations,54386.82,59439.99,Paid,False
+1379,2025-11-15,5.0,Marketing,Promotions,Operations,7274.0,8497.2,Pending,False
+1380,2025-05-30,10.0,Utilities,Internet,Administration,5350.54,6982.94,Paid,False
+1381,2025-07-09,1.0,Logistics,Warehousing,Operations,66382.39,61337.17,Paid,False
+1382,2025-06-18,4.0,Utilities,Water,Human Resources,37179.42,43202.27,Paid,False
+1383,2025-04-24,3.0,People,Salaries,Administration,42280.77,62255.35,Paid,False
+1384,2025-09-30,9.0,Logistics,Warehousing,Marketing,43837.8,46600.19,Paid,False
+1385,2025-05-22,12.0,Administration,Software Subscriptions,Finance,16361.16,17012.34,Paid,False
+1386,2025-06-19,5.0,Administration,Professional Fees,Administration,17272.45,27107.45,Paid,False
+1387,2025-06-13,5.0,Marketing,Promotions,Finance,41511.49,47320.61,Paid,False
+1388,2025-08-09,4.0,Administration,Professional Fees,Finance,4917.75,6560.7,Pending,False
+1389,2025-03-10,4.0,Logistics,Fuel,Administration,46967.55,31591.37,Paid,False
+1390,2025-01-01,9.0,Administration,Software Subscriptions,Finance,17580.48,18844.06,Paid,False
+1391,2025-02-24,1.0,People,Recruitment,Operations,91779.08,86600.91,Paid,False
+1392,2025-03-31,2.0,Administration,Professional Fees,Marketing,12895.2,8395.98,Paid,False
+1393,2025-04-18,13.0,Marketing,Digital Advertising,Finance,9292.69,8078.82,Pending,False
+1394,2025-11-24,5.0,Marketing,Promotions,IT,15648.39,21282.81,Paid,False
+1395,2025-07-19,4.0,People,Recruitment,IT,17632.82,17013.9,Paid,False
+1396,2025-09-03,15.0,Occupancy,Service Charge,Finance,14000.37,14407.34,Paid,False
+1397,2025-01-25,14.0,Utilities,Internet,Operations,13925.4,13104.38,Paid,False
+1398,2025-08-04,,People,Staff Training,Human Resources,14795.89,16684.23,Overdue,False
+1399,2025-03-10,8.0,People,Recruitment,Operations,14202.36,12151.42,Paid,False
+1400,2025-07-13,,Administration,,Administration,80743.99,96478.57,Paid,False
+1401,2025-02-28,12.0,Administration,Software Subscriptions,Marketing,18172.82,15639.29,Pending,False
+1402,2025-09-28,4.0,Occupancy,Service Charge,Finance,19303.43,20154.51,Paid,False
+1403,2025-06-14,12.0,People,Recruitment,Operations,41862.15,41368.56,Paid,False
+1404,2025-06-22,4.0,Utilities,Water,Operations,51854.91,68757.53,Paid,False
+1405,2025-07-01,3.0,Administration,Office Supplies,Operations,18031.29,18875.38,Paid,False
+1406,2025-09-16,5.0,Logistics,Fuel,Administration,23063.16,20011.26,Paid,False
+1407,2025-07-30,6.0,Logistics,Delivery,Marketing,79040.33,92093.3,Paid,False
+1408,2025-03-01,10.0,Logistics,Fuel,Human Resources,51288.95,50640.51,Overdue,False
+1409,2025-10-07,1.0,Marketing,Promotions,Operations,45953.09,33722.6,Paid,False
+1410,2025-11-16,,Logistics,Warehousing,Administration,5301.66,6091.14,Paid,False
+1411,2025-03-30,,Administration,Office Supplies,Finance,26510.13,22208.55,Paid,False
+1412,2025-10-22,12.0,Logistics,Delivery,Operations,46854.81,50633.18,Paid,False
+1413,2025-08-15,,Utilities,Electricity,Human Resources,23967.99,25839.72,Paid,False
+1414,2025-02-23,15.0,Utilities,Electricity,Operations,14732.71,17294.45,Paid,False
+1415,2025-01-09,7.0,Utilities,Electricity,Marketing,5636.17,5911.39,Paid,False
+1416,2025-11-21,3.0,People,Recruitment,Operations,3719.42,4837.34,Paid,False
+1417,2025-11-19,12.0,Marketing,Digital Advertising,Human Resources,4408.54,3754.16,Paid,False
+1418,2025-12-01,4.0,Marketing,Print Advertising,Marketing,10760.46,11446.16,Paid,False
+1419,2025-05-21,3.0,Administration,Office Supplies,Marketing,83977.32,97275.13,Paid,False
+1420,2025-09-22,1.0,Administration,Office Supplies,IT,32448.68,24847.0,Paid,False
+1421,2025-06-05,1.0,Logistics,Delivery,Operations,16102.25,21329.56,Paid,False
+1422,2025-01-16,4.0,Occupancy,Service Charge,Finance,30201.74,24760.08,Paid,False
+1423,2025-01-16,12.0,People,Staff Training,Administration,14615.47,16059.5,Paid,False
+1424,2025-01-05,9.0,Marketing,Print Advertising,Administration,22525.09,23424.74,Paid,False
+1425,2025-01-01,5.0,Marketing,Promotions,Administration,28764.24,29395.16,Paid,False
+1426,2025-08-09,14.0,Utilities,Water,Finance,34333.57,38748.66,Paid,False
+1427,2025-11-22,10.0,Occupancy,Rent,Marketing,22786.34,14062.3,Paid,False
+1428,2025-11-13,4.0,Marketing,Print Advertising,Marketing,164829.61,234059.98,Paid,False
+1429,2025-07-28,4.0,People,Salaries,Human Resources,95460.61,82975.42,Paid,False
+1430,2025-10-13,,Occupancy,Service Charge,Operations,112601.72,142770.74,Paid,False
+1431,2025-10-17,,Utilities,Internet,Administration,36184.31,41358.45,Paid,False
+1432,2025-02-02,,Marketing,Promotions,Finance,22685.47,23342.28,Paid,False
+1433,2025-02-24,13.0,Occupancy,Rent,Finance,20921.8,19069.5,Paid,False
+1434,2025-06-19,7.0,People,Recruitment,Human Resources,36103.72,34913.61,Paid,False
+1435,2025-06-28,,Occupancy,Service Charge,Operations,6114.94,7707.48,Paid,False
+1436,2025-10-27,,Utilities,Water,Marketing,12195.8,15605.04,Paid,False
+1437,2025-10-16,3.0,Logistics,Warehousing,Human Resources,14271.42,17043.69,Paid,False
+1438,2025-07-25,4.0,Occupancy,Property Maintenance,IT,22466.53,17580.03,Paid,False
+1439,2025-09-12,,Logistics,Delivery,Human Resources,18906.47,21641.9,Overdue,False
+1440,2025-02-26,6.0,Logistics,Fuel,Finance,20622.62,25566.48,Paid,False
+1441,2025-05-05,13.0,Logistics,Delivery,Human Resources,11016.2,11451.92,Paid,False
+1442,2025-04-04,8.0,Logistics,Fuel,Human Resources,90057.14,99534.97,Paid,False
+1443,2025-01-25,7.0,People,Staff Training,IT,39058.29,44472.16,Pending,False
+1444,2025-07-15,3.0,Occupancy,Rent,Administration,16991.13,14983.3,Paid,False
+1445,2025-09-26,11.0,Administration,Office Supplies,Operations,15471.51,16538.78,Paid,False
+1446,2025-08-13,9.0,Administration,Software Subscriptions,IT,13002.51,14598.91,Paid,False
+1447,2025-12-09,11.0,Logistics,Warehousing,Finance,46433.04,34874.1,Paid,False
+1448,2025-06-24,12.0,Marketing,Digital Advertising,Marketing,17070.96,17800.55,Paid,False
+1449,2025-07-02,13.0,Marketing,Promotions,IT,15638.71,15607.49,Paid,False
+1450,2025-10-27,2.0,Administration,Software Subscriptions,IT,30255.51,31832.36,Paid,False
+1451,2025-07-21,1.0,People,Staff Training,Human Resources,12804.77,14546.72,Paid,False
+1452,2025-01-23,13.0,Occupancy,Service Charge,Administration,49129.16,42544.17,Paid,False
+1453,2025-05-17,5.0,Occupancy,Property Maintenance,IT,73402.18,72105.16,Paid,False
+1454,2025-05-15,4.0,Marketing,Print Advertising,Administration,39040.28,43708.57,Paid,False
+1455,2025-08-16,5.0,Marketing,Digital Advertising,Operations,19065.97,25741.97,Pending,False
+1456,2025-03-29,,Logistics,Delivery,Finance,29361.92,29243.38,Paid,False
+1457,2025-11-24,3.0,People,Salaries,Finance,19467.52,23273.85,Paid,False
+1458,2025-10-21,7.0,Occupancy,Service Charge,Operations,12303.24,10936.72,Overdue,False
+1459,2025-10-17,2.0,Administration,Software Subscriptions,Finance,10407.79,9944.22,Paid,False
+1460,2025-07-28,11.0,Administration,Office Supplies,IT,17559.85,13963.86,Paid,False
+1461,2025-12-25,2.0,Utilities,Water,Administration,52544.48,51918.79,Paid,False
+1462,2025-12-27,5.0,Occupancy,Rent,Marketing,59525.27,56468.81,Paid,False
+1463,2025-12-20,4.0,Marketing,Promotions,IT,21700.54,31097.9,Paid,False
+1464,2025-07-18,11.0,Utilities,Water,IT,10749.68,11284.32,Paid,False
+1465,2025-02-14,11.0,Logistics,Delivery,Administration,28933.87,32168.84,Paid,False
+1466,2025-09-03,12.0,Marketing,Print Advertising,IT,31953.92,38695.49,Paid,False
+1467,2025-12-12,12.0,Logistics,Delivery,Marketing,15447.79,12400.94,Paid,False
+1468,2025-11-24,,People,Salaries,IT,42765.05,49882.84,Paid,False
+1469,2025-03-29,7.0,Marketing,Print Advertising,Operations,46663.05,46343.42,Paid,False
+1470,2025-04-17,8.0,Occupancy,Property Maintenance,Operations,72886.69,239689.215,Pending,True
+1471,2025-11-10,9.0,Utilities,Internet,Human Resources,11204.28,14898.28,Paid,False
+1472,2025-11-08,2.0,Logistics,Fuel,Marketing,40535.6,33377.31,Paid,False
+1473,2025-05-13,1.0,Administration,Software Subscriptions,IT,69923.03,77287.16,Paid,False
+1474,2025-04-18,8.0,Marketing,Promotions,Operations,8852.2,11285.62,Paid,False
+1475,2025-08-24,3.0,People,Staff Training,Marketing,18347.29,22392.1,Paid,False
+1476,2025-11-07,13.0,People,Recruitment,IT,56469.65,62339.83,Paid,False
+1477,2025-11-21,1.0,Administration,Professional Fees,Marketing,20312.17,22360.18,Paid,False
+1478,2025-10-08,9.0,Occupancy,Service Charge,Human Resources,18374.08,19139.86,Paid,False
+1479,2025-07-03,3.0,Administration,Office Supplies,Operations,40198.06,40231.39,Paid,False
+1480,2025-01-05,6.0,Administration,Software Subscriptions,Human Resources,17111.15,14217.75,Paid,False
+1481,2025-04-02,6.0,Utilities,Electricity,Human Resources,4824.46,5596.21,Paid,False
+1482,2025-04-30,9.0,Utilities,Water,Human Resources,6954.66,3721.1,Paid,False
+1483,2025-03-24,7.0,Logistics,Warehousing,Administration,83502.92,80337.15,Paid,False
+1484,2025-08-14,,Occupancy,Rent,Finance,33148.51,45487.0,Paid,False
+1485,2025-12-03,,Utilities,Internet,Marketing,19242.84,17488.3,Paid,False
+1486,2025-09-30,3.0,Utilities,Water,Administration,44388.33,44817.31,Paid,False
+1487,2025-09-29,,Logistics,Warehousing,Administration,13165.11,16081.4,Paid,False
+1488,2025-08-13,14.0,Occupancy,Rent,Marketing,51344.3,45332.32,Paid,False
+1489,2025-08-02,2.0,People,Staff Training,Administration,10408.85,14988.64,Paid,False
+1490,2025-12-18,4.0,Logistics,Warehousing,Human Resources,28109.02,34305.81,Paid,False
+1491,2025-07-15,,Occupancy,Property Maintenance,Finance,29239.59,24181.9,Paid,False
+1492,2025-07-23,4.0,Occupancy,Service Charge,Administration,15765.38,17415.93,Paid,False
+1493,2025-11-03,4.0,Marketing,Promotions,Finance,7677.0,5572.18,Paid,False
+1494,2025-01-05,8.0,Marketing,Print Advertising,Operations,22298.16,20644.44,Paid,False
+1495,2025-05-23,9.0,People,Salaries,Finance,25720.17,20712.13,Paid,False
+1496,2025-04-11,8.0,Occupancy,Rent,Operations,16371.86,11406.64,Overdue,False
+1497,2025-03-18,15.0,Logistics,Delivery,Human Resources,8727.79,10023.1,Paid,False
+1498,2025-11-20,15.0,Administration,Office Supplies,Human Resources,36615.29,42459.44,Paid,False
+1499,2025-03-18,12.0,Utilities,Water,IT,22903.23,28511.08,Paid,False
+1500,2025-09-05,,Logistics,Warehousing,Operations,101508.39,106531.02,Paid,False
+1501,2025-09-04,10.0,Administration,Office Supplies,Finance,59056.72,62524.67,Paid,False
+1502,2025-02-22,4.0,Utilities,Water,IT,19685.44,13868.29,Paid,False
+1503,2025-11-11,11.0,Logistics,Delivery,Marketing,9358.29,13064.92,Paid,False
+1504,2025-11-08,14.0,Marketing,Print Advertising,Human Resources,68264.54,70386.02,Paid,False
+1505,2025-07-22,1.0,Utilities,Electricity,Human Resources,20069.78,23288.04,Paid,False
+1506,2025-01-01,2.0,Administration,Professional Fees,Operations,47827.32,56730.26,Overdue,False
+1507,2025-06-16,8.0,Utilities,Electricity,Marketing,32336.69,30160.33,Paid,False
+1508,2025-08-27,7.0,Occupancy,Rent,IT,16414.39,17838.81,Paid,False
+1509,2025-06-25,13.0,People,Salaries,Administration,18901.3,19105.83,Paid,False
+1510,2025-04-03,4.0,People,Recruitment,Finance,31372.21,37116.99,Paid,False
+1511,2025-02-20,13.0,Utilities,Internet,Marketing,11014.47,10728.16,Paid,False
+1512,2025-02-02,10.0,Marketing,Digital Advertising,Administration,65537.49,64030.07,Paid,False
+1513,2025-04-24,1.0,Occupancy,Service Charge,Finance,38491.15,44316.75,Paid,False
+1514,2025-04-09,14.0,administration,Office Supplies,IT,65009.4,68536.57,Pending,False
+1515,2025-03-04,7.0,Occupancy,Rent,Human Resources,42222.19,40494.64,Paid,False
+1516,2025-12-16,,Marketing,Promotions,Administration,4134.99,3922.54,Paid,False
+1517,2025-08-23,6.0,Administration,Professional Fees,Human Resources,9478.58,8511.1,Pending,False
+1518,2025-01-30,,Logistics,Fuel,Human Resources,14651.51,14827.03,Paid,False
+1519,2025-03-08,10.0,Logistics,Fuel,Finance,124127.02,135515.28,Paid,False
+1520,2025-11-04,2.0,Logistics,Fuel,Administration,78819.81,115133.11,Paid,False
+1521,2025-11-14,5.0,Marketing,Print Advertising,Marketing,74580.29,94254.63,Paid,False
+1522,2025-02-26,5.0,Marketing,Digital Advertising,Operations,29018.66,24031.23,Paid,False
+1523,2025-09-14,14.0,Marketing,Print Advertising,Human Resources,8684.24,10951.04,Paid,False
+1524,2025-09-19,9.0,Marketing,Print Advertising,IT,26773.33,28155.34,Paid,False
+1525,2025-01-16,14.0,Marketing,Promotions,Human Resources,38251.3,27746.05,Overdue,False
+1526,2025-06-24,,Administration,Office Supplies,Marketing,266854.09,282745.36,Paid,False
+1527,2025-05-25,,Occupancy,Service Charge,Human Resources,57926.75,59797.18,Paid,False
+1528,2025-03-23,6.0,Administration,Software Subscriptions,Human Resources,22707.21,20692.79,Paid,False
+1529,2025-02-16,8.0,Utilities,Internet,Administration,64818.78,75389.33,Paid,False
+1530,2025-07-23,11.0,Administration,Software Subscriptions,Finance,26809.38,30448.63,Paid,False
+1531,2025-09-09,7.0,People,Recruitment,Finance,32271.45,32814.31,Paid,False
+1532,2025-04-04,5.0,Occupancy,Property Maintenance,Marketing,6371.91,6001.12,Paid,False
+1533,2025-05-25,1.0,Administration,Software Subscriptions,Administration,54659.61,46233.22,Paid,False
+1534,2025-12-02,14.0,People,Recruitment,Operations,23593.42,28576.64,Paid,False
+1535,2025-06-12,11.0,Administration,Software Subscriptions,Human Resources,16385.21,15720.78,Paid,False
+1536,2025-12-05,1.0,Utilities,Water,Marketing,19415.13,22635.37,Paid,False
+1537,2025-12-09,13.0,Logistics,Warehousing,Operations,53178.96,36844.3,Pending,False
+1538,2025-11-20,15.0,Marketing,Print Advertising,IT,5842.59,4368.82,Paid,False
+1539,2025-10-25,9.0,People,Staff Training,Administration,17780.34,12022.26,Paid,False
+1540,2025-01-27,12.0,Administration,Office Supplies,Administration,6300.31,9075.4,Pending,False
+1541,2025-10-14,5.0,Marketing,Print Advertising,Marketing,33633.95,32544.13,Pending,False
+1542,2025-05-10,1.0,Administration,Software Subscriptions,IT,26787.51,24211.11,Paid,False
+1543,2025-01-31,,Utilities,Electricity,Administration,42159.62,53065.98,Paid,False
+1544,2025-12-05,9.0,Marketing,Digital Advertising,Human Resources,12066.97,13978.38,Pending,False
+1545,2025-06-02,,Occupancy,Service Charge,Finance,11928.69,10548.19,Paid,False
+1546,2025-06-18,4.0,Administration,Software Subscriptions,Administration,15795.33,13340.33,Paid,False
+1547,2025-06-26,12.0,Marketing,Digital Advertising,Administration,23609.76,30854.44,Paid,False
+1548,2025-09-25,,Utilities,Internet,Operations,31388.65,22370.46,Paid,False
+1549,2025-03-01,15.0,People,Staff Training,Finance,11046.4,14240.47,Paid,False
+1550,2025-12-21,7.0,Administration,Software Subscriptions,Marketing,76707.19,78804.13,Paid,False
+1551,2025-05-20,7.0,Utilities,Water,Human Resources,8901.03,8963.97,Paid,False
+1552,2025-01-28,2.0,Marketing,Promotions,Marketing,3351.12,3166.46,Pending,False
+1553,2025-09-02,,Occupancy,Service Charge,Operations,33891.21,43811.27,Paid,False
+1554,2025-04-23,12.0,Administration,Professional Fees,IT,40795.32,48692.93,Paid,False
+1555,2025-02-28,5.0,Marketing,Digital Advertising,Marketing,9466.29,8097.17,Paid,False
+1556,2025-02-17,4.0,People,Recruitment,Operations,33856.24,32925.2,Pending,False
+1557,2025-08-22,3.0,Administration,Software Subscriptions,IT,5875.73,7442.34,Pending,False
+1558,2025-07-11,,Utilities,Water,Operations,26530.05,29859.65,Paid,False
+1559,2025-09-09,6.0,People,Salaries,Finance,20169.78,20783.56,Paid,False
+1560,2025-12-17,10.0,Utilities,Water,IT,175714.43,130098.82,Pending,False
+1561,2025-12-05,9.0,Logistics,Delivery,Human Resources,15748.27,20858.79,Overdue,False
+1562,2025-09-06,6.0,Administration,Office Supplies,Operations,38716.46,31973.86,Paid,False
+1563,2025-11-19,8.0,Logistics,Fuel,Administration,10512.26,12015.66,Paid,False
+1564,2025-04-29,8.0,People,Staff Training,Administration,53261.58,58040.11,Paid,False
+1565,2025-11-24,13.0,Occupancy,Rent,Marketing,46690.79,33007.14,Paid,False
+1566,2025-12-11,6.0,Utilities,Electricity,Finance,11250.51,10918.74,Paid,False
+1567,2025-11-21,13.0,Marketing,Digital Advertising,Marketing,35891.55,49647.32,Paid,False
+1568,2025-04-07,,Occupancy,Rent,IT,51659.16,53904.17,Paid,False
+1569,2025-05-05,8.0,Logistics,Warehousing,Marketing,11810.86,14566.9,Paid,False
+1570,2025-09-01,,Logistics,Fuel,Marketing,31133.62,31969.2,Paid,False
+1571,2025-03-24,5.0,Logistics,Delivery,Operations,5260.84,6022.83,Paid,False
+1572,2025-06-11,6.0,Marketing,Digital Advertising,Administration,24432.43,30559.25,Paid,False
+1573,2025-06-04,3.0,Utilities,Electricity,Human Resources,42880.4,40815.26,Paid,False
+1574,2025-06-01,,Marketing,Digital Advertising,Operations,3937.59,3686.97,Paid,False
+1575,2025-02-01,15.0,Administration,Office Supplies,Administration,8386.44,8696.89,Paid,False
+1576,2025-11-20,9.0,Administration,Office Supplies,Finance,38547.47,45970.35,Paid,False
+1577,2025-03-23,2.0,Administration,Software Subscriptions,Human Resources,24128.26,28906.8,Paid,False
+1578,2025-11-16,13.0,People,Salaries,Marketing,58790.29,62158.42,Paid,False
+1579,2025-06-29,1.0,Marketing,Print Advertising,Human Resources,11074.87,10546.17,Paid,False
+1580,2025-10-11,1.0,People,Salaries,Operations,38081.48,37611.68,Paid,False
+1581,2025-08-01,12.0,Utilities,Water,Marketing,137972.68,173047.82,Paid,False
+1582,2025-06-23,7.0,Administration,Professional Fees,IT,41134.59,34219.95,Paid,False
+1583,2025-10-11,12.0,Marketing,Promotions,Marketing,14647.56,17294.17,Paid,False
+1584,2025-04-26,4.0,Administration,Office Supplies,Human Resources,4336.53,3338.82,Paid,False
+1585,2025-01-28,8.0,Logistics,Fuel,Finance,26147.79,20605.91,Paid,False
+1586,2025-10-30,11.0,People,Staff Training,Operations,11479.15,14363.27,Paid,False
+1587,2025-05-11,12.0,People,Salaries,Administration,176912.58,211030.27,Paid,False
+1588,2025-04-01,14.0,People,Salaries,Administration,25532.65,32680.82,Paid,False
+1589,2025-11-02,6.0,Occupancy,Property Maintenance,IT,40956.44,28891.93,Paid,False
+1590,2025-07-31,4.0,People,Salaries,Human Resources,79106.86,99858.16,Paid,False
+1591,2025-03-28,8.0,Administration,Professional Fees,Operations,16999.93,15861.49,Pending,False
+1592,2025-10-08,14.0,Logistics,Warehousing,Human Resources,101575.59,108965.94,Paid,False
+1593,2025-02-23,15.0,Marketing,Print Advertising,Operations,67885.18,65327.19,Pending,False
+1594,2025-06-09,11.0,Marketing,Digital Advertising,Administration,9650.91,8221.05,Paid,False
+1595,2025-12-25,6.0,Occupancy,Property Maintenance,Operations,11186.1,12152.69,Paid,False
+1596,2025-04-24,11.0,Occupancy,Property Maintenance,Operations,17543.71,18938.96,Paid,False
+1597,2025-01-24,10.0,Logistics,Fuel,Marketing,120894.01,117754.22,Paid,False
+1598,2025-05-28,,Occupancy,Property Maintenance,Human Resources,40322.16,42891.3,Paid,False
+1599,2025-06-21,9.0,Logistics,Warehousing,Finance,23019.47,26222.22,Paid,False
+1600,2025-09-09,10.0,People,Recruitment,Administration,49573.28,63067.27,Paid,False
+1601,2025-03-13,6.0,Administration,Office Supplies,Human Resources,112806.03,132229.71,Paid,False
+1602,2025-09-13,4.0,Logistics,Warehousing,Operations,32608.6,32815.74,Paid,False
+1603,2025-10-15,7.0,Administration,Professional Fees,Human Resources,6007.78,5780.76,Paid,False
+1604,2025-05-30,5.0,Marketing,Print Advertising,Administration,22404.05,26206.55,Paid,False
+1605,2025-04-23,3.0,People,Staff Training,Operations,34449.7,34725.94,Paid,False
+1606,2025-01-18,,Marketing,Print Advertising,IT,6400.64,8420.42,Paid,False
+1607,2025-02-23,2.0,Occupancy,Service Charge,Operations,9867.96,12486.77,Paid,False
+1608,2025-04-30,,Occupancy,Service Charge,Finance,28280.45,33774.81,Paid,False
+1609,2025-03-12,8.0,Marketing,Digital Advertising,Human Resources,10268.83,11352.51,Paid,False
+1610,2025-05-30,5.0,Marketing,Digital Advertising,Human Resources,31292.3,36143.28,Paid,False
+1611,2025-03-07,15.0,Administration,Software Subscriptions,Human Resources,4105.34,5280.49,Paid,False
+1612,2025-10-13,11.0,People,Salaries,IT,33750.26,41416.45,Paid,False
+1613,2025-04-26,5.0,Logistics,Delivery,Administration,12221.88,14646.13,Paid,False
+1614,2025-04-14,7.0,Logistics,Fuel,Finance,23388.0,19094.57,Paid,False
+1615,2025-11-23,8.0,Occupancy,Rent,Administration,41924.72,53623.73,Paid,False
+1616,2025-02-23,,Occupancy,Rent,IT,20619.7,16646.72,Paid,False
+1617,2025-12-18,9.0,Administration,Software Subscriptions,Finance,8567.22,11049.21,Paid,False
+1618,2025-04-13,,Occupancy,Property Maintenance,Operations,42781.12,44486.06,Paid,False
+1619,2025-11-27,12.0,Administration,Professional Fees,Operations,9242.89,8899.88,Paid,False
+1620,2025-11-13,11.0,Utilities,Internet,Finance,34627.85,28622.66,Overdue,False
+1621,2025-04-29,14.0,Logistics,Fuel,Human Resources,7464.56,6820.46,Paid,False
+1622,2025-02-05,,Logistics,Delivery,Operations,15237.06,16071.55,Paid,False
+1623,2025-09-17,9.0,People,Salaries,Human Resources,20570.19,15022.26,Paid,False
+1624,2025-12-31,11.0,Utilities,Internet,Human Resources,6179.61,7527.61,Paid,False
+1625,2025-04-08,,Logistics,Warehousing,Operations,35252.82,33892.13,Paid,False
+1626,2025-08-18,15.0,Occupancy,Rent,Operations,111142.68,132405.6,Paid,False
+1627,2025-10-15,6.0,People,Recruitment,Administration,45932.74,56276.34,Paid,False
+1628,2025-11-23,2.0,People,Staff Training,Human Resources,394236.05,371701.92,Paid,False
+1629,2025-05-18,6.0,Logistics,Warehousing,Human Resources,12546.98,18295.91,Paid,False
+1630,2025-02-27,10.0,Administration,Office Supplies,Human Resources,40038.27,44280.1,Paid,False
+1631,2025-05-17,5.0,Utilities,Electricity,Operations,12886.22,9415.45,Pending,False
+1632,2025-12-18,9.0,Logistics,Fuel,Marketing,25238.0,33964.16,Paid,False
+1633,2025-06-07,9.0,Utilities,Water,Administration,22604.99,22345.99,Pending,False
+1634,2025-01-07,13.0,Logistics,Fuel,Administration,82421.98,103041.97,Pending,False
+1635,2025-07-06,,People,Salaries,Finance,34456.61,37071.9,Paid,False
+1636,2025-01-01,5.0,Administration,Professional Fees,Operations,16345.23,19036.01,Paid,False
+1637,2025-10-31,11.0,People,Salaries,Marketing,27630.2,25911.28,Paid,False
+1638,2025-06-19,7.0,Marketing,Promotions,IT,19335.94,22325.71,Overdue,False
+1639,2025-01-07,1.0,Administration,Software Subscriptions,Finance,13447.98,13420.76,Paid,False
+1640,2025-10-07,7.0,Marketing,Promotions,Human Resources,32817.82,40645.79,Paid,False
+1641,2025-01-19,,Marketing,Digital Advertising,Administration,49653.59,53246.39,Paid,False
+1642,2025-08-04,10.0,Administration,Office Supplies,Marketing,16645.71,19397.79,Paid,False
+1643,2025-06-26,3.0,Logistics,Delivery,Marketing,117859.84,109304.44,Paid,False
+1644,2025-12-06,,Logistics,Delivery,Operations,16515.56,14266.05,Paid,False
+1645,2025-03-12,1.0,Utilities,Internet,Human Resources,51734.52,51049.42,Paid,False
+1646,2025-06-02,7.0,Occupancy,Property Maintenance,Administration,119213.34,149307.63,Paid,False
+1647,2025-07-17,,Marketing,Print Advertising,IT,96299.77,110898.8,Paid,False
+1648,2025-05-13,13.0,Administration,Professional Fees,Finance,29138.34,43040.81,Paid,False
+1649,2025-09-05,1.0,Administration,Software Subscriptions,IT,36130.71,26610.79,Pending,False
+1650,2025-04-04,11.0,Marketing,Print Advertising,Administration,8993.09,8467.85,Pending,False
+1651,2025-10-06,5.0,Marketing,Digital Advertising,Marketing,51621.33,51646.1,Overdue,False
+1652,2025-05-11,14.0,Administration,Professional Fees,Finance,51812.52,64647.34,Paid,False
+1653,2025-05-25,10.0,Logistics,Fuel,Administration,69487.35,64569.03,Paid,False
+1654,2025-09-10,,Administration,Professional Fees,Marketing,44185.07,45443.85,Overdue,False
+1655,2025-03-03,,People,Recruitment,IT,22165.61,21552.0,Paid,False
+1656,2025-01-24,11.0,Occupancy,Rent,Administration,77845.74,89387.23,Paid,False
+1657,2025-10-15,10.0,People,Recruitment,Marketing,11247.39,10525.9,Paid,False
+1658,2025-05-16,6.0,Logistics,Delivery,Operations,6229.87,6352.18,Pending,False
+1659,2025-05-23,,Logistics,Fuel,Finance,75051.29,70057.0,Paid,False
+1660,2025-01-03,9.0,Utilities,Water,Operations,17076.39,19412.02,Paid,False
+1661,2025-11-10,9.0,Marketing,Digital Advertising,IT,327473.31,263904.92,Paid,False
+1662,2025-03-11,13.0,Administration,Software Subscriptions,Marketing,16220.08,15311.03,Paid,False
+1663,2025-11-12,3.0,People,Salaries,Marketing,18615.25,20531.75,Paid,False
+1664,2025-02-06,5.0,Logistics,Warehousing,Marketing,27952.2,33834.27,Pending,False
+1665,2025-10-13,5.0,Occupancy,Service Charge,Marketing,43981.25,47762.5,Paid,False
+1666,2025-04-09,7.0,Utilities,Electricity,Marketing,85352.01,87623.6,Paid,False
+1667,2025-03-12,4.0,Administration,Professional Fees,Operations,19872.14,19503.44,Paid,False
+1668,2025-05-18,15.0,Occupancy,Service Charge,Marketing,21126.65,18733.26,Paid,False
+1669,2025-10-15,,Occupancy,Property Maintenance,IT,28354.81,30813.41,Paid,False
+1670,2025-06-16,15.0,Occupancy,Rent,IT,27127.78,32638.85,Paid,False
+1671,2025-08-17,4.0,Marketing,Print Advertising,Human Resources,109824.84,126499.58,Paid,False
+1672,2025-11-05,12.0,Marketing,Print Advertising,Finance,56055.97,64730.83,Paid,False
+1673,2025-02-28,13.0,Administration,Professional Fees,Marketing,15345.78,15921.89,Paid,False
+1674,2025-04-17,13.0,Utilities,Water,Operations,33737.06,32677.01,Pending,False
+1675,2025-01-04,11.0,People,Staff Training,Human Resources,43789.04,39595.73,Paid,False
+1676,2025-10-06,1.0,Marketing,Print Advertising,IT,11293.04,10117.64,Paid,False
+1677,2025-09-03,7.0,Logistics,Warehousing,Administration,54346.74,64002.38,Pending,False
+1678,2025-01-27,,Utilities,Internet,Marketing,85956.27,95698.24,Paid,False
+1679,2025-03-23,1.0,Occupancy,Rent,Administration,12828.76,12605.56,Paid,False
+1680,2025-04-27,2.0,People,Salaries,Human Resources,4584.74,4280.97,Pending,False
+1681,2025-07-14,15.0,Utilities,Internet,Human Resources,42246.01,46164.52,Paid,False
+1682,2025-07-22,3.0,Marketing,Print Advertising,Human Resources,61192.85,60118.34,Paid,False
+1683,2025-08-07,5.0,Administration,Office Supplies,Operations,8056.71,9190.18,Paid,False
+1684,2025-03-19,8.0,People,Staff Training,Finance,8986.14,9822.75,Paid,False
+1685,2025-10-10,,Administration,Professional Fees,Administration,56712.35,48456.78,Paid,False
+1686,2025-08-16,7.0,Logistics,Delivery,Human Resources,49484.68,52478.33,Paid,False
+1687,2025-05-24,12.0,Marketing,Digital Advertising,Finance,16865.64,21493.46,Pending,False
+1688,2025-07-23,13.0,Occupancy,Service Charge,Finance,10182.45,7857.84,Paid,False
+1689,2025-07-12,,Logistics,Delivery,Administration,16300.06,17709.37,Paid,False
+1690,2025-06-12,,Utilities,Electricity,Marketing,19592.39,19409.96,Paid,False
+1691,2025-11-13,5.0,Occupancy,Property Maintenance,Administration,23139.38,25865.41,Paid,False
+1692,2025-08-09,14.0,Marketing,Digital Advertising,Marketing,7435.6,10412.8,Paid,False
+1693,2025-01-24,4.0,Logistics,Warehousing,IT,34594.19,47505.26,Paid,False
+1694,2025-11-20,2.0,Marketing,Digital Advertising,Marketing,34448.26,37947.46,Paid,False
+1695,2025-06-07,14.0,Occupancy,Property Maintenance,Administration,9979.29,10073.71,Paid,False
+1696,2025-02-07,8.0,Occupancy,Property Maintenance,Marketing,73350.41,95277.32,Paid,False
+1697,2025-07-29,4.0,Marketing,Promotions,IT,57735.65,67470.73,Paid,False
+1698,2025-12-12,7.0,People,Recruitment,IT,21695.26,32268.24,Paid,False
+1699,2025-12-21,7.0,People,Recruitment,Finance,109139.1,97390.85,Paid,False
+1700,2025-06-11,13.0,Occupancy,Service Charge,Administration,16551.49,18347.09,Pending,False
+1701,2025-12-16,13.0,Marketing,Print Advertising,Human Resources,35641.57,41319.95,Paid,False
+1702,2025-06-16,4.0,Marketing,Promotions,Marketing,32071.68,38724.02,Paid,False
+1703,2025-12-29,2.0,Marketing,Print Advertising,Finance,8364.31,8622.18,Overdue,False
+1704,2025-09-14,1.0,Utilities,Water,Human Resources,29894.53,34833.9,Paid,False
+1705,2025-10-18,1.0,Utilities,Water,Finance,6032.46,6616.52,Paid,False
+1706,2025-07-16,15.0,People,Staff Training,IT,125682.36,108545.69,Paid,False
+1707,2025-12-17,3.0,Administration,Professional Fees,IT,31290.39,20342.81,Paid,False
+1708,2025-06-21,13.0,Utilities,Internet,IT,5347.63,5350.69,Paid,False
+1709,2025-07-26,3.0,Utilities,Internet,Administration,22346.67,30619.3,Paid,False
+1710,2025-09-07,12.0,Marketing,Print Advertising,Finance,27860.41,27500.05,Paid,False
+1711,2025-10-31,,People,Salaries,IT,47938.43,30784.17,Pending,False
+1712,2025-09-11,4.0,Administration,Software Subscriptions,Administration,16871.66,14972.82,Paid,False
+1713,2025-03-11,11.0,Utilities,Internet,Finance,11342.1,11966.51,Paid,False
+1714,2025-01-21,11.0,Administration,Professional Fees,Finance,13273.02,11049.29,Paid,False
+1715,2025-06-20,4.0,Marketing,Print Advertising,Administration,27099.37,34164.09,Paid,False
+1716,2025-05-22,11.0,Administration,Software Subscriptions,Administration,49815.84,59794.9,Pending,False
+1717,2025-03-14,,Occupancy,Service Charge,IT,15987.48,16986.34,Paid,False
+1718,2025-05-29,4.0,Logistics,Warehousing,IT,23079.84,18295.83,Paid,False
+1719,2025-07-22,10.0,Administration,Professional Fees,Marketing,100045.65,132979.57,Paid,False
+1720,2025-02-14,9.0,Administration,Professional Fees,IT,66594.38,94388.14,Overdue,False
+1721,2025-04-18,12.0,Utilities,Water,Operations,62934.57,68947.85,Paid,False
+1722,2025-01-11,4.0,Marketing,Digital Advertising,Operations,104266.89,115243.79,Paid,False
+1723,2025-11-09,3.0,Logistics,Delivery,Operations,16572.76,19550.87,Overdue,False
+1724,2025-01-03,8.0,Administration,Office Supplies,Finance,14488.48,13573.69,Paid,False
+1725,2025-12-26,1.0,Utilities,Electricity,Human Resources,88876.9,98414.75,Paid,False
+1726,2025-08-04,9.0,Administration,Software Subscriptions,Finance,42967.87,39162.6,Paid,False
+1727,2025-01-11,11.0,Occupancy,Property Maintenance,Human Resources,19739.38,23121.14,Paid,False
+1728,2025-04-20,15.0,People,Recruitment,Operations,73270.14,62639.79,Paid,False
+1729,2025-05-30,,Utilities,Water,Operations,111688.65,102183.94,Paid,False
+1730,2025-02-28,3.0,Marketing,Print Advertising,Administration,12246.27,12559.59,Paid,False
+1731,2025-02-22,,Marketing,Digital Advertising,Administration,94033.95,59124.59,Paid,False
+1732,2025-03-30,14.0,Administration,Professional Fees,Marketing,22478.43,23041.28,Paid,False
+1733,2025-06-10,1.0,People,Recruitment,Administration,54740.89,68843.65,Paid,False
+1734,2025-08-30,12.0,Utilities,,Administration,106700.09,120830.03,Paid,False
+1735,2025-10-19,9.0,Occupancy,Service Charge,Marketing,32067.95,27744.92,Paid,False
+1736,2025-04-30,12.0,Logistics,Warehousing,Human Resources,7887.93,8590.84,Pending,False
+1737,2025-10-10,6.0,Marketing,Digital Advertising,Operations,12276.25,13859.41,Paid,False
+1738,2025-03-07,8.0,Administration,Software Subscriptions,Finance,39257.4,36365.11,Paid,False
+1739,2025-02-23,9.0,Marketing,Promotions,Finance,14473.07,17930.81,Paid,False
+1740,2025-08-08,,Administration,Professional Fees,Administration,41269.08,37541.45,Paid,False
+1741,2025-08-20,3.0,Administration,Software Subscriptions,IT,15906.66,16429.42,Paid,False
+1742,2025-06-07,,Marketing,Print Advertising,IT,21414.15,15250.52,Paid,False
+1743,2025-06-14,,People,Recruitment,Finance,90876.69,91326.67,Paid,False
+1744,2025-07-23,2.0,Utilities,Water,Finance,21564.09,21645.83,Paid,False
+1745,2025-06-07,3.0,Administration,,Finance,34694.68,32613.24,Paid,False
+1746,2025-12-26,3.0,People,Recruitment,IT,30782.81,34294.68,Paid,False
+1747,2025-02-07,5.0,Occupancy,Service Charge,Operations,14227.04,15475.97,Paid,False
+1748,2025-07-03,11.0,Logistics,Fuel,IT,8696.94,7881.4,Paid,False
+1749,2025-06-04,,Utilities,Electricity,Finance,44267.48,54533.39,Paid,False
+1750,2025-11-09,,Marketing,Promotions,Operations,18190.14,18008.81,Pending,False
+1751,2025-12-02,9.0,Utilities,Water,Administration,33909.17,44310.91,Pending,False
+1752,2025-05-16,14.0,People,Salaries,Finance,30275.37,32713.4,Paid,False
+1753,2025-06-09,2.0,Utilities,Internet,Operations,49455.95,45521.86,Paid,False
+1754,2025-04-18,5.0,Administration,Professional Fees,Administration,13057.87,12935.19,Paid,False
+1755,2025-12-03,6.0,Utilities,Water,IT,42028.27,50439.89,Paid,False
+1756,2025-08-12,8.0,Marketing,Promotions,Operations,6572.33,6093.6,Pending,False
+1757,2025-05-28,10.0,Administration,Software Subscriptions,IT,23538.44,23856.29,Paid,False
+1758,2025-07-22,11.0,People,Salaries,IT,39463.69,51465.8,Paid,False
+1759,2025-10-05,7.0,Occupancy,Property Maintenance,Finance,10991.21,12398.72,Paid,False
+1760,2025-08-14,1.0,Logistics,Warehousing,IT,15113.06,16565.45,Paid,False
+1761,2025-12-12,3.0,Logistics,Delivery,Human Resources,12054.93,11760.87,Paid,False
+1762,2025-07-09,10.0,People,Salaries,Administration,39869.2,34339.2,Paid,False
+1763,2025-08-10,12.0,Utilities,Water,Human Resources,93024.87,80495.94,Overdue,False
+1764,2025-06-09,4.0,Utilities,Electricity,IT,23346.45,19086.87,Paid,False
+1765,2025-10-11,2.0,Marketing,Promotions,IT,31120.44,28979.36,Paid,False
+1766,2025-03-24,5.0,Administration,Office Supplies,Operations,5555.82,4738.77,Paid,False
+1767,2025-02-24,,Administration,Software Subscriptions,Marketing,5996.4,6065.96,Paid,False
+1768,2025-08-31,13.0,People,Recruitment,IT,14083.48,19291.82,Overdue,False
+1769,2025-01-07,13.0,Marketing,Digital Advertising,Operations,15971.91,19201.98,Paid,False
+1770,2025-03-10,1.0,Administration,Software Subscriptions,Marketing,73544.27,82463.47,Paid,False
+1771,2025-02-21,15.0,Occupancy,Service Charge,Human Resources,9777.52,5280.36,Paid,False
+1772,2025-09-20,13.0,Marketing,Print Advertising,Human Resources,86885.22,107245.95,Paid,False
+1773,2025-09-18,15.0,Occupancy,Property Maintenance,Human Resources,49179.2,48452.29,Paid,False
+1774,2025-11-21,7.0,Marketing,Print Advertising,Marketing,19334.07,15505.64,Pending,False
+1775,2025-03-27,9.0,Logistics,Delivery,Human Resources,10235.38,12139.92,Pending,False
+1776,2025-08-23,13.0,Administration,Office Supplies,Human Resources,19948.5,23373.21,Paid,False
+1777,2025-06-21,13.0,Marketing,Digital Advertising,Operations,3320.87,3691.4,Paid,False
+1778,2025-06-08,10.0,People,Recruitment,IT,11518.1,11843.2,Paid,False
+1779,2025-05-31,1.0,Occupancy,Property Maintenance,Operations,19785.53,18334.36,Paid,False
+1780,2025-05-12,11.0,People,Recruitment,Administration,15788.7,19174.94,Pending,False
+1781,2025-03-17,8.0,People,Recruitment,Marketing,12689.84,8543.1,Pending,False
+1782,2025-09-18,4.0,Occupancy,Rent,IT,39271.34,49613.55,Paid,False
+1783,2025-04-19,12.0,Administration,Professional Fees,Marketing,13172.12,15006.72,Paid,False
+1784,2025-03-17,14.0,Administration,Office Supplies,Administration,12756.25,11065.77,Paid,False
+1785,2025-05-01,,Administration,Office Supplies,Operations,7255.72,7804.09,Paid,False
+1786,2025-03-02,12.0,Logistics,Warehousing,Human Resources,52847.09,43939.88,Paid,False
+1787,2025-10-30,5.0,Occupancy,Rent,Operations,32330.12,32908.75,Paid,False
+1788,2025-07-11,4.0,Occupancy,Rent,Human Resources,45415.85,51460.56,Paid,False
+1789,2025-03-09,9.0,Marketing,Digital Advertising,IT,23362.62,27225.58,Pending,False
+1790,2025-05-15,1.0,People,Staff Training,Marketing,91454.22,78005.56,Paid,False
+1791,2025-11-21,3.0,Logistics,Fuel,Administration,105283.42,65983.98,Paid,False
+1792,2025-06-21,,Logistics,Fuel,Human Resources,8556.9,10030.83,Paid,False
+1793,2025-02-19,9.0,Occupancy,Service Charge,Administration,34846.28,41575.0,Paid,False
+1794,2025-02-08,4.0,Occupancy,Property Maintenance,Operations,35262.32,30817.23,Paid,False
+1795,2025-10-02,7.0,Administration,Professional Fees,IT,20614.5,25407.65,Paid,False
+1796,2025-01-19,8.0,Occupancy,Property Maintenance,IT,72037.95,95615.02,Pending,False
+1797,2025-07-31,5.0,Occupancy,Property Maintenance,Operations,30279.92,23354.92,Paid,False
+1798,2025-04-10,15.0,Utilities,Internet,Operations,11014.6,11424.25,Paid,False
+1799,2025-08-10,15.0,Utilities,Internet,Human Resources,22569.9,18012.97,Overdue,False
+1800,2025-02-28,5.0,Marketing,Digital Advertising,Human Resources,47016.27,31388.83,Paid,False
+1801,2025-03-14,,Logistics,Fuel,Marketing,8371.04,8698.24,Paid,False
+1802,2025-07-23,15.0,Administration,Office Supplies,Marketing,6208.79,5131.31,Paid,False
+1803,2025-02-13,6.0,People,Recruitment,Finance,13196.94,11514.08,Pending,False
+1804,2025-07-29,9.0,People,Recruitment,Marketing,17873.77,19290.64,Paid,False
+1805,2025-01-29,,Marketing,Promotions,Administration,17208.93,18525.16,Paid,False
+1806,2025-06-07,,People,Staff Training,Administration,21873.49,20379.53,Paid,False
+1807,2025-10-17,14.0,Administration,Professional Fees,Human Resources,23308.05,22010.28,Pending,False
+1808,2025-05-03,,Occupancy,Property Maintenance,IT,45345.34,41569.34,Paid,False
+1809,2025-06-25,13.0,People,Salaries,Operations,25551.26,33284.47,Paid,False
+1810,2025-05-05,3.0,Occupancy,Property Maintenance,IT,65256.35,63380.66,Pending,False
+1811,2025-03-27,,Logistics,Warehousing,IT,23154.41,28647.74,Paid,False
+1812,2025-02-22,14.0,Occupancy,Service Charge,Finance,15072.11,15715.06,Pending,False
+1813,2025-07-26,11.0,Administration,Professional Fees,Administration,17435.17,20937.23,Pending,False
+1814,2025-09-09,,Utilities,Electricity,Marketing,37029.85,30382.55,Pending,False
+1815,2025-04-30,8.0,Administration,Professional Fees,Finance,346909.02,328460.85,Paid,False
+1816,2025-05-20,1.0,People,Salaries,Finance,60354.55,43490.67,Paid,False
+1817,2025-04-17,3.0,Marketing,Promotions,Finance,50585.61,47046.48,Paid,False
+1818,2025-11-11,10.0,Occupancy,Rent,Administration,10338.73,9378.2,Pending,False
+1819,2025-06-17,,Marketing,Digital Advertising,IT,100278.78,100559.51,Paid,False
+1820,2025-10-17,2.0,Logistics,Warehousing,IT,101792.6,130256.24,Paid,False
+1821,2025-11-26,9.0,Occupancy,Service Charge,Administration,3050.74,3520.0,Paid,False
+1822,2025-10-05,10.0,Occupancy,Service Charge,Operations,53931.64,56539.55,Paid,False
+1823,2025-03-01,11.0,People,Recruitment,IT,12545.5,14270.76,Paid,False
+1824,2025-05-13,2.0,Logistics,Fuel,Human Resources,11254.41,10082.5,Pending,False
+1825,2025-12-01,,People,Recruitment,Administration,41157.94,40486.68,Paid,False
+1826,2025-07-29,4.0,People,Salaries,Human Resources,26972.48,34664.5,Paid,False
+1827,2025-08-06,6.0,Marketing,Digital Advertising,Finance,60556.05,61565.9,Paid,False
+1828,2025-09-22,,Utilities,Water,Marketing,12041.91,12058.54,Pending,False
+1829,2025-07-17,13.0,Utilities,Internet,Administration,28537.63,35898.38,Paid,False
+1830,2025-04-24,6.0,Utilities,Internet,IT,29813.34,22382.92,Paid,False
+1831,2025-02-14,6.0,People,Recruitment,IT,29544.62,30795.36,Paid,False
+1832,2025-04-09,3.0,Utilities,Water,Marketing,197781.46,269872.27,Paid,False
+1833,2025-04-21,,People,Salaries,Human Resources,20872.35,23339.97,Paid,False
+1834,2025-10-21,11.0,People,Salaries,Administration,205875.49,238863.64,Paid,False
+1835,2025-06-12,10.0,Administration,Professional Fees,Marketing,32653.49,36765.27,Paid,False
+1836,2025-04-01,,Utilities,Water,Finance,37187.62,45310.96,Paid,False
+1837,2025-02-15,11.0,Administration,Professional Fees,Human Resources,28410.79,34077.27,Paid,False
+1838,2025-01-11,5.0,Logistics,Fuel,Marketing,42276.45,38817.87,Paid,False
+1839,2025-07-26,11.0,Utilities,Water,Marketing,26516.21,27405.03,Paid,False
+1840,2025-05-03,12.0,Marketing,Digital Advertising,Finance,29642.11,30975.33,Paid,False
+1841,2025-10-16,7.0,Administration,Professional Fees,Operations,61860.89,79880.94,Paid,False
+1842,2025-02-08,13.0,Utilities,Electricity,IT,27118.0,29246.42,Paid,False
+1843,2025-07-02,,People,Staff Training,Administration,30848.57,36783.23,Overdue,False
+1844,2025-06-07,,Administration,Office Supplies,Administration,15048.84,18300.48,Paid,False
+1845,2025-03-02,14.0,Occupancy,Rent,IT,48572.64,57705.37,Overdue,False
+1846,2025-08-17,,Administration,Office Supplies,IT,17181.12,19187.53,Paid,False
+1847,2025-09-16,15.0,Marketing,Promotions,IT,172074.75,187449.26,Paid,False
+1848,2025-03-03,12.0,People,Salaries,IT,8516.57,7284.6,Paid,False
+1849,2025-09-24,,Utilities,Internet,IT,38372.76,46753.66,Paid,False
+1850,2025-06-22,12.0,Logistics,Warehousing,Finance,6437.73,6433.54,Paid,False
+1851,2025-11-04,12.0,Utilities,Water,Finance,10960.79,11187.91,Paid,False
+1852,2025-03-19,12.0,Marketing,Print Advertising,Human Resources,34563.48,40492.89,Pending,False
+1853,2025-09-24,12.0,People,Staff Training,IT,10666.11,10816.16,Paid,False
+1854,2025-05-07,9.0,Marketing,Digital Advertising,Marketing,21555.3,20724.22,Overdue,False
+1855,2025-10-25,10.0,Utilities,Internet,Operations,29936.3,34296.57,Paid,False
+1856,2025-10-16,15.0,Administration,Office Supplies,IT,36205.99,40771.82,Paid,False
+1857,2025-03-16,15.0,Administration,Office Supplies,IT,25138.79,29107.09,Paid,False
+1858,2025-02-18,14.0,People,Staff Training,Finance,51081.2,51838.43,Paid,False
+1859,2025-10-10,,People,Recruitment,IT,6031.56,6539.13,Paid,False
+1860,2025-09-15,8.0,Administration,Office Supplies,Administration,18427.06,20279.52,Paid,False
+1861,2025-04-06,,Administration,Software Subscriptions,Human Resources,35132.52,29708.18,Pending,False
+1862,2025-10-06,1.0,Occupancy,Rent,Marketing,16727.86,13252.89,Paid,False
+1863,2025-08-12,3.0,People,Salaries,Human Resources,23973.96,19815.81,Paid,False
+1864,2025-03-23,14.0,Utilities,Electricity,Operations,34807.63,46470.42,Paid,False
+1865,2025-05-08,1.0,Administration,Office Supplies,IT,94863.89,84634.85,Pending,False
+1866,2025-09-28,,Utilities,Water,Marketing,49314.91,61311.17,Paid,False
+1867,2025-12-23,12.0,Logistics,Delivery,Operations,42542.03,49331.12,Paid,False
+1868,2025-05-02,,Administration,Software Subscriptions,Operations,8715.24,10029.08,Paid,False
+1869,2025-09-12,13.0,Administration,Professional Fees,Administration,73064.68,95555.11,Pending,False
+1870,2025-05-13,4.0,Utilities,Internet,Human Resources,56575.91,66554.97,Paid,False
+1871,2025-02-22,11.0,Marketing,Print Advertising,IT,36532.97,43973.54,Paid,False
+1872,2025-03-07,4.0,People,Staff Training,Administration,19250.51,20877.51,Paid,False
+1873,2025-08-20,,Logistics,Fuel,IT,122564.63,152303.58,Paid,False
+1874,2025-06-26,7.0,Administration,Office Supplies,IT,38279.42,55898.03,Paid,False
+1875,2025-12-15,12.0,Utilities,Water,Finance,43958.14,49064.23,Paid,False
+1876,2025-10-05,1.0,Marketing,Promotions,Human Resources,57113.62,48431.05,Paid,False
+1877,2025-07-13,,Utilities,Water,Marketing,6550.82,6307.43,Paid,False
+1878,2025-11-20,9.0,Marketing,Digital Advertising,IT,8913.28,8349.0,Paid,False
+1879,2025-08-15,10.0,People,Staff Training,Finance,81431.33,51095.82,Paid,False
+1880,2025-07-28,11.0,People,Salaries,IT,39596.09,33504.54,Paid,False
+1881,2025-05-13,,Administration,Software Subscriptions,Finance,46640.56,53117.38,Paid,False
+1882,2025-12-30,,People,Salaries,Finance,52040.17,67665.32,Paid,False
+1883,2025-02-05,9.0,Utilities,Internet,Administration,51342.41,61756.33,Paid,False
+1884,2025-10-01,3.0,Occupancy,Property Maintenance,Finance,44315.29,50615.75,Overdue,False
+1885,2025-11-01,12.0,Logistics,Fuel,Administration,82316.84,86619.82,Paid,False
+1886,2025-03-17,2.0,Occupancy,Service Charge,Administration,46832.63,40928.0,Paid,False
+1887,2025-02-04,12.0,Logistics,Fuel,Finance,37485.64,38128.29,Paid,False
+1888,2025-05-29,15.0,Marketing,Digital Advertising,Administration,14684.86,15171.27,Paid,False
+1889,2025-02-28,15.0,Logistics,Delivery,Finance,17057.53,23649.94,Overdue,False
+1890,2025-02-09,14.0,Occupancy,Rent,IT,17729.37,19951.07,Paid,False
+1891,2025-08-09,3.0,Marketing,Digital Advertising,Finance,21937.51,26781.59,Paid,False
+1892,2025-04-21,5.0,Administration,Professional Fees,Operations,16253.45,19200.66,Paid,False
+1893,2025-09-21,,Marketing,Digital Advertising,Operations,12793.51,13305.31,Paid,False
+1894,2025-12-02,,People,Staff Training,Finance,33852.49,39369.21,Overdue,False
+1895,2025-03-30,6.0,Marketing,Promotions,IT,19331.17,17248.6,Paid,False
+1896,2025-09-27,5.0,Marketing,Print Advertising,Operations,25987.66,25744.35,Paid,False
+1897,2025-01-05,7.0,Administration,Professional Fees,Administration,20895.0,20184.99,Paid,False
+1898,2025-05-11,10.0,Utilities,Electricity,Finance,6985.65,8830.17,Paid,False
+1899,2025-11-12,15.0,Logistics,Warehousing,Marketing,85872.42,81645.08,Paid,False
+1900,2025-09-30,12.0,Logistics,Delivery,Finance,41637.23,53391.08,Paid,False
+1901,2025-03-13,,Logistics,Warehousing,Finance,46634.81,154110.15,Paid,True
+1902,2025-08-31,8.0,Marketing,Digital Advertising,IT,25671.22,13007.32,Paid,False
+1903,2025-06-02,14.0,Administration,Professional Fees,Human Resources,180233.54,182400.15,Paid,False
+1904,2025-02-22,7.0,People,Recruitment,Administration,38854.01,39860.49,Paid,False
+1905,2025-07-29,,Utilities,Water,IT,14687.69,16823.28,Paid,False
+1906,2025-08-24,4.0,Marketing,Digital Advertising,Finance,11648.5,12593.29,Paid,False
+1907,2025-02-11,,Logistics,Fuel,Finance,34169.66,31777.21,Paid,False
+1908,2025-02-06,4.0,Occupancy,Rent,Finance,16072.88,16336.55,Paid,False
+1909,2025-12-05,4.0,Marketing,Print Advertising,Administration,90618.67,115405.47,Paid,False
+1910,2025-12-24,12.0,Logistics,Delivery,IT,53656.97,56937.9,Paid,False
+1911,2025-11-09,5.0,Occupancy,Rent,Marketing,26981.41,22323.2,Paid,False
+1912,2025-12-21,3.0,Marketing,Print Advertising,Operations,4419.06,3527.62,Paid,False
+1913,2025-03-27,12.0,Marketing,Print Advertising,Operations,23540.78,33241.08,Paid,False
+1914,2025-08-16,5.0,Occupancy,Service Charge,Administration,68293.89,89144.47,Paid,False
+1915,2025-02-01,11.0,People,Recruitment,IT,15421.24,21992.74,Paid,False
+1916,2025-11-26,3.0,Occupancy,Property Maintenance,Administration,14560.68,11314.25,Pending,False
+1917,2025-09-21,8.0,Logistics,Warehousing,Marketing,28769.25,32736.66,Paid,False
+1918,2025-11-26,11.0,Utilities,Electricity,Administration,20962.93,22406.01,Pending,False
+1919,2025-07-12,10.0,Marketing,Promotions,Finance,49998.04,50097.17,Paid,False
+1920,2025-10-13,5.0,Logistics,Fuel,Human Resources,24053.79,27160.23,Paid,False
+1921,2025-05-18,6.0,Marketing,Print Advertising,Administration,11124.95,11439.45,Overdue,False
+1922,2025-10-23,9.0,Marketing,Digital Advertising,Marketing,34392.79,29838.4,Paid,False
+1923,2025-02-15,9.0,People,Staff Training,Marketing,9689.7,10745.17,Paid,False
+1924,2025-12-24,3.0,People,Salaries,Human Resources,15652.02,19716.92,Pending,False
+1925,2025-01-26,4.0,Marketing,Print Advertising,Marketing,34518.29,30090.2,Paid,False
+1926,2025-05-22,9.0,Utilities,Electricity,Operations,15432.27,13758.11,Paid,False
+1927,2025-12-28,8.0,Administration,Professional Fees,Operations,25669.06,27145.67,Paid,False
+1928,2025-07-25,11.0,Marketing,Print Advertising,Operations,6365.99,6161.38,Paid,False
+1929,2025-03-10,3.0,Marketing,Digital Advertising,Marketing,15013.01,12881.08,Overdue,False
+1930,2025-07-13,15.0,Administration,Office Supplies,Administration,15951.94,14187.86,Paid,False
+1931,2025-01-27,7.0,Utilities,Water,Human Resources,13067.17,18531.28,Paid,False
+1932,2025-11-29,,Occupancy,Rent,Marketing,7971.48,6608.61,Paid,False
+1933,2025-06-22,1.0,Administration,Professional Fees,Human Resources,51498.87,58109.16,Paid,False
+1934,2025-02-27,4.0,Utilities,Internet,Marketing,13020.06,15279.02,Paid,False
+1935,2025-01-31,6.0,Marketing,Promotions,IT,7597.24,7456.47,Paid,False
+1936,2025-07-26,8.0,Utilities,Internet,Marketing,28302.11,34705.16,Paid,False
+1937,2025-06-16,1.0,People,Staff Training,IT,43480.54,47384.25,Paid,False
+1938,2025-07-19,,Marketing,Promotions,Finance,11662.89,12211.78,Paid,False
+1939,2025-11-25,14.0,Utilities,Internet,IT,10334.35,10084.14,Paid,False
+1940,2025-03-05,2.0,Logistics,Fuel,Human Resources,17507.39,14074.52,Paid,False
+1941,2025-06-08,,Marketing,Promotions,Administration,36233.96,33972.75,Paid,False
+1942,2025-02-21,1.0,Logistics,Warehousing,Finance,29850.69,40516.29,Paid,False
+1943,2025-10-06,8.0,Administration,Office Supplies,Administration,100178.93,103135.46,Paid,False
+1944,2025-10-08,10.0,People,Staff Training,Administration,17281.1,14056.21,Paid,False
+1945,2025-02-02,11.0,People,Salaries,Finance,12381.58,9980.15,Paid,False
+1946,2025-06-14,6.0,Marketing,Promotions,Human Resources,35680.95,35015.14,Paid,False
+1947,2025-10-12,5.0,Marketing,Print Advertising,Administration,26841.23,31416.03,Paid,False
+1948,2025-08-19,,Administration,Professional Fees,Operations,12525.52,14416.04,Paid,False
+1949,2025-09-27,13.0,People,Staff Training,Administration,48640.71,39728.65,Paid,False
+1950,2025-03-04,,Occupancy,Rent,Finance,35113.14,58494.46,Paid,False
+1951,2025-10-03,1.0,Logistics,Warehousing,Marketing,14777.87,15554.66,Pending,False
+1952,2025-01-05,11.0,Occupancy,Rent,Human Resources,8959.99,7638.55,Paid,False
+1953,2025-05-26,3.0,People,Staff Training,Operations,57795.69,53065.78,Paid,False
+1954,2025-08-08,11.0,Marketing,Digital Advertising,Administration,27444.81,25532.65,Paid,False
+1955,2025-10-28,15.0,Logistics,Fuel,IT,14232.86,15459.41,Pending,False
+1956,2025-12-09,2.0,Administration,Professional Fees,Human Resources,11492.14,13801.91,Paid,False
+1957,2025-11-09,12.0,Administration,Professional Fees,Operations,101470.55,86825.24,Paid,False
+1958,2025-12-05,10.0,People,Recruitment,Marketing,16627.77,16094.2,Pending,False
+1959,2025-09-13,7.0,Logistics,Delivery,Finance,9814.89,11668.18,Paid,False
+1960,2025-10-16,1.0,Administration,Professional Fees,Human Resources,29438.07,34412.03,Paid,False
+1961,2025-03-08,14.0,People,Salaries,IT,4094.91,4089.92,Paid,False
+1962,2025-07-04,14.0,Marketing,Print Advertising,Administration,5070.78,4632.05,Paid,False
+1963,2025-08-26,3.0,People,Recruitment,Finance,40563.86,43968.83,Paid,False
+1964,2025-04-05,4.0,Administration,Office Supplies,Human Resources,30564.53,31836.47,Paid,False
+1965,2025-06-01,4.0,People,Recruitment,Operations,286603.82,262786.95,Paid,False
+1966,2025-03-31,15.0,People,Salaries,Human Resources,34665.33,43927.0,Paid,False
+1967,2025-05-23,7.0,Logistics,Fuel,Administration,83378.92,82494.91,Paid,False
+1968,2025-01-04,11.0,Logistics,Fuel,IT,30692.26,30409.14,Paid,False
+1969,2025-08-26,10.0,People,Recruitment,Operations,29808.31,26767.6,Paid,False
+1970,2025-03-01,7.0,Administration,Professional Fees,Operations,26789.44,23737.72,Paid,False
+1971,2025-05-04,,Occupancy,Property Maintenance,Human Resources,43755.92,37479.92,Paid,False
+1972,2025-07-10,8.0,Administration,Professional Fees,IT,21703.24,20641.35,Paid,False
+1973,2025-10-19,10.0,Utilities,Water,Human Resources,17882.01,19127.2,Paid,False
+1974,2025-12-28,6.0,People,Recruitment,Finance,37986.65,46048.36,Paid,False
+1975,2025-03-10,6.0,Logistics,Fuel,IT,9581.6,11381.69,Overdue,False
+1976,2025-10-25,6.0,Occupancy,Service Charge,Finance,10011.95,10282.6,Paid,False
+1977,2025-02-27,14.0,Logistics,Warehousing,Operations,14008.56,13845.67,Paid,False
+1978,2025-02-24,,Marketing,Digital Advertising,IT,32798.08,34823.72,Pending,False
+1979,2025-06-27,14.0,Utilities,Water,Operations,25827.88,24669.79,Paid,False
+1980,2025-05-26,11.0,Marketing,Promotions,IT,33311.81,28616.16,Paid,False
+1981,2025-08-10,9.0,Marketing,Promotions,Administration,19864.08,23611.76,Pending,False
+1982,2025-09-08,14.0,Logistics,Fuel,IT,26802.52,25319.61,Paid,False
+1983,2025-03-24,11.0,Logistics,Delivery,Human Resources,21257.73,23316.43,Overdue,False
+1984,2025-02-04,2.0,Logistics,Warehousing,Marketing,33798.13,24283.62,Paid,False
+1985,2025-02-21,7.0,Marketing,Digital Advertising,Marketing,18365.77,18897.48,Paid,False
+1986,2025-01-12,3.0,Occupancy,Service Charge,Operations,137205.6,118193.52,Paid,False
+1987,2025-05-12,11.0,Logistics,Warehousing,Finance,21037.6,24853.59,Paid,False
+1988,2025-08-06,4.0,Administration,Professional Fees,Finance,37553.35,42620.72,Paid,False
+1989,2025-03-06,15.0,Utilities,Water,Human Resources,75260.61,41960.14,Paid,False
+1990,2025-08-10,14.0,Marketing,Print Advertising,Operations,101962.72,88936.15,Overdue,False
+1991,2025-08-06,2.0,Administration,Software Subscriptions,Finance,67477.0,80436.83,Paid,False
+1992,2025-02-10,11.0,Utilities,Electricity,Marketing,14073.87,16188.74,Paid,False
+1993,2025-12-24,,Administration,Professional Fees,Human Resources,34114.69,35362.56,Paid,False
+1994,2025-03-24,3.0,Occupancy,Property Maintenance,Finance,9838.93,9419.81,Paid,False
+1995,2025-12-10,11.0,Logistics,Fuel,Human Resources,7640.92,8000.93,Paid,False
+1996,2025-04-22,15.0,People,Recruitment,Human Resources,95813.84,115245.73,Paid,False
+1997,2025-12-06,,People,Recruitment,Administration,6277.84,6286.26,Pending,False
+1998,2025-05-18,3.0,People,Staff Training,Administration,27578.46,32550.44,Pending,False
+1999,2025-06-07,3.0,People,Salaries,Administration,25457.95,20556.45,Paid,False
+2000,2025-07-22,4.0,People,Staff Training,Finance,57491.52,54423.79,Pending,False

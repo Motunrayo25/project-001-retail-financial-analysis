@@ -1,0 +1,16 @@
+Store_ID,Store_Name,Store_Location,City,Region,Store_Type,Store_Size_Sqm,Opening_Date,Store_Status
+1,Lagos Retail Store,Lagos Commercial District,Lagos,South West,Flagship,271,2022-08-30,Active
+2,Abuja Retail Store,Abuja Commercial District,Abuja,North Central,Flagship,847,2020-08-23,Active
+3,Port Harcourt Retail Store,Port Harcourt Mall,Port Harcourt,South South,Flagship,621,2023-03-04,Active
+4,Ibadan Retail Store,Ibadan Commercial District,Ibadan,South West,Outlet,267,2022-03-15,Active
+5,Kano Retail Store,Kano Commercial District,Kano,North West,Standard,385,2018-07-27,Active
+6,Enugu Retail Store,Enugu Mall,Enugu,South East,Standard,717,2023-11-17,Active
+7,Benin City Retail Store,Benin City Commercial District,Benin City,South South,Standard,930,2022-08-02,Active
+8,Abeokuta Retail Store,Abeokuta Commercial District,Abeokuta,South West,Outlet,911,2022-09-26,Active
+9,Jos Retail Store,Jos Mall,Jos,North Central,Standard,703,2018-10-09,Active
+10,Uyo Retail Store,Uyo Commercial District,Uyo,South South,Standard,1036,2020-09-17,Active
+11,Ilorin Retail Store,Ilorin Commercial District,Ilorin,North Central,Standard,690,2020-03-26,Active
+12,Owerri Retail Store,Owerri Mall,Owerri,South East,Outlet,366,2023-08-01,Active
+13,Kaduna Retail Store,Kaduna Commercial District,Kaduna,North West,Standard,977,2021-11-17,Active
+14,Warri Retail Store,Warri Commercial District,Warri,South South,Standard,590,2022-12-16,Temporarily Closed
+15,Akure Retail Store,Akure Mall,Akure,South West,Standard,736,2020-09-02,Active
