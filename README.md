@@ -63,6 +63,18 @@ The analysis addresses eight key business questions:
 - Power BI dashboard
 - Business report
 - Management recommendations
+  
+## Repository Structure
+
+| Folder | Description |
+|---|---|
+| [01_Data](01_Data/) | Original project datasets |
+| [02_Data_Cleaning](02_Data_Cleaning/) | Cleaned datasets and data quality report |
+| [03_Excel_Analysis](03_Excel_Analysis/) | Excel financial analysis |
+| [04_SQL_Analysis](04_SQL_Analysis/) | MySQL queries and analysis |
+| [05_Power_BI](05_Power_BI/) | Power BI dashboard |
+| [06_Business_Report](06_Business_Report/) | Final business report |
+| [07_Images](07_Images/) | Dashboard screenshots |
 
 ## Project Status
 
