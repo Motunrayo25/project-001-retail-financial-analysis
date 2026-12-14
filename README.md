@@ -64,12 +64,6 @@ The analysis addresses eight key business questions:
 - Business report
 - Management recommendations
   
-## Project Status
-
-**Completed:** Data cleaning, Excel analysis, SQL analysis, Power BI dashboard and business report.
-
-**Portfolio documentation:** In progress
-
 ## Repository Structure
 
 | Folder | Description |
